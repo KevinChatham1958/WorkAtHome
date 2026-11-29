@@ -1,6 +1,11 @@
 {
  "about": "What Viewers Say: our summaries of the YouTube comments under each source video, keyed by video ID. status: summarized | few | off. date: year-month the comments were read. gigs: optional gig-specific lines (list videos) that replace text for that gig. Written by the weekly 'Viewer comments' run; see Production Process doc. No usernames, quotes or counts (YouTube API rules).",
  "videos": {
+  "-8BmzwwZhUk": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Nearly all the comments are small creators cheering each other on, plus generic thanks, so there's little here about whether the method works. No one reports reaching monetization this way or raises the copyright risk of re-editing other people's basketball clips. The creator's pinned comment links to his own paid niche lists, prompts and courses."
+  },
   "-pp851qDmOY": {
    "status": "summarized",
    "date": "2026-11",
@@ -11,10 +16,20 @@
    "date": "2026-11",
    "text": "Almost entirely thanks and encouragement, many from teenagers. There's no practical feedback on the tools themselves."
   },
+  "0lk5SY97KnI": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers who built these mostly made them as gifts or Halloween treats; one who took them to a craft fair sold some but not all, and several suggest pricing sets so buyers take the pair. The comments add tool-safety tips the video skips, especially not bottoming out the router bit in the collet. The tone is very warm, with many thanking the creator for the free plans and the cost breakdown, while a few note that you need the tools before any of the profit math applies."
+  },
   "0oE5olm5hhw": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Mostly fans. Viewers point out that much of the video is about a sponsored print-on-demand setup despite the Marketplace-flips title, and ask how much of the T-shirt sales came from paid ads."
+  },
+  "1HeWXWtHEd8": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Most comments are grateful beginners, but more experienced viewers add what the video understates: building topical authority takes years and a lot of articles, low-competition niches that are also profitable are hard to find now, and paid SEO tools add up. One notes that AI answers and ads now push even top-ranked results far down the search page, and another reads the push toward YouTube as a sign that blogging alone is getting harder."
   },
   "1dvM89NMK3s": {
    "status": "summarized",
@@ -28,6 +43,16 @@
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers mostly agree with the core idea, that the right audience beats a big one, but several say the video explains what to do and not how, and ask how you'd even track sales from a single video. One notes the irony of a video about selling that funnels viewers to his own business, which the pinned link (a free sign-up for his company) bears out. A good share of the comments are bots: repeated fake book recommendations and video-editor pitches."
+  },
+  "2RFgO_ccb9M": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "A well-liked comment advises adding up the monthly costs (tools, ads, subscriptions) before starting, and several viewers say the free course linked in the video required a phone call that turned into a pitch for paid tools. Others say the ideas are harder than presented and that most of the AI tools shown cost money. The section also has its share of bots (fake success stories, crypto plugs, editors offering services), so read it with care.",
+   "gigs": {
+    "ai-email-copywriting-local-business-lists": "One viewer pushes back that copywriting isn't easy to start: using AI doesn't make businesses pay you, and landing the first client is hard even for skilled writers.",
+    "ai-business-dashboard-agents-local-setup": "A critical viewer argues AI agent setups rarely carry over from one business to the next, because each company runs different systems and data.",
+    "stick-figure-faceless-history-channel": "One viewer who followed an earlier trend tip says their faceless channel grew large, then lost interest, couldn't find a buyer and was later demonetized."
+   }
   },
   "2TnzXTzJ-N4": {
    "status": "summarized",
@@ -64,6 +89,11 @@
    "date": "2026-11",
    "text": "Almost all motivation and well-wishes, plus spam promoting a comment-marketing tool. One viewer remarks on how skillfully the video advertises the creator's own program; there's no feedback from people who tried these ideas."
   },
+  "6gZGMk89O1k": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "There's little independent viewer discussion here: most comments are short questions or praise, and the creator answers nearly every one with a pitch for his paid mentorship, which promises income in 90 days. The few real issues raised are that it's harder than it looks and that taxes and company registration (for example in the Netherlands) aren't covered. One viewer reports a better day of sales after changing their prompts, but nothing shows profit after ad spend."
+  },
   "6zb99U-_43M": {
    "status": "summarized",
    "date": "2026-11",
@@ -99,15 +129,30 @@
    "date": "2026-11",
    "text": "Comments are flooded with one-word replies the video asked for to request a follow-up, plus generic praise and claims that it works with nothing to back them up. There's almost no practical discussion; the few real questions ask which tools to use for each step. Nobody reports actual results from the method."
   },
+  "ASaCxCX-V_4": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "People who have done this work say pressure washing and lawn care are far from \"zero competition\": cheap operators drive prices down, the work is hard on the body, roofs are dangerous, and the right insurance can be hard to get. Several doubt the large monthly figures, and a small-business owner says the hardest part of growing any of these is finding reliable workers. A well-liked comment jokes that the surer money is in making videos about getting rich."
+  },
   "Ar2DXQorEm4": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers, including one who says they've been a full-time YouTuber for years, rate the advice highly, and several say it's so dense they slowed the video down. The takeaway they repeat is to research what the audience wants before making anything. There's little pushback, though one viewer feels it encourages copying proven formats rather than original work."
   },
+  "Bu4OSKR0aoU": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Most comments are thanks from beginners, but those who have already written an ebook say the selling is the hard part, not the writing. A couple of viewers say their Etsy shops were blocked or closed, which is worth knowing before relying on it as the main channel. The creator's replies mostly point viewers to her free training and prompts, which lead to her paid program."
+  },
   "C0ZKtSx8gyA": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Comments are almost all thanks and praise for the creator's teaching, so they say little about how these businesses work out in practice. The one detailed critique, from a viewer who says he sells AI business playbooks himself, warns that cold outreach with no portfolio or proof mostly meets silence, and doubts companies pay big fees for a day of AI training from someone self-taught. Several viewers note the creator runs her own AI software company and points people to her online community."
+  },
+  "CzDTaLqozlQ": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most-liked comments push back on how easy this looks: a viewer who quit a tech job to start a business says it is much harder in practice, and another says digital products rarely sell without a big following, so coaching is the more realistic route. Many object that the first steps amount to asking friends and family for money, and a large number of viewers outside the US and UK say PayPal and Stripe aren't available where they live. Fans still praise the step-by-step challenge, and the creator's pinned comment promotes his own business program."
   },
   "D5qpBbEWTxo": {
    "status": "summarized",
@@ -162,6 +207,11 @@
    "date": "2026-11",
    "text": "The most-liked real criticism is that the video talks a lot and gives no steps, like describing buried treasure without handing over the map, and several viewers say his videos all feel the same. Others agree with its main point that customers want results, not AI. Most of the section is 'future millionaire' cheerleading and a few success stories that look like bots."
   },
+  "HXgbEMBhRx0": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers keep asking what the video leaves out: which AI tools to use, what exactly gets launched with the creator, and how to find creators willing to partner. One person who tried it says landing the first partnership is the hard part, and another says the payment platform doesn't pay out in their country. The most-liked comment jokes that the real business is teaching people how to make money."
+  },
   "IPnafDDgj6o": {
    "status": "summarized",
    "date": "2026-11",
@@ -179,6 +229,16 @@
    "gigs": {
     "tiktok-shorts-editor-pitch-follower-growth-package": "Working video editors in the comments say the basics are easy to learn but polished animations take time, and landing a first client without past work is the hard part. One recommends offering a free sample edit to get started."
    }
+  },
+  "Jvt3FxRKDzU": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Practitioners say the playbook idea is simply a standard operating procedure or process document for an AI agent, which they find useful but not new. The biggest complaint is that the guest never shows how to actually build one, so many viewers left confused or felt she was holding back, and several found the episode long on talk and short on substance. A fake book-recommendation bot post also appears near the top."
+  },
+  "KEAYPqQG2-M": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Several viewers see the episode as a long demo of the AI tool, with the co-founder still selling the shovel, and a few say the credits needed get expensive. One viewer doubts the revenue figure quoted for an example site, and another says the hard part isn't building any more but marketing what you build. Most other comments are general praise for the interview."
   },
   "KKWS0bSiCT4": {
    "status": "summarized",
@@ -221,15 +281,53 @@
    "date": "2026-11",
    "text": "Practical and encouraging. One viewer says he's sold these for years, a handful a month at around $80 with most of that as profit, and another who tracked hundreds of Facebook Marketplace sales says each sale takes a fair amount of messaging with several buyers. Others warn that finding straight, untwisted boards at big-box stores is the hard part, and that lumber costs far more outside the US."
   },
+  "LxHeTQWqDjE": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Most well-liked comments are skeptical: if these tools really printed money, viewers ask, why make a video about them, and several think the suggested prices fit the creator's paid community better than what real clients will pay. Others point out that building the tool is easy and getting customers is the real bottleneck.",
+   "gigs": {
+    "openseo-audit-monthly-local-seo-scorecard": "A well-liked comment says many people give SEO audits away free, so charging hundreds for one is a hard sell, and another notes the data behind the free tool shown isn't actually free.",
+    "scrapling-competitor-price-stock-alerts-shopify-brands": "One viewer liked this idea, saying they've watched products sell out quickly and then reappear from other sellers at higher prices, which is the gap a price-and-stock alert would catch."
+   }
+  },
+  "MWrmsiY_3Kk": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers' most common complaint is that the video skips fulfillment: where the product comes from, what it really costs, and how orders reach customers. Many also ask whether running ads with other people's TikTok videos invites copyright claims or Meta penalties, and one notes the test used far too little data to prove anything. The section is also crowded with bot-style posts (fake store-sales milestones, a book plug and repeated AI-ad-tool pitches), and the creator's pinned comment funnels to his own course."
+  },
   "PzQNzuSOvFQ": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers overwhelmingly praise how candid the guest is, including that he pays himself an ordinary salary rather than millions. There's little practical discussion of the wholesale business itself."
   },
+  "QNpgTubnuvw": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "A detailed comment points out that the daily figure is sales, not profit, and that product cost, shipping, store fees and payment fees cut it down a lot; viewers also note the creator started with an existing channel and editing skills. Others ask what the video skips: who handles refunds, returns and customer service, the legal side of running a store, and how products actually reach buyers. The most-liked viewer comment warns that a course pitch at the end means the course is the real product."
+  },
   "R_fiXo_LmqE": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers like that the creator admits the profit math assumes you already own the tools, but several doubt the price outside his area: some say these would sell for roughly half locally, and UK viewers say materials cost more while buyers pay less. One maker says small decor pieces like this have barely sold for them over several years, and another raises the fire risk of burning incense inside a wooden house. Otherwise it's a warm fan crowd swapping woodworking tips."
+  },
+  "SDYRrDe7b3Y": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most practical point in the comments is that much of this couple's income is said to come from their YouTube channel rather than the reselling itself, so the reselling alone may not match the headline. A few longtime resellers also say thrift stores and bins have become more crowded as reselling channels grew. Otherwise the comments are mostly warm notes from longtime fans of the couple."
+  },
+  "SUYBggpA3ZU": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Much of the comment section is skeptical of the episode's numbers and of the \"even your mother\" framing, and several viewers say the ideas need more work, space and money than the hosts suggest. One viewer who pitched AI phone agents to dozens of local businesses found no takers, and others say businesses already get similar tools cheaply through their booking software.",
+   "gigs": {
+    "reselling-liquidation-goods": "A working reseller warns it's not as simple as it sounds, and others list what the episode skips: room to store and unpack pallets, freight costs, untested appliances that may not work, and buyers coming back with problems. One tip is to buy out-of-season stock, if you can store it for free.",
+    "snail-mail-subscription-club": "Viewers like the idea that real mail feels special now, but one notes the founder already had an email list before her launch went viral, and another asks what the episode leaves out: how many similar clubs stall early, how many subscribers cancel, and how much unpaid packing time goes into each month."
+   }
+  },
+  "Sa_1q6cJHeQ": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The strongest comments say making the book is the easy part and selling it is the real problem: a long-time KDP seller questions whether the book made in the video is actually selling, and many viewers report publishing children's books that never sold. Others raise whether you own the copyright on fully AI-made art and text, Amazon's AI-disclosure rules, cover-size rejections and the cost of two AI subscriptions. A sizeable group objects to AI-made books for children on principle, and the creator sells a paid publishing kit linked from the video."
   },
   "ScF0pi6FSLQ": {
    "status": "summarized",
@@ -241,10 +339,20 @@
    "date": "2026-11",
    "text": "One viewer plans to follow the steps but expects only a trickle of views, and another says their channel was turned down for monetization twice for reused content, which the creator puts down to editing. Viewers also noticed the uploaded video wasn't the one generated on screen; the creator says he used a different one to save credits, and that he has a team helping him produce his content. The rest is short thanks."
   },
+  "UGcnW8X9yQA": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The practical gaps viewers raise are copyright and account risk: some say Meta demonetized or suspended their pages for copied or unoriginal content, and original creators complain about having their posts lifted. Skeptics point out that earnings depend on qualifying for Facebook's monetization program at all, that the posting pace is spam-like, and that the video leans toward promoting a paid tool whose trial is more limited than it sounds. The rest is mostly requests for a part 2 and beginners asking why their own pages aren't growing."
+  },
   "UX7mYSNj16Q": {
    "status": "summarized",
    "date": "2026-11",
    "text": "The most-liked comment notes that the hard part is getting people to buy them. Several viewers doubt the stated material cost, saying a single board this size costs about that much at big-box stores, and that the build time looks optimistic. One who sells through consignment shops warns booth rent can run hundreds a month with waiting lists, and another says they wouldn't pay much more than $20 for a set."
+  },
+  "VOo3M3ZHUoA": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most-liked comment comes from a contractor who says companies like this flood him with sales calls and push up local ad costs. Viewers question the math: a software leaderboard counts accounts created, not paying customers (the host agrees to treat it as a ceiling), ad spend and support eat into revenue, and the base software price doesn't include add-ons. Several stress that delivering leads to clients is the real work, not the software, and note the pinned comment sells a paid business plan and the links are affiliate links."
   },
   "V_t51u1tBJc": {
    "status": "summarized",
@@ -261,6 +369,11 @@
    "date": "2026-11",
    "text": "Mostly thanks and encouragement among small creators. The useful warnings: a well-liked comment calls any title promising a set monthly income clickbait, and one viewer says YouTube has stopped monetizing stick-figure images stitched together with voiceover and music."
   },
+  "WvsWbgE_kWg": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers mostly agree with the core advice to pick one AI niche and stick with it, but the most-liked pushback is that AI tools change so fast a chosen focus may be obsolete within the year. A retiree who just needs to cover rising bills, and others juggling jobs, show how far the video's million-dollar framing is from what many watchers need. The tone is warm and grateful, with a few noting it's not as simple as presented and that marketing and scaling are the hardest parts."
+  },
   "XIhc7_Ptrpk": {
    "status": "summarized",
    "date": "2026-11",
@@ -270,6 +383,11 @@
    "status": "summarized",
    "date": "2026-11",
    "text": "The most-liked comments make the same point: the guest's quick sales came from an audience he spent years building, not from the AI tool, and viewers want to know how someone with no following would do. Several say the episode covers building with Claude Code but almost nothing on marketing or finding customers, and one notes the tool needs a paid plan. A few fake success stories and look-alike book plugs also appear."
+  },
+  "XsWSvz-aewA": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Most comments are congratulations on the creator's new baby and general praise, with little discussion of the method itself. One agency owner says the proof-first approach has worked for the home-service contractors he serves, and another points out you need real clients or public demonstrations before there's anything to capture. A run of look-alike posts promoting a trading service is spam."
   },
   "XtvkEWfVSXc": {
    "status": "summarized",
@@ -291,6 +409,16 @@
    "status": "few",
    "date": "2026-11"
   },
+  "YeHnafhoclE": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most practical pushback is that narrow products need real insider knowledge of the niche, and that finding buyers for a very specific product is the hard part the video skims. One viewer argues that pre-selling a product without an existing audience or ad budget rarely works, and several feel the ideas read like AI-generated lists ending in a pitch for paid help. A few look-alike book-recommendation posts appear and can be ignored."
+  },
+  "YvreHnFqYQs": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers love this as an honest, unscripted flip challenge, but several point out that fuel, driving time and hours spent aren't counted, which matters when the profit per item is small. The creator says in his replies that he cut a cost-and-time breakdown from the edit and that the run took months of hunting, fixing and negotiating around his job. Experienced flippers add that ride-on mowers are usually simple fixes, and a few sellers complain about flippers who relist their items at double the price."
+  },
   "Z0YOWKKNSU0": {
    "status": "summarized",
    "date": "2026-11",
@@ -311,10 +439,30 @@
    "date": "2026-11",
    "text": "Hobby woodworkers trade build tips, such as cutting the slot without a router table and drilling small blocks more safely. One viewer who says they've sold thousands of small craft items suggests making larger versions that sell for more. No one pushes back on how fast these sell."
   },
+  "a39d9a4CEGQ": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Several viewers point out that the channel is sponsored by GoHighLevel and that affiliate commissions sit behind the links, so they treat the episode partly as an ad. A practitioner adds what the video skips: a chat agent converts visitors but doesn't bring new ones, so getting the client's site ranked comes first. Others note the guest's cold outreach didn't land clients, ask who pays for the free trial, and point out that many agencies already chase the same small businesses."
+  },
+  "a9avKWEkd8U": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "This comment section is mostly one-line replies to the creator's call-to-action for his machine list, so it says little about whether any of these businesses work. The few substantive comments note that food and consumer-product regulations would rule out many of these machines in Europe, that prices are missing or look wrong, and that maintenance is a real concern. The creator pins a link to his own paid roadmap with suppliers and a calculator."
+  },
   "aHUB5HH-BRk": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers mostly found it practical and liked the warning not to overspend on ads before testing designs. Skeptics note that it doubles as a long promotion for the print company whose warehouse it was filmed in, and one reminds beginners that returns, lost packages and wrong orders still land on the seller."
+  },
+  "aoWUPR1VVzc": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers who already sell to Brazilian government buyers say it can pay, but warn about what the video skips: you usually buy the goods with your own money and are paid only after delivery and invoicing, payments can run late, and you need working capital, the right MEI activity codes, up-to-date company documents and an eye on the MEI annual revenue cap. Others add that products must match the specs exactly (expiry dates, certifications) and that freight and packaging eat into margins. The tone is overwhelmingly grateful, with many saying she gave away for free what paid courses charge for, though a few note she never showed the payment actually arriving."
+  },
+  "aq_-15fCd-0": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Comments are about Google's AI tools in general rather than selling avatar videos to businesses, and none discuss landing clients or pricing. A practical point raised is that some of the features shown fail or are limited unless you're on a paid plan, and a few viewers felt the episode played like a Google infomercial or covered basics. Most comments are warm praise for the guest as a clear, honest teacher."
   },
   "arNIvR7AXVE": {
    "status": "summarized",
@@ -336,15 +484,59 @@
    "date": "2026-11",
    "text": "The most-liked serious point is that her success didn't start with AI: it rests on many years in sales, a severance package and a lot of study and certifications. Others add that AI won't make anyone rich on its own; the real work is figuring out what you're good at and selling it. Overall, viewers found it inspiring."
   },
+  "czYheMQ0Jss": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most-liked comment points out that the video never shows any actual earnings and that the real offer is the creator's free live training, which leads to paid coaching. Several viewers report that the free downloadable files were broken or only reachable by signing up for the webinar, and practitioners say the hard part is client outreach, since cold email at scale gets flagged as spam, while AI usage credits run out fast. Overall the tone is skeptical, with many calling it fluff built to sell a course."
+  },
+  "d5xEGLrf3IM": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers value that the video shows real earnings rather than the headline hourly rate, and practitioners add what it skips: you only get paid when matched to a project, tasks have time caps, assessments are hard and failing can lock you out, and identity verification can stall for weeks. Many viewers outside the US and Canada learn they can't join this platform at all, and some ask about using a US relative's account or a proxy, which breaks these platforms' rules and risks losing the account and the pay. A thread of viewers also voices unease about training AI to replace jobs."
+  },
   "eGGFCqQuES0": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Comments are almost all about the creator's humor and building tips, such as putting a steel plate under the board to hold the magnets while the glue sets, or using bar magnets for an even hold. Nobody discusses selling these on Etsy, prices or profit, and a couple of viewers note the video skips how to cut the hanging slots on the back."
   },
+  "eJqTCBHR0BY": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers, mostly Spanish speakers, overwhelmingly praise the creator for showing her real channels and earnings, which they say most money gurus never do. Several say they're surprised how little some channels earn for the work involved, especially the recipe channel, and one asks how much goes to taxes. Beginners in the comments describe how hard it is to grow even one small channel, and a marketer notes that ad income is strongest in the last months of the year."
+  },
+  "edG3nhx3U0k": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The comments are full of people who work in these trades, and many say the video glosses over licensing, safety certifications, equipment costs and big established competitors. Several also point out that the presenter sells a paid program tied to his top pick.",
+   "gigs": {
+    "remote-run-residential-cleaning-business": "Cleaning-company owners say the hardest part is keeping reliable cleaners, margins are thin, and few cleaners will accept half of each job. One viewer reworks the video's numbers and finds the income claim doesn't add up once the cleaner's share and ad spend are counted, and another warns about workers' comp insurance.",
+    "foundation-repair-waterproofing-leadgen": "A viewer who works in waterproofing and foundation repair says the video misunderstands how the business works."
+   }
+  },
+  "f25UQrHhZo8": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Several viewers point out what the headline skips: the guest earned commissions on those sales, not the sales total, and she already ran a fashion business and was in a mentorship program before starting. Many say her appearance gives her an edge most people won't have, and some ask how a brand-new account with no followers gets started. A long-time stylist questions the quality of the products being pushed, and one affiliate worries the format makes it hard not to exaggerate."
+  },
+  "fN_2c_LPfX0": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "This comment section is mostly viewers typing the keyword the creator's pinned comment asks for, then getting a link to her free business plan, which leads to her paid program, so it says little about whether the method works. Among the real comments, a few coaches and course builders say pre-selling before building matches their own experience, while others ask what the video doesn't cover: where to host the community and how to find ideal clients to interview."
+  },
   "gRcBu8LyfGo": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers like the advice to sell a service first and use AI to deliver it rather than build an app, though one asks to see a one-person business that isn't AI automation or teaching others. Some point out the video is a funnel for the creator's own program, and many report the free training and download links wouldn't open. A beginner raises the trust problem the video skips: why a client would pay someone with no track record."
+  },
+  "ga_B6CjrZTI": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers' main point is that mass-production factories were the wrong first stop for one-off designs, and that sample studios, fashion students or independent makers could likely have built them. Several ask for the cost of the AI tools, which the video leaves out, and a few call it a long advertisement for the sourcing tool it features. The overall tone is positive, with many viewers offering ideas to make the designs work."
+  },
+  "h2MjhbwVKLk": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The question viewers keep asking is what this costs: the creator replies that he's on a paid monthly plan and that the tools aren't free, and others say usage limits on the AI model are tight. Viewers also note what the video leaves out (hosting, a backend, SEO and real store features), and the creator concedes that \"$10K website\" describes a style of site, not a price a client paid. Some find scroll-story sites annoying to use, and a handful of comments are plugs for other tools and books."
   },
   "hgCkiaz5yfA": {
    "status": "summarized",
@@ -355,6 +547,11 @@
    "status": "summarized",
    "date": "2026-11",
    "text": "Experienced woodworkers mostly agree with the video's sober take: when almost anyone can make something cheaply, there's little market, and craft work takes long hours per piece. Several say selling only ever subsidized their hobby, and that treating a hobby as a business can drain the fun out of it. One adds that finding straight lumber at the store eats real time."
+  },
+  "j2TZMFkj71Q": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Comments are almost entirely about the show itself: viewers love the format and the guest and mainly complain that episodes are released too far apart. Nobody discusses the sticker-membership business in practical terms (costs, churn or whether the paid-bootcamp funnel works for others), and the context that the host spends heavily on ads is noted mainly with amusement. A couple of familiar fake book-recommendation bot posts appear and can be ignored."
   },
   "jVOk8oc-a70": {
    "status": "summarized",
@@ -380,10 +577,40 @@
    "date": "2026-11",
    "text": "Viewers joke that the real business here is selling the AI setup, not what the AI earned, and several note that the guest seems far more technical than he claims (servers, Docker), so this is less beginner-friendly than it sounds. One thanks the host for being clear about the risks of the agent software used. Some book spam."
   },
+  "lZc30sUfx64": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "A large share of this comment section is look-alike book recommendations and product plugs, so read it with care. Among real viewers, the main frustration is that the skill file promised in the episode isn't linked or doesn't open, and some say the useful advice arrives late in a long episode. Others point out that the guest works on content full time, so his results may not carry over to someone fitting this around a job, though fans praise the narrow-versus-broad posting idea."
+  },
+  "lnMznu4SAEs": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most-liked doubt is that the real money here is the sponsored electric cutter, not the furniture; the creator replies that the promotion is labeled, and that each piece takes him well under an hour and is made only when someone orders. Makers add practical fixes the video skips: hot glue can fail in heat (wood glue or PVA lasts longer), cross the corrugation direction when laminating for strength, and stores give away cardboard free. Others note that cheap flat-pack furniture is tough price competition, though the tone overall is warm and encouraging."
+  },
+  "m-cifah2fV8": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Comments are full of practical build tips from crafters and woodworkers: alternate the direction of the cardboard's inner ribs for strength, glue raw edges directly before taping, and cover edges with paper strips instead of tape; bike shops are named as a source of large free cardboard. On selling, viewers suggest dorm rooms, van and RV builds, and custom storage, while a few say the asking price is off once your time is counted and ask how it holds up to water."
+  },
+  "mC3yQa4wYsU": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "The most common point is that making a PDF with AI is the easy part and getting buyers is the real problem: several viewers report little or no traffic and no sales, and many ask why anyone would pay for something they could ask a chatbot for. Several say Etsy has tightened its rules on AI-made and instructional downloads, so check Etsy's current policy before listing. In his replies the creator says his own sales come mainly from Pinterest traffic to several niche sites he already owns, and the pinned comment promotes his paid communities."
+  },
+  "mKFNXLik1ro": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Almost every comment asks for a buying link, which the creator answers with affiliate AliExpress links, so there's little real discussion of the businesses. The few practical notes: a viewer says the oil press cost far more when bought direct from a supplier than the price shown, another questions whether packaging comes with the heat sealer, and one points out that food laws make many of these machines hard to use legally. No one reports actually making money with any of the machines."
+  },
   "mPu04xk_YUI": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Viewers, many of them moms and burnt-out nurses looking for a way to work from home, mostly praise her practical, honest style. Questions the video leaves open: what she actually sells, whether digital printables still sell now that AI makes them easy to copy, how to handle taxes, and how payouts work outside the US. A couple of new shop owners say they're getting views but no sales yet; the pinned comment promotes her paid Sales Sprint program."
+  },
+  "mUz_tHYLhUs": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Much of this comment section is giveaway entries and copy-paste stories of stores suddenly earning thousands a month, so read it with care. Real viewers say what the week of sales doesn't show: traffic and ad costs are the hardest part, a few days of revenue isn't a lasting profit, the store builder used charges a monthly fee from the start, and showing a fake \"was\" price can break US pricing rules. Several ask to see the store a month or more later."
   },
   "mwYsapR6cYk": {
    "status": "summarized",
@@ -399,6 +626,11 @@
    "status": "summarized",
    "date": "2026-11",
    "text": "The most-liked comment says building the site is now the easy part; getting it to rank in search and draw traffic is the hard part. A viewer who runs ad-supported sites says the video skips recent Google ad-program changes and quality requirements, others call it a long ad for the site builder it promotes, and several warn that a video like this spawns a flood of copycat sites."
+  },
+  "nVgFbclwmSA": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "People already in the Amazon program say the big earnings in the episode are top performers, not typical results (the host agrees in a reply), that the standard commission is small, and that the easy early days are over. Many report being rejected or having videos denied with no reason given, though one says a fresh social account with strong engagement got approved. Skeptics note that the hosts sell a paid business plan for this idea, and viewers ask about taxes on free review products and how sales are credited when several creators review the same item."
   },
   "o17G_qad9w8": {
    "status": "summarized",
@@ -425,10 +657,20 @@
    "date": "2026-11",
    "text": "Mostly praise for the creator, plus a well-liked reaction that $500 a month would be plenty, never mind $500 a day. One viewer pushes back that ideas sold as passive income, such as vending machines, take far more work and selling than suggested."
   },
+  "sQQN53qx-VI": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Viewers who already publish on Amazon say writing the book is the easy part and getting it seen is the real work, often needing ads or a planned launch; several report only a few dollars in sales after uploading many books, and a couple say their publishing accounts were shut down without a clear reason. Many praise the creator's honesty, though one notes his paid book-writing software and mentorship fill the gaps the video leaves. Look-alike book-recommendation posts also appear and can be ignored."
+  },
   "srDpvEnGQg4": {
    "status": "summarized",
    "date": "2026-11",
    "text": "Almost entirely small creators cheering each other on and posting their view milestones, so it reads more like a support thread than feedback. One viewer says a similar approach earned them a modest income this year, mostly from a single video that took off."
+  },
+  "tpZOU1ugODQ": {
+   "status": "summarized",
+   "date": "2026-11",
+   "text": "Well-liked comments warn about the legal side the video doesn't cover: automatically collecting data from Facebook groups and Marketplace goes against Meta's terms, and selling the contact details can run into privacy laws, and one viewer says they once received a cease-and-desist for something similar. Others say spotting a buyer and a seller doesn't mean you can collect a fee for connecting them, and note the tool is only available in a few countries and hits usage limits. The rest is mainly congratulations on the host's new baby, plus the familiar point that people who teach a method rarely live off it."
   },
   "vOBKA8n15vg": {
    "status": "summarized",
