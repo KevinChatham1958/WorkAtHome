@@ -44478,43 +44478,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "simpler-cheaper-saas-vs-hated-incumbent-lazybooks-koerner",
-    "name": "Simpler, cheaper subscription software aimed at the customers of a widely disliked incumbent, validated with low-cost tests before building",
-    "title": "Simpler Rival to Hated Software",
-    "category": "Digital & subscription products",
-    "tags": [
-      "saas",
-      "software business",
-      "idea validation",
-      "landing page test",
-      "subscription"
-    ],
-    "cost": "Moderate startup cost (a domain, a landing page, $0-$300 in validation tests, plus developer time or an AI app builder; card and bank-link fees per customer)",
-    "found": "Chris Koerner",
-    "what": "Pick a big software company whose customers complain loudly (Koerner chose QuickBooks), have AI tools read hundreds of reviews and Reddit threads to find the top complaints, and build a stripped-down, cheaper version around just the features people say they can't live without. Before and during the build he ran cheap tests: a one-page signup site, a two-question survey (which features can't you live without, which could you skip), and he recommends texting business owners you know, paid poll panels like PickFu (about $1 an answer), small Facebook poll ads and a 'card test' landing page that takes a credit card before the product exists. His product, LazyBooks, charges $19 a month for up to three businesses, with bank links through Plaid and payments through Stripe. After launch he grows it with comparison articles, free directory listings and press releases.",
-    "pitch": "Koerner says angry reviewers 'wrote my marketing for me': the incumbent's price kept rising and its bank connection kept breaking, so a simpler, fixed-price product had an obvious pitch. He reports 663 signups and 414 cards on file in the first eight days, with running costs of roughly $1.60 per customer per month, and argues that the cheap tests can tell you in a few hundred dollars whether an idea is worth 15 months of work.",
-    "best": "People who know a software category's frustrations first-hand and either can build software, can partner with a developer, or are willing to learn an AI app builder for a small first version.",
-    "truth": "This is Koerner's own company, and he says plainly that he is biased. His launch numbers came mostly from a newsletter of about 270,000 people, which most beginners don't have, and at recording no money had been collected because of a 60-day free trial; he himself calls software a slow way to make money. The product took 15 months and a professional developer, and handling other people's financial data raises real security responsibilities. The validation tests are the most transferable part and cost little to try.",
-    "url": "https://www.youtube.com/watch?v=DLW3QCzqq_Y",
-    "video_title": "Find a Hated Giant, Simplify It. Steal Their Customers (I'm Doing It)",
-    "situation_tags": [
-      "Strictly in-home"
-    ],
-    "published": "2026-11-26",
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "nosales",
-      "nocamera",
-      "noinventory",
-      "novisits",
-      "lowcost"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "phone-tablet-screen-battery-repair-garage-fwmm",
     "name": "Phone and tablet screen and battery repair from a garage bench",
     "title": "Phone Screen Repair",
