@@ -22421,6 +22421,43 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "preorder-high-ticket-import-store-greenhouses",
+    "name": "Pre-order online store for a high-ticket imported product (backyard greenhouses)",
+    "title": "High-Ticket Pre-Order Store",
+    "category": "E-commerce",
+    "tags": [
+      "pre-orders",
+      "shopify store",
+      "high-ticket products",
+      "greenhouses",
+      "paid ads"
+    ],
+    "cost": "Moderate startup cost (ad spend of around $1,000 per customer, store setup, supplier deposits)",
+    "found": "David Heacock",
+    "what": "You find a large, proven product that is common in one country but little-known in another (in this case backyard greenhouses made in the Baltics and sold to American buyers), build a Shopify store and run paid ads to it. Customers pay up front for a pre-order with a 12 to 16 week delivery window, and the manufacturer builds and ships the order in the meantime. The guest says his store took one week to build, got a $2,500 first order on day three of ads, and now averages $4,600 per order. Because customers pay before the goods are made, the money from pre-orders funds the business instead of a bank loan.",
+    "pitch": "The guest says the product already had huge proof of concept, since 'almost every second house in Europe' has one, and that pre-orders let the business become 'our own bank' by collecting cash before paying for goods. He reports $1 million in the first 100 days and $11 million in roughly five months of this year.",
+    "best": "Someone with e-commerce and paid-ads experience, a supplier relationship, and enough cash to pay high customer acquisition costs while payouts clear.",
+    "truth": "The core idea, using pre-orders on expensive goods to fund inventory, is a real and widely used e-commerce tactic. The guest himself says this needs 'deep pockets': each customer cost at least $1,000 in ads, and Shopify held back his payouts once sales grew, which can sink an underfunded seller. Long delivery times also raise the risk of refund requests, chargebacks and consumer-protection complaints if orders arrive late. The revenue figures are the guest's own and unaudited, and he had a manufacturer connection and agency background most beginners won't have. No paid product is sold in this segment; the host runs a podcast and invites business owners to apply to appear.",
+    "url": "https://www.youtube.com/watch?v=Uwx7JQ5AQHE",
+    "video_title": "The Most Overlooked Businesses Anyone Could Start (With No Experience)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-11-13",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "ai-illustrated-childrens-story-books-kdp",
     "name": "AI-illustrated children's story books with consistent characters, sold on Amazon",
     "title": "AI Children's Story Books",
@@ -24357,6 +24394,41 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "alibaba-private-label-grooming-product-ship-from-garage",
+    "name": "Private-label product sourced on Alibaba and shipped from your own garage (men's beard grooming)",
+    "title": "Private-Label Product Shipped From Home",
+    "category": "E-commerce",
+    "tags": [
+      "private label",
+      "alibaba",
+      "shopify",
+      "men's grooming",
+      "product sourcing"
+    ],
+    "cost": "Moderate startup cost (about $5,000 for a first batch of 1,000 units, plus ad spend)",
+    "found": "David Heacock",
+    "what": "You test products with ads on a Shopify store, and when one sells you contact a manufacturer on Alibaba (the guest negotiated over WeChat) and order a first batch, in this case 1,000 electric beard straighteners for under about $5,000. You sell them online with paid ads and pack and ship every order yourself from a garage, taking the parcels to the post office each day. Once a batch sells, you reorder in larger quantities and add related grooming items such as shampoos, conditioners and beard oils.",
+    "pitch": "The guest says committing around $5,000 to a first batch is 'not that much money' and that anyone can save that from a job. He says the brand went from about $1,000 in month one to roughly $1 million a year within about 16 months, and that doing fulfillment himself taught him enough to later open a fulfillment business.",
+    "best": "Someone comfortable spending a few thousand dollars on stock and ads, with room at home to store boxes and time to pack orders daily.",
+    "truth": "Buying a small batch from an overseas manufacturer and selling it under your own brand is a legitimate, well-trodden model, and the steps described are realistic. The risk is concrete: you can be left with unsold inventory, and ad costs decide whether the product makes money at all. The guest had several failed businesses first and friends already succeeding in e-commerce who suggested the product niche, so his path was not a cold start. Growth numbers are his own and unaudited, and packing hundreds of orders a day gets physically demanding quickly. No paid product is sold in this segment.",
+    "url": "https://www.youtube.com/watch?v=Uwx7JQ5AQHE",
+    "video_title": "The Most Overlooked Businesses Anyone Could Start (With No Experience)",
+    "situation_tags": [
+      "E-commerce / fulfillment",
+      "Needs inventory storage"
+    ],
+    "published": "2026-11-13",
+    "filters": [
+      "older",
+      "parent",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noai"
+    ],
+    "cost_level": "Over $2,000"
   },
   {
     "id": "quilting-pattern-tutorial-books-kdp",
@@ -26777,6 +26849,79 @@
       "nocamera",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "niche-sport-ai-apps-influencers-paid-ads-starterstory",
+    "name": "Niche sport training apps grown with niche influencers, then paid ads",
+    "title": "Niche Sport App Scaling",
+    "category": "Digital & subscription products",
+    "tags": [
+      "subscription app",
+      "niche app",
+      "influencer marketing",
+      "paid ads",
+      "ios app"
+    ],
+    "cost": "Moderate startup cost (app development, influencer fees, paid ads tested at about $100 a day)",
+    "found": "Starter Story",
+    "what": "The founder builds subscription phone apps for narrow sports audiences, starting with a wrestling app, then copying the same concept for boxing and adding a fitness app built with an influencer partner. Growth came first from paying niche creators (wrestlers promoting a wrestling app), with early posts set up as collaboration posts so the brand looks established when negotiating rates. Once there was cash, he ran paid ads optimized for purchase events rather than installs, with one influencer who holds equity making ad videos only. Revenue comes mainly from yearly subscriptions paid up front, and he fixes weak conversion mostly by testing prices rather than reworking onboarding.",
+    "pitch": "The founder says the three apps together brought in about $117,000 in the last 28 days from around 11,000 paying users, up from about $17,000 a month a year earlier. He argues influencers are the best channel on a small budget because niche topics have their own creators, and that paid ads are the most predictable way to scale once you have money. Reusing one proven app concept in a new sport also helps with seasonality, since wrestling season only runs from November to February.",
+    "best": "Someone who can build or pay for a polished app and has a budget to test creators and ads, ideally with a connection to a specific sport or hobby community.",
+    "truth": "The revenue figures are the founder's own screenshots and have not been checked independently. This is a growth playbook for an app that already works. The video skips how the apps were built, so a beginner would still need development skills or a developer. Influencer deals and $100-a-day ad tests cost real money before you know whether an app will convert, and the founder admits that a niche sport app sells mostly in season. The channel offers a free app-ideas database as a lead magnet; nothing paid is pitched.",
+    "url": "https://www.youtube.com/watch?v=E_z1t_Iw9jM",
+    "video_title": "1 Playbook, 3 Apps, $120K/Month",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-25",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Over $2,000"
+  },
+  {
+    "id": "print-on-demand-car-enthusiast-shirts-facebook-groups",
+    "name": "Print-on-demand shirts for car enthusiasts sold through model-specific Facebook groups",
+    "title": "Car Enthusiast Print-on-Demand Shirts",
+    "category": "Physical & print products",
+    "tags": [
+      "print on demand",
+      "t-shirts",
+      "car enthusiasts",
+      "facebook groups",
+      "niche designs"
+    ],
+    "cost": "Near-zero cost (design time; the platform prints and ships)",
+    "found": "David Heacock",
+    "what": "You create graphics for a specific car crowd, such as Ford Mustang owners, and put them on shirts through a print-on-demand platform (the guest used Teespring), which prints and ships each order so you hold no stock. You then share the design in large Facebook groups devoted to that car model, where members who love the car buy it. The guest priced low to make sure designs sold and earned about 50 cents to a dollar per shirt.",
+    "pitch": "The guest says joining groups with tens of thousands of fans of one car was like fishing in a barrel: he would post a Mustang design and around 100 people would buy it. He says he made about $2,500 in profit in his first month this way, and it later led him to start a custom hat business.",
+    "best": "Car fans or hobby designers who are active in enthusiast communities and want a no-inventory side project.",
+    "truth": "Selling niche designs to a passionate community is one of the more realistic print-on-demand approaches, because the audience is already gathered in one place. This happened around 2018; many Facebook groups now ban or limit sales posts, so check each group's rules before posting. Margins of under a dollar per shirt mean you need a lot of sales for meaningful income, and car logos and model names can be trademarked, so original artwork is safer than brand marks. The $2,500 figure is the guest's own and unverified. No paid product is sold in this segment.",
+    "url": "https://www.youtube.com/watch?v=Uwx7JQ5AQHE",
+    "video_title": "The Most Overlooked Businesses Anyone Could Start (With No Experience)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-13",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -29775,6 +29920,76 @@
     "video_title": "15 Weird Machines You Can Import from China to Start a Business from Your Garage",
     "published": "2026-11-15",
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "gamified-screen-time-subscription-app",
+    "name": "Gamified single-purpose subscription app (screen-time pet)",
+    "title": "Gamified Subscription App",
+    "category": "Digital & subscription products",
+    "tags": [
+      "mobile app",
+      "subscription app",
+      "ios app",
+      "app business",
+      "screen time"
+    ],
+    "cost": "Low to moderate startup cost (developer account and tools; paid ads and influencer content to scale)",
+    "found": "Starter Story",
+    "what": "Build a simple mobile app that solves one problem you personally have and sell it on annual subscriptions. The founder interviewed made a screen-time app with a digital pet brain that \"rots\" the more you use distracting apps, adding a small bit of friction before opening them. He built it in a few weeks, launched to an Instagram following he had grown beforehand, and scaled with influencer content and paid ads, studying analytics to find what his most engaged users did. The episode says it grew from about $10K to about $400K a month in roughly a year.",
+    "pitch": "The founder says a focused utility app with one core function, used daily or with high lifetime value, is the best first bet, and that small onboarding and paywall experiments compound over time.",
+    "best": "People who can build or manage app development (or have a technical co-founder), already have some audience or ad budget, and can stay with one product for a long time.",
+    "truth": "The revenue figures are the founder's own and unaudited, and this is a standout outcome, not a typical one; most consumer apps earn little. His launch leaned heavily on about 100,000+ Instagram followers built beforehand, which most beginners don't have, and growth came from paid ads and influencers, which cost money. The advice (solve your own problem, watch analytics, run many small experiments) is sound. The interview channel promotes its own free idea database in the episode.",
+    "url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
+    "video_title": "How I Built It: $400K/Month iOS App",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-01",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "software-implementation-partner",
+    "name": "Certified software implementation partner",
+    "title": "Software Implementation Partner",
+    "category": "Local & professional services",
+    "tags": [
+      "consulting",
+      "certification needed",
+      "B2B software"
+    ],
+    "cost": "Low startup cost, often free certification",
+    "found": "David Heacock",
+    "what": "Get certified on a complex B2B software platform, like ServiceTitan, NetSuite, or HubSpot, then get paid by that software company's own customers to set it up, train their team, and make sure it actually gets used.",
+    "pitch": "The software company has already found the customers, your job is making sure the tool actually works for them, which many businesses struggle to do alone.",
+    "best": "Someone willing to commit to deeply learning one specific software platform before expecting to earn from it.",
+    "truth": "A reasonable, learnable model, but it does require a real time investment becoming genuinely expert in one platform before the first client, this isn't a same-week income source.",
+    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
+    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-06-19",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "tai-chi-for-seniors-illustrated-books-kdp",
@@ -32941,40 +33156,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "software-implementation-partner",
-    "name": "Certified software implementation partner",
-    "title": "Software Implementation Partner",
-    "category": "Local & professional services",
-    "tags": [
-      "consulting",
-      "certification needed",
-      "B2B software"
-    ],
-    "cost": "Low startup cost, often free certification",
-    "found": "David Heacock",
-    "what": "Get certified on a complex B2B software platform, like ServiceTitan, NetSuite, or HubSpot, then get paid by that software company's own customers to set it up, train their team, and make sure it actually gets used.",
-    "pitch": "The software company has already found the customers, your job is making sure the tool actually works for them, which many businesses struggle to do alone.",
-    "best": "Someone willing to commit to deeply learning one specific software platform before expecting to earn from it.",
-    "truth": "A reasonable, learnable model, but it does require a real time investment becoming genuinely expert in one platform before the first client, this isn't a same-week income source.",
-    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
-    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
-    "situation_tags": [
-      "Home office, client-facing"
-    ],
-    "published": "2026-06-19",
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits",
-      "noai"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "ai-voice-receptionist-for-realtors-loom-free-trial-nnee",
     "name": "AI voice receptionist for top realtors, sold with a personalized Loom and free trial",
     "title": "AI Voice Receptionist for Realtors",
@@ -33225,42 +33406,6 @@
     "video_title": "Selling EBooks with Claude Changed My Life (DON'T Sell on Etsy)",
     "published": "2026-10-12",
     "cost_level": "Under $100"
-  },
-  {
-    "id": "gamified-screen-time-subscription-app",
-    "name": "Gamified single-purpose subscription app (screen-time pet)",
-    "title": "Gamified Subscription App",
-    "category": "Digital & subscription products",
-    "tags": [
-      "mobile app",
-      "subscription app",
-      "ios app",
-      "app business",
-      "screen time"
-    ],
-    "cost": "Low to moderate startup cost (developer account and tools; paid ads and influencer content to scale)",
-    "found": "Starter Story",
-    "what": "Build a simple mobile app that solves one problem you personally have and sell it on annual subscriptions. The founder interviewed made a screen-time app with a digital pet brain that \"rots\" the more you use distracting apps, adding a small bit of friction before opening them. He built it in a few weeks, launched to an Instagram following he had grown beforehand, and scaled with influencer content and paid ads, studying analytics to find what his most engaged users did. The episode says it grew from about $10K to about $400K a month in roughly a year.",
-    "pitch": "The founder says a focused utility app with one core function, used daily or with high lifetime value, is the best first bet, and that small onboarding and paywall experiments compound over time.",
-    "best": "People who can build or manage app development (or have a technical co-founder), already have some audience or ad budget, and can stay with one product for a long time.",
-    "truth": "The revenue figures are the founder's own and unaudited, and this is a standout outcome, not a typical one; most consumer apps earn little. His launch leaned heavily on about 100,000+ Instagram followers built beforehand, which most beginners don't have, and growth came from paid ads and influencers, which cost money. The advice (solve your own problem, watch analytics, run many small experiments) is sound. The interview channel promotes its own free idea database in the episode.",
-    "url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
-    "video_title": "How I Built It: $400K/Month iOS App",
-    "situation_tags": [
-      "Strictly in-home"
-    ],
-    "published": "2026-11-01",
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "nosales",
-      "noinventory",
-      "novisits",
-      "noai"
-    ],
-    "cost_level": "$100\u2013$500"
   },
   {
     "id": "refurbish-and-resell-used-phones",
@@ -33649,6 +33794,114 @@
     "published": "2026-04-29",
     "filters": [
       "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "solo-ai-assisted-idle-mobile-game",
+    "name": "Building a small niche mobile game on your own with AI coding help, monetized through optional in-app purchases",
+    "title": "Niche Mobile Game",
+    "category": "Digital & subscription products",
+    "tags": [
+      "indie mobile game",
+      "idle RPG",
+      "AI-assisted coding",
+      "in-app purchases",
+      "Reddit marketing",
+      "solo developer"
+    ],
+    "cost": "Low (about $500/month for game assets, freelance art and subscriptions; $0 on ads)",
+    "found": "Starter Story",
+    "what": "Build a small free-to-play mobile game by yourself for a specific niche of players you already understand, using AI coding tools (Cursor, ChatGPT) to write most of the code. Make money through optional in-app purchases that unlock premium features or speed up progress. The featured developer, a former Meta engineering manager who hadn't coded in four years, built a text-based idle RPG for fans of incremental games like RuneScape. He bought ready-made art from asset stores (Unity Asset Store, GameDev Market), hired freelancers on Fiverr/Upwork for icons, screenshots and videos, and ran the backend on Firebase.",
+    "pitch": "The developer reports about $13,000/month on average (over $150,000 in the past year) from only 3,500-4,000 monthly active players, with roughly 50,000 total downloads, a 6% paying conversion rate and about $3 in revenue per active user. His argument is that you don't need a hit game: a small audience that genuinely loves a niche genre can support a full-time income. He spent nothing on ads. His revenue jumped from about $1,000 to $10,000 a month after a single Reddit post, and he found that posts drawing the most criticism brought in the most new players. He also found in-app prices between $4.99 and $9.99 convert best.",
+    "best": "Someone who plays and deeply understands a particular game genre, is comfortable learning to build software with AI help, and can accept a slow, uncertain start. It suits people who can keep a day job while testing, as the developer did before quitting.",
+    "truth": "The figures are self-reported in an interview on a channel that promotes indie-builder success stories, and they weren't shown in a way that can be independently checked, though the game itself is real and publicly available. This is one success case; most indie mobile games earn little or nothing, and his result depended heavily on one Reddit post taking off, which he says wasn't consistent. His 12 years as a software engineer at Amazon and Meta almost certainly made the AI-assisted build far easier than it would be for a true beginner. The strategic advice (build for a niche you know, launch early, focus on keeping players before monetizing) is sound and widely shared among indie developers.",
+    "url": "https://www.youtube.com/watch?v=axH1e2cZSrw",
+    "video_title": "This app replaced my 9-5 ($155K/year)",
+    "published": "2026-09-27",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "ai-personalized-kids-storybooks-printify-etsy-annie",
+    "name": "AI-illustrated personalized children's books sold on Etsy through Printify print-on-demand",
+    "title": "Personalized Kids' Books on Etsy",
+    "category": "Physical & print products",
+    "tags": [
+      "personalized books",
+      "print on demand",
+      "etsy",
+      "printify",
+      "children's books"
+    ],
+    "cost": "Very low startup cost (Etsy listing fees, AI image tool, Canva)",
+    "found": "Its Annie",
+    "what": "You write a short children's story with ChatGPT in which the main character's name can be changed, then generate matching illustrations from a character sheet with an AI image tool. Pages are laid out in Canva at Printify's print size (2,400 by 2,400 pixels for an 8x8 inch softcover), upscaled, and uploaded to a Printify book blank. The book is listed on Etsy; when someone orders, you put the child's name into the Canva template and send the updated pages to Printify, which prints and ships it. Ideas come from looking at what parents are already buying, such as princess costumes, and making a book to match.",
+    "pitch": "The creator shows Etsy listings that the Profit Tree research tool estimates sell more than 200 copies a month, and a shop of only 63 listings estimated at over $49,000 a month. Because Printify prints and ships each copy, there is no inventory, and she says personalized, identity-based gifts sell well with parents.",
+    "best": "Someone patient with layout and detail who likes children's stories, and who can handle each personalized order within Etsy's processing time.",
+    "truth": "The sales figures are estimates from a third-party tool, not the shops' real numbers, and the busiest examples are Christmas books, so sales can be seasonal. Every order needs a manual name swap and re-upload, which is time-consuming at volume and easy to get wrong. Etsy requires sellers to disclose AI-generated artwork and production partners, and buyers may notice illustrations that look AI-made. Printing and shipping costs on books leave a thinner margin than on simpler print-on-demand items. The creator uses affiliate links (including a Printify discount code) and says she earns a commission.",
+    "url": "https://www.youtube.com/watch?v=p0OVrQBkdYE",
+    "video_title": "Easy AI Side Hustles You Can Do At NIGHT\ud83c\udf19",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-11-25",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "bookkeeping-payroll-services",
+    "name": "AI-leveraged bookkeeping and payroll services",
+    "title": "AI Bookkeeping and Payroll",
+    "category": "Local & professional services",
+    "tags": [
+      "consulting",
+      "AI tools",
+      "recurring revenue",
+      "low startup cost"
+    ],
+    "cost": "Low startup cost, software subscriptions only",
+    "found": "David Heacock",
+    "what": "Document-heavy, recurring back-office services, bookkeeping, medical billing, or payroll, where AI now handles much of the document processing, letting one person serve more clients than before. No accounting license is required, just tool fluency and a chosen niche.",
+    "pitch": "This work is recurring by nature, businesses need it every month, not once, and AI tools have lowered the manual workload significantly compared to a few years ago.",
+    "best": "Someone comfortable learning bookkeeping or payroll software and who wants steady, recurring client relationships over flashier project work.",
+    "truth": "This is a solid, learnable option, though it's more operational than strategic compared to something like fractional executive work. It requires real comfort with financial recordkeeping, not just general business sense.",
+    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
+    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-06-19",
+    "filters": [
+      "older",
+      "parent",
       "health",
       "outside",
       "lowcost",
@@ -36845,42 +37098,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "bookkeeping-payroll-services",
-    "name": "AI-leveraged bookkeeping and payroll services",
-    "title": "AI Bookkeeping and Payroll",
-    "category": "Local & professional services",
-    "tags": [
-      "consulting",
-      "AI tools",
-      "recurring revenue",
-      "low startup cost"
-    ],
-    "cost": "Low startup cost, software subscriptions only",
-    "found": "David Heacock",
-    "what": "Document-heavy, recurring back-office services, bookkeeping, medical billing, or payroll, where AI now handles much of the document processing, letting one person serve more clients than before. No accounting license is required, just tool fluency and a chosen niche.",
-    "pitch": "This work is recurring by nature, businesses need it every month, not once, and AI tools have lowered the manual workload significantly compared to a few years ago.",
-    "best": "Someone comfortable learning bookkeeping or payroll software and who wants steady, recurring client relationships over flashier project work.",
-    "truth": "This is a solid, learnable option, though it's more operational than strategic compared to something like fractional executive work. It requires real comfort with financial recordkeeping, not just general business sense.",
-    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
-    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
-    "situation_tags": [
-      "Strictly in-home"
-    ],
-    "published": "2026-06-19",
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "lowcost",
-      "nosales",
-      "nocamera",
-      "noinventory",
-      "novisits"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "ai-voice-agent-real-estate-listings",
     "name": "AI phone voice assistant for real estate listing calls",
     "title": "AI Voice Assistant for Listings",
@@ -37114,40 +37331,6 @@
       "novisits"
     ],
     "cost_level": "Under $100"
-  },
-  {
-    "id": "solo-ai-assisted-idle-mobile-game",
-    "name": "Building a small niche mobile game on your own with AI coding help, monetized through optional in-app purchases",
-    "title": "Niche Mobile Game",
-    "category": "Digital & subscription products",
-    "tags": [
-      "indie mobile game",
-      "idle RPG",
-      "AI-assisted coding",
-      "in-app purchases",
-      "Reddit marketing",
-      "solo developer"
-    ],
-    "cost": "Low (about $500/month for game assets, freelance art and subscriptions; $0 on ads)",
-    "found": "Starter Story",
-    "what": "Build a small free-to-play mobile game by yourself for a specific niche of players you already understand, using AI coding tools (Cursor, ChatGPT) to write most of the code. Make money through optional in-app purchases that unlock premium features or speed up progress. The featured developer, a former Meta engineering manager who hadn't coded in four years, built a text-based idle RPG for fans of incremental games like RuneScape. He bought ready-made art from asset stores (Unity Asset Store, GameDev Market), hired freelancers on Fiverr/Upwork for icons, screenshots and videos, and ran the backend on Firebase.",
-    "pitch": "The developer reports about $13,000/month on average (over $150,000 in the past year) from only 3,500-4,000 monthly active players, with roughly 50,000 total downloads, a 6% paying conversion rate and about $3 in revenue per active user. His argument is that you don't need a hit game: a small audience that genuinely loves a niche genre can support a full-time income. He spent nothing on ads. His revenue jumped from about $1,000 to $10,000 a month after a single Reddit post, and he found that posts drawing the most criticism brought in the most new players. He also found in-app prices between $4.99 and $9.99 convert best.",
-    "best": "Someone who plays and deeply understands a particular game genre, is comfortable learning to build software with AI help, and can accept a slow, uncertain start. It suits people who can keep a day job while testing, as the developer did before quitting.",
-    "truth": "The figures are self-reported in an interview on a channel that promotes indie-builder success stories, and they weren't shown in a way that can be independently checked, though the game itself is real and publicly available. This is one success case; most indie mobile games earn little or nothing, and his result depended heavily on one Reddit post taking off, which he says wasn't consistent. His 12 years as a software engineer at Amazon and Meta almost certainly made the AI-assisted build far easier than it would be for a true beginner. The strategic advice (build for a niche you know, launch early, focus on keeping players before monetizing) is sound and widely shared among indie developers.",
-    "url": "https://www.youtube.com/watch?v=axH1e2cZSrw",
-    "video_title": "This app replaced my 9-5 ($155K/year)",
-    "published": "2026-09-27",
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "nosales",
-      "nocamera",
-      "noinventory",
-      "novisits"
-    ],
-    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "online-skills-tutoring-local-to-global",
@@ -37506,6 +37689,40 @@
       "outside",
       "lowcost",
       "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "subscription-ai-website-tools-local-business",
+    "name": "Subscription-based custom AI website tools for local businesses",
+    "title": "AI Website Tools Subscription",
+    "category": "Local & professional services",
+    "tags": [
+      "AI tools",
+      "web design",
+      "local business",
+      "recurring revenue"
+    ],
+    "cost": "Low startup cost (AI coding tool subscription)",
+    "found": "Vendasta",
+    "what": "Building custom, AI-generated tools and dashboards into local business websites, such as ROI-tracking analytics, AI-powered booking systems, or before-and-after photo visualizers, sold as an ongoing monthly subscription with no contract, rather than a one-time website sale.",
+    "pitch": "The presenter, a web agency owner, walks through several real client examples: a car-detailing site with a custom value-from-your-website dashboard calculating estimated revenue from bookings, a bridal shop with a custom booking and CRM system replacing a broken WordPress plugin, and a live, on-camera rebuild of a cookie business's homepage from a single set of Claude Code prompts, roughly 150 iterations, built around what would actually drive revenue for that specific business, not just visual design. Pricing is public and structured as a simple monthly fee, $250 to $450 depending on client, with no upfront cost and cancel-anytime terms.",
+    "best": "Someone with real web design or AI-coding ability willing to build custom, business-specific tools per client rather than reusing one templated product, and comfortable with a no-contract model that trades short-term security for long-term retention.",
+    "truth": "The specific conversion and churn figures cited, over 90% conversion, under 2% monthly churn, and the claim of doubled revenue this year, are self-reported by the guest without account verification shown on screen. The demonstrated live build, from a URL and plain-language instructions to a finished custom homepage in one sitting, is shown directly and is a real, verifiable capability of the AI coding tool used.",
+    "url": "https://www.youtube.com/watch?v=aYx8t2vWR8s",
+    "video_title": "Nobody Wants A Website (Sell This $250/Month AI System Instead)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-08-20",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
       "nocamera",
       "noinventory",
       "novisits"
@@ -38552,40 +38769,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "subscription-ai-website-tools-local-business",
-    "name": "Subscription-based custom AI website tools for local businesses",
-    "title": "AI Website Tools Subscription",
-    "category": "Local & professional services",
-    "tags": [
-      "AI tools",
-      "web design",
-      "local business",
-      "recurring revenue"
-    ],
-    "cost": "Low startup cost (AI coding tool subscription)",
-    "found": "Vendasta",
-    "what": "Building custom, AI-generated tools and dashboards into local business websites, such as ROI-tracking analytics, AI-powered booking systems, or before-and-after photo visualizers, sold as an ongoing monthly subscription with no contract, rather than a one-time website sale.",
-    "pitch": "The presenter, a web agency owner, walks through several real client examples: a car-detailing site with a custom value-from-your-website dashboard calculating estimated revenue from bookings, a bridal shop with a custom booking and CRM system replacing a broken WordPress plugin, and a live, on-camera rebuild of a cookie business's homepage from a single set of Claude Code prompts, roughly 150 iterations, built around what would actually drive revenue for that specific business, not just visual design. Pricing is public and structured as a simple monthly fee, $250 to $450 depending on client, with no upfront cost and cancel-anytime terms.",
-    "best": "Someone with real web design or AI-coding ability willing to build custom, business-specific tools per client rather than reusing one templated product, and comfortable with a no-contract model that trades short-term security for long-term retention.",
-    "truth": "The specific conversion and churn figures cited, over 90% conversion, under 2% monthly churn, and the claim of doubled revenue this year, are self-reported by the guest without account verification shown on screen. The demonstrated live build, from a URL and plain-language instructions to a finished custom homepage in one sitting, is shown directly and is a real, verifiable capability of the AI coding tool used.",
-    "url": "https://www.youtube.com/watch?v=aYx8t2vWR8s",
-    "video_title": "Nobody Wants A Website (Sell This $250/Month AI System Instead)",
-    "situation_tags": [
-      "Home office, client-facing"
-    ],
-    "published": "2026-08-20",
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "commission-content-management-for-instagram-experts",
     "name": "Writing AI-assisted content for experts who already sell, paid by commission",
     "title": "Commission-Based Content Writing",
@@ -38762,6 +38945,115 @@
       "nocamera",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "consumer-app-organic-video-formats-ugc-creators",
+    "name": "Consumer subscription app grown with organic short-form video and paid UGC creators",
+    "title": "Consumer App Video Growth",
+    "category": "Digital & subscription products",
+    "tags": [
+      "mobile app",
+      "app marketing",
+      "tiktok",
+      "ugc creators",
+      "subscription app"
+    ],
+    "cost": "Low startup cost (app store accounts and free posting at first; a few thousand dollars once you pay creators)",
+    "found": "Starter Story",
+    "what": "You build a consumer mobile app that earns subscription revenue and grow it mainly with organic short-form video on TikTok and Instagram rather than paid ads. The guests behind the communication-skills app Gleam lay out formats to test: talking head, skits, animations, challenges, wall-of-text, founder-led videos, series, memes and, best of all, product demos that show the app working. You post your own videos first until one format gets views, downloads and can be repeated, then hire UGC creators found on Reddit, university clubs, creator platforms or by DM. They suggest paying $10-$25 per video with a minimum view count, plus about $0.50-$0.80 per thousand views as milestone bonuses.",
+    "pitch": "The guests say this framework took their app to top 10 in its App Store category and over $1 million in annual recurring revenue, with more than 500 million views across social media. They argue organic is the cheapest place to start, that one working format is enough to reach $100,000 a month, and that a video that converts organically can later be reused as a paid ad.",
+    "best": "People who can build or commission a simple app and are willing to post short videos daily, often on camera, and test formats patiently.",
+    "truth": "The revenue and view numbers are the guests' own and unaudited, and they come from engineers who already knew how to build apps. The video covers distribution only, not how to build the app or choose an idea, and the guests admit most videos fail to convert and that apps which are naturally viral have a big head start. Paying creators and keeping good ones from better-funded competitors takes money and relationship work. The channel offers a free cheat sheet in the description as a sign-up incentive.",
+    "url": "https://www.youtube.com/watch?v=N2oWiwbBnmQ",
+    "video_title": "We Built a $2M App: This is How We Grew It",
+    "situation_tags": [
+      "Strictly in-home",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-10-29",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "faceless-ai-travel-guide-youtube-travelpayouts-annie",
+    "name": "Faceless AI-voiced travel guide YouTube channel monetized with travel affiliate links",
+    "title": "Faceless Travel Guide Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "faceless youtube",
+      "travel channel",
+      "travel affiliate",
+      "ai voiceover",
+      "stock footage"
+    ],
+    "cost": "Very low startup cost (AI voice subscription, optional Canva for stock footage)",
+    "found": "Its Annie",
+    "what": "You run a YouTube channel of travel and relocation videos aimed at older viewers, such as warm winter escapes or where to go instead of a popular destination. Scripts are written with AI, voiced with ElevenLabs, and edited from free stock footage (Pixabay, Pexels, Mixkit or Canva) with text on screen, so you never film or travel. Money comes from YouTube ads once monetized, and before that from travel affiliate links through Travelpayouts (hotels, flights, tours, car rentals), eSIM and VPN programs. You can also sell itineraries, Notion travel planners, run a newsletter or sell print-on-demand travel accessories.",
+    "pitch": "The creator points to a channel of this kind with over 2 million views in a month, and another that reached 8,000 subscribers and over 1 million views in 3 months. She says travel content for older audiences earns around $8 or more per 1,000 views, sometimes $20, and that affiliate commissions let the channel earn before it is accepted into the YouTube Partner Program.",
+    "best": "Someone who enjoys researching destinations and can publish steadily without showing their face, and who is willing to wait months for results.",
+    "truth": "The view counts come from public data, but the earnings per 1,000 views are ballpark figures and the income from these channels is estimated, not shown. YouTube limits or refuses monetization for repetitive, mass-produced content, so AI-voiced stock footage channels need real research and original scripting to stay safe. Travel booking commissions are usually small percentages and depend on viewers actually booking. The creator mentions a Claude Code tool she built to find ideas and edit videos, but doesn't show how to set it up. Some of her links are affiliate links.",
+    "url": "https://www.youtube.com/watch?v=p0OVrQBkdYE",
+    "video_title": "Easy AI Side Hustles You Can Do At NIGHT\ud83c\udf19",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-25",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "compliance-risk-elimination-services",
+    "name": "Compliance and risk-elimination services",
+    "title": "Compliance and Risk Services",
+    "category": "Local & professional services",
+    "tags": [
+      "consulting",
+      "compliance",
+      "certification needed",
+      "low startup cost"
+    ],
+    "cost": "Low startup cost",
+    "found": "David Heacock",
+    "what": "You become the specialized expert businesses pay to eliminate regulatory risk, things like product compliance certification, HIPAA compliance, OSHA workplace safety, or R&D tax credit paperwork. Done well, this work can save a company millions in fines or lawsuits; done poorly, it can cost them just as much.",
+    "pitch": "Heacock ranks this as his top category because it hits every trait that supports premium pricing at once: the work is recurring, it's genuinely painful for the business to do themselves, it's document-heavy, which plays well with AI-assisted tools, and, most importantly, the customer's name and reputation is on the line if it's done wrong. That combination means businesses will pay well above what the raw hours would suggest.",
+    "best": "Someone with real experience who is willing to specialize deeply in one regulatory area rather than staying a generalist.",
+    "truth": "In the video, Heacock uses a real anecdote to ground the pitch, he mentions paying $33,600 for this kind of service himself, which shows he's speaking from firsthand experience as a buyer. But when he ranks this category as the single best remote business opportunity, that ranking is his own opinion, not an audited industry statistic.",
+    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
+    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-06-19",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -41963,41 +42255,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "compliance-risk-elimination-services",
-    "name": "Compliance and risk-elimination services",
-    "title": "Compliance and Risk Services",
-    "category": "Local & professional services",
-    "tags": [
-      "consulting",
-      "compliance",
-      "certification needed",
-      "low startup cost"
-    ],
-    "cost": "Low startup cost",
-    "found": "David Heacock",
-    "what": "You become the specialized expert businesses pay to eliminate regulatory risk, things like product compliance certification, HIPAA compliance, OSHA workplace safety, or R&D tax credit paperwork. Done well, this work can save a company millions in fines or lawsuits; done poorly, it can cost them just as much.",
-    "pitch": "Heacock ranks this as his top category because it hits every trait that supports premium pricing at once: the work is recurring, it's genuinely painful for the business to do themselves, it's document-heavy, which plays well with AI-assisted tools, and, most importantly, the customer's name and reputation is on the line if it's done wrong. That combination means businesses will pay well above what the raw hours would suggest.",
-    "best": "Someone with real experience who is willing to specialize deeply in one regulatory area rather than staying a generalist.",
-    "truth": "In the video, Heacock uses a real anecdote to ground the pitch, he mentions paying $33,600 for this kind of service himself, which shows he's speaking from firsthand experience as a buyer. But when he ranks this category as the single best remote business opportunity, that ranking is his own opinion, not an audited industry statistic.",
-    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
-    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
-    "situation_tags": [
-      "Home office, client-facing"
-    ],
-    "published": "2026-06-19",
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits",
-      "noai"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "gohighlevel-lead-system-not-website-positioning",
     "name": "Selling local businesses a 'lead-converting system' (not 'a website') built in GoHighLevel, for $300-500/month",
     "title": "Lead-Converting System for Local Businesses",
@@ -42242,43 +42499,6 @@
       "novisits"
     ],
     "cost_level": "Under $100"
-  },
-  {
-    "id": "consumer-app-organic-video-formats-ugc-creators",
-    "name": "Consumer subscription app grown with organic short-form video and paid UGC creators",
-    "title": "Consumer App Video Growth",
-    "category": "Digital & subscription products",
-    "tags": [
-      "mobile app",
-      "app marketing",
-      "tiktok",
-      "ugc creators",
-      "subscription app"
-    ],
-    "cost": "Low startup cost (app store accounts and free posting at first; a few thousand dollars once you pay creators)",
-    "found": "Starter Story",
-    "what": "You build a consumer mobile app that earns subscription revenue and grow it mainly with organic short-form video on TikTok and Instagram rather than paid ads. The guests behind the communication-skills app Gleam lay out formats to test: talking head, skits, animations, challenges, wall-of-text, founder-led videos, series, memes and, best of all, product demos that show the app working. You post your own videos first until one format gets views, downloads and can be repeated, then hire UGC creators found on Reddit, university clubs, creator platforms or by DM. They suggest paying $10-$25 per video with a minimum view count, plus about $0.50-$0.80 per thousand views as milestone bonuses.",
-    "pitch": "The guests say this framework took their app to top 10 in its App Store category and over $1 million in annual recurring revenue, with more than 500 million views across social media. They argue organic is the cheapest place to start, that one working format is enough to reach $100,000 a month, and that a video that converts organically can later be reused as a paid ad.",
-    "best": "People who can build or commission a simple app and are willing to post short videos daily, often on camera, and test formats patiently.",
-    "truth": "The revenue and view numbers are the guests' own and unaudited, and they come from engineers who already knew how to build apps. The video covers distribution only, not how to build the app or choose an idea, and the guests admit most videos fail to convert and that apps which are naturally viral have a big head start. Paying creators and keeping good ones from better-funded competitors takes money and relationship work. The channel offers a free cheat sheet in the description as a sign-up incentive.",
-    "url": "https://www.youtube.com/watch?v=N2oWiwbBnmQ",
-    "video_title": "We Built a $2M App: This is How We Grew It",
-    "situation_tags": [
-      "Strictly in-home",
-      "Requires hiring or managing others"
-    ],
-    "published": "2026-10-29",
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "nosales",
-      "noinventory",
-      "novisits",
-      "noai"
-    ],
-    "cost_level": "$100\u2013$500"
   },
   {
     "id": "home-phone-screen-repair-service",
@@ -42640,6 +42860,42 @@
       "novisits"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "vertical-ai-employee-agency-flat-monthly-retainer-orgo",
+    "name": "Vertical AI 'employee' agency for established businesses (flat monthly retainer)",
+    "title": "Vertical AI Employee Agency",
+    "category": "AI & automation",
+    "tags": [
+      "ai agents",
+      "ai agency",
+      "automation",
+      "b2b services",
+      "retainer"
+    ],
+    "cost": "Low startup cost (AI model and cloud computer subscriptions; guest says no ads or funnel needed to start)",
+    "found": "Vendasta",
+    "what": "You set up AI agents that act like digital employees for an established business, each with memory, a knowledge base, its own email inbox and a cloud computer, and that talk to the owner through email, text or Slack. On a discovery call you have the owner screen-share the repetitive task they hate (quotes, data entry, catalog scraping, invoicing) and turn it into an agent workflow, aiming to deliver something useful overnight in the first 24 hours. The guest, Nick of Y Combinator-backed Orgo, charges a flat $5,000 a month covering unlimited agents and tokens and adds a new workflow every week. He mentions cheaper alternatives: a generic inbox-and-calendar assistant around $500 a month, or a one-time $3,000 install plus a few hundred dollars a month of upkeep.",
+    "pitch": "The guest says real businesses doing a couple of million a year pay far more willingly than startups or developers, and that niche workflows are something the big AI companies will never build. He says he closed his first $3,500 client within a week by messaging 50 people in his phone contacts, and suggests hand-written LinkedIn messages to about 200 new connections a week if you have no network. He argues that packaging an agent so the client can resell it to their own customers makes the client very unlikely to cancel.",
+    "best": "People with solid technical comfort and business sense who are willing to do discovery calls and ongoing client work with established small and mid-sized businesses.",
+    "truth": "The idea of building custom AI automations for specific industries is real, and the advice to start with people you know and to find the owner's most tedious task is practical. The $5,000-a-month price and the quick first sale are the guest's own unaudited figures, and he runs a funded startup with technical skill most beginners don't have. He openly describes a client cancelling after general tools like Claude caught up, a real risk for anyone selling AI services. The video is published by Vendasta, a software company that sells a platform to agencies, and the guest co-founded Orgo, the cloud-computer product he describes using, so both have a commercial interest. Expect sales calls, ongoing client support and responsibility for agents that touch a client's email, systems and money.",
+    "url": "https://www.youtube.com/watch?v=uolZIg-b0qM",
+    "video_title": "OpenAI Will Never Build This $5K/Month Business",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-10-28",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "facebook-reaction-content-monetization",
@@ -43656,42 +43912,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "vertical-ai-employee-agency-flat-monthly-retainer-orgo",
-    "name": "Vertical AI 'employee' agency for established businesses (flat monthly retainer)",
-    "title": "Vertical AI Employee Agency",
-    "category": "AI & automation",
-    "tags": [
-      "ai agents",
-      "ai agency",
-      "automation",
-      "b2b services",
-      "retainer"
-    ],
-    "cost": "Low startup cost (AI model and cloud computer subscriptions; guest says no ads or funnel needed to start)",
-    "found": "Vendasta",
-    "what": "You set up AI agents that act like digital employees for an established business, each with memory, a knowledge base, its own email inbox and a cloud computer, and that talk to the owner through email, text or Slack. On a discovery call you have the owner screen-share the repetitive task they hate (quotes, data entry, catalog scraping, invoicing) and turn it into an agent workflow, aiming to deliver something useful overnight in the first 24 hours. The guest, Nick of Y Combinator-backed Orgo, charges a flat $5,000 a month covering unlimited agents and tokens and adds a new workflow every week. He mentions cheaper alternatives: a generic inbox-and-calendar assistant around $500 a month, or a one-time $3,000 install plus a few hundred dollars a month of upkeep.",
-    "pitch": "The guest says real businesses doing a couple of million a year pay far more willingly than startups or developers, and that niche workflows are something the big AI companies will never build. He says he closed his first $3,500 client within a week by messaging 50 people in his phone contacts, and suggests hand-written LinkedIn messages to about 200 new connections a week if you have no network. He argues that packaging an agent so the client can resell it to their own customers makes the client very unlikely to cancel.",
-    "best": "People with solid technical comfort and business sense who are willing to do discovery calls and ongoing client work with established small and mid-sized businesses.",
-    "truth": "The idea of building custom AI automations for specific industries is real, and the advice to start with people you know and to find the owner's most tedious task is practical. The $5,000-a-month price and the quick first sale are the guest's own unaudited figures, and he runs a funded startup with technical skill most beginners don't have. He openly describes a client cancelling after general tools like Claude caught up, a real risk for anyone selling AI services. The video is published by Vendasta, a software company that sells a platform to agencies, and the guest co-founded Orgo, the cloud-computer product he describes using, so both have a commercial interest. Expect sales calls, ongoing client support and responsibility for agents that touch a client's email, systems and money.",
-    "url": "https://www.youtube.com/watch?v=uolZIg-b0qM",
-    "video_title": "OpenAI Will Never Build This $5K/Month Business",
-    "situation_tags": [
-      "Home office, client-facing",
-      "Phone/sales-based"
-    ],
-    "published": "2026-10-28",
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "shadow-operator-backend-partner-for-creators",
     "name": "Shadow operator: running the sales back end for an Instagram creator for a share of revenue",
     "title": "Shadow Operator for Creators",
@@ -43835,6 +44055,39 @@
       "nocamera"
     ],
     "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "ai-website-agency-niche-seasonal-timing",
+    "name": "Selling AI-built websites to local service businesses, using seasonal cash-flow timing to pick when to target each niche",
+    "title": "Seasonal Website Sales to Local Services",
+    "category": "Local & professional services",
+    "tags": [
+      "AI website agency",
+      "local business niches",
+      "seasonal outreach timing",
+      "cold email",
+      "GoHighLevel upsells"
+    ],
+    "cost": "Low (cold email/lead-scraping tools, an AI website builder, GoHighLevel for hosting/upsells)",
+    "found": "Dylan Power",
+    "what": "Build websites for local service businesses in proven niches (RV parks, tree surgeons, landscaping, while avoiding niches that look good on paper but aren't, like divorce attorneys, who are too busy and gatekept to respond) using AI to generate a finished site once a prospect shows interest, then sell it on a call for $1,000-2,000 plus $100/month hosting; critically, time outreach to when a seasonal niche has just finished its busy period (e.g. targeting landscapers in Q1, right after their May-August rush) so prospects have both cash reserves and available time; upsell existing clients afterward on SEO, review management, or ad management ($300-2,000/month) once trust is established.",
+    "pitch": "The presenter shows a live Stripe dashboard with roughly \u00a323,200 in sales over 3 weeks (~$1,430/day) from his AI website agency, and shares a cautionary story of a niche that looked perfect on paper but flopped because those prospects were too overwhelmed and gatekept to respond, arguing niche selection requires real operational nuance.",
+    "best": "Someone comfortable with cold outreach to local businesses and willing to research a niche's seasonal cash-flow cycle before choosing when to target it.",
+    "truth": "AI-built websites sold to local service businesses is a well-established, frequently-covered business model, and this producer's specific contribution, the seasonal timing insight and the cautionary tale about a niche that looked good but wasn't, is a genuinely useful, non-obvious refinement. His own revenue figures are self-reported from a live dashboard screenshot, and 5 years of prior agency experience likely contribute to his execution speed.",
+    "url": "https://www.youtube.com/watch?v=0q4RnnZTjBI",
+    "video_title": "F*ck It. Zero To $1,430/Day With AI Websites. (Full Course)",
+    "published": "2026-09-15",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "ai-ebook-bundle-x-tweet-hunter-funnel",
@@ -44079,39 +44332,6 @@
       "noinventory",
       "novisits",
       "noai"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
-    "id": "ai-website-agency-niche-seasonal-timing",
-    "name": "Selling AI-built websites to local service businesses, using seasonal cash-flow timing to pick when to target each niche",
-    "title": "Seasonal Website Sales to Local Services",
-    "category": "Local & professional services",
-    "tags": [
-      "AI website agency",
-      "local business niches",
-      "seasonal outreach timing",
-      "cold email",
-      "GoHighLevel upsells"
-    ],
-    "cost": "Low (cold email/lead-scraping tools, an AI website builder, GoHighLevel for hosting/upsells)",
-    "found": "Dylan Power",
-    "what": "Build websites for local service businesses in proven niches (RV parks, tree surgeons, landscaping, while avoiding niches that look good on paper but aren't, like divorce attorneys, who are too busy and gatekept to respond) using AI to generate a finished site once a prospect shows interest, then sell it on a call for $1,000-2,000 plus $100/month hosting; critically, time outreach to when a seasonal niche has just finished its busy period (e.g. targeting landscapers in Q1, right after their May-August rush) so prospects have both cash reserves and available time; upsell existing clients afterward on SEO, review management, or ad management ($300-2,000/month) once trust is established.",
-    "pitch": "The presenter shows a live Stripe dashboard with roughly \u00a323,200 in sales over 3 weeks (~$1,430/day) from his AI website agency, and shares a cautionary story of a niche that looked perfect on paper but flopped because those prospects were too overwhelmed and gatekept to respond, arguing niche selection requires real operational nuance.",
-    "best": "Someone comfortable with cold outreach to local businesses and willing to research a niche's seasonal cash-flow cycle before choosing when to target it.",
-    "truth": "AI-built websites sold to local service businesses is a well-established, frequently-covered business model, and this producer's specific contribution, the seasonal timing insight and the cautionary tale about a niche that looked good but wasn't, is a genuinely useful, non-obvious refinement. His own revenue figures are self-reported from a live dashboard screenshot, and 5 years of prior agency experience likely contribute to his execution speed.",
-    "url": "https://www.youtube.com/watch?v=0q4RnnZTjBI",
-    "video_title": "F*ck It. Zero To $1,430/Day With AI Websites. (Full Course)",
-    "published": "2026-09-15",
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits"
     ],
     "cost_level": "Under $100"
   },
@@ -45743,6 +45963,222 @@
     "video_title": "I Was Wrong About Print On Demand. This Changes Everything",
     "published": "2026-09-15",
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "niche-subscription-tracker-app-seo-growth",
+    "name": "Niche subscription tracker app grown with SEO articles and free web tools",
+    "title": "Niche Subscription App With SEO",
+    "category": "Digital & subscription products",
+    "tags": [
+      "mobile app",
+      "subscription app",
+      "seo",
+      "vibe coding",
+      "recurring revenue"
+    ],
+    "cost": "Low to moderate startup cost (developer accounts, hosting, analytics and app tools, optional freelance writers)",
+    "what": "You build a mobile app for a fast-growing niche where similar apps already sell (the guest built a peptide tracker after seeing GLP-1 apps succeed), with a hard paywall of about $30 a month or $130 a year. The guest used an AI app builder to go from idea to working app in about a week. Growth comes from a marketing website with blog articles answering the questions people ask on Reddit and Google, plus free calculators that push visitors to sign up for the app.",
+    "pitch": "The guest says the app reached about $14,000-$15,000 a month in recurring revenue and over $115,000 in its first year, with about 70% of clicks and revenue coming free from Google. He argues you don't need a new idea, just a differentiated version in a proven category and a patient SEO strategy.",
+    "best": "People with some technical or product skill, ideally an interest in the niche, who can wait six months or more for search traffic to build.",
+    "truth": "The revenue is shown on a RevenueCat dashboard, which makes it more credible than most claims, but the guest is a software engineer with 25 years of experience, so his speed is not typical for beginners. He says SEO took six to seven months to pay off. Health-related apps carry extra responsibility and app-store scrutiny, and peptides in particular are a medically and legally sensitive area. The channel uses the video to collect emails for its free app idea database.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "found": "Starter Story",
+    "url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
+    "video_title": "How a Solo Dev Built a $14K/Month App on the Side",
+    "published": "2026-11-15",
+    "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "spotify-playlist-curator-paid-song-reviews-annie",
+    "name": "Spotify playlist curation paid through song-review platforms, grown with faceless TikToks",
+    "title": "Spotify Playlist Curator",
+    "category": "Content & personal brand",
+    "tags": [
+      "spotify playlist",
+      "playlist curator",
+      "music",
+      "playlist push",
+      "submithub"
+    ],
+    "cost": "Near-zero cost",
+    "found": "Its Annie",
+    "what": "You build Spotify playlists around a mood or theme, such as breakup songs, either by hand or with ChatGPT's Spotify connection. You grow followers by posting simple faceless TikTok videos that show the playlist with a relatable text hook. Once a playlist has around 1,000 followers, you can join curator platforms like Playlist Push, Groover and SubmitHub, where independent artists pay to submit songs, and you're paid to listen to them and give feedback.",
+    "pitch": "The creator explains that small artists want their songs on playlists that already have listeners and will pay for the chance. She says Playlist Push pays curators up to $15 per song review. She calls it underrated for beginners because playlists cost nothing to make, and says viewers of her earlier video told her they had success with it.",
+    "best": "A music lover who already listens widely and is happy to grow a following slowly through short videos.",
+    "truth": "Getting to 1,000 real followers is the hard part and can take months. Platforms check for bot or bought followers, and Spotify removes playlists that use them. Curators are paid for honest reviews, not for adding songs. Taking money for a placement breaks Spotify's rules. The $15 per review is the top rate and many reviews pay less, so this is more likely pocket money than a full income. The creator's earnings are not shown. Some of her links are affiliate links.",
+    "url": "https://www.youtube.com/watch?v=p0OVrQBkdYE",
+    "video_title": "Easy AI Side Hustles You Can Do At NIGHT\ud83c\udf19",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-25",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "contractor-reviews-guarantee-then-ai-automation-retainer-hamza",
+    "name": "Selling contractors a Google reviews and website guarantee first, then AI automation at $500 a month",
+    "title": "Contractor Reviews to AI Retainer",
+    "category": "AI & automation",
+    "tags": [
+      "contractors",
+      "google reviews",
+      "ai receptionist",
+      "cold calling",
+      "local business"
+    ],
+    "cost": "Low startup cost (phone, review-request and website tools)",
+    "found": "Hamza Automates",
+    "what": "You call roofers, plumbers and HVAC companies and open with something they already understand: their Google reviews compared to competitors nearby, and a website that doesn't embarrass them. The first offer comes with a guarantee, for example 25 new Google reviews in 14 days or they don't pay. Once you've delivered, you add AI services such as an AI receptionist that answers calls while they're on a job, automatic follow-ups on quotes, and campaigns to bring back old customers, billed at around $500 a month.",
+    "pitch": "The creator says contractors hang up when you lead with AI because they don't know what it is and have been burned by marketing agencies before. A small, guaranteed first result builds trust, and the AI add-ons become an easy yes afterward. He says cold calling works because contractors answer their phones, and that one renovation client he signed over four years ago still pays him.",
+    "best": "Someone comfortable making cold calls and following through on a service promise, ideally with some experience in local business marketing or automation tools.",
+    "truth": "Leading with reputation and building to a retainer is a sound, common approach, but the video is a short sales-strategy talk with no setup details and no income figures beyond the $500-a-month price. The review guarantee only works if the client has real recent customers to ask. Google bans fake or paid-for reviews, so the reviews must come from real customers. The creator also suggests meeting clients at their office or job site when possible. He promotes his free Skool community for his full process.",
+    "url": "https://www.youtube.com/watch?v=C2SesKf_m44",
+    "video_title": "Sell AI to Contractors for $500/Month (Without Saying \"AI\")",
+    "situation_tags": [
+      "Phone/sales-based",
+      "Home office, client-facing"
+    ],
+    "published": "2026-11-26",
+    "filters": [
+      "older",
+      "health",
+      "lowcost",
+      "nocamera",
+      "noinventory"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "fractional-executive-services",
+    "name": "Fractional executive services",
+    "title": "Fractional Executive Services",
+    "category": "Local & professional services",
+    "tags": [
+      "consulting",
+      "executive",
+      "low startup cost",
+      "experience required"
+    ],
+    "cost": "Low startup cost",
+    "found": "David Heacock",
+    "what": "Offer part-time senior leadership, CFO, COO, or CMO, to businesses that need executive-level guidance but can't afford, or don't need, a full-time hire. You work with several clients at once, each paying a monthly retainer for a set number of hours or specific deliverables.",
+    "pitch": "Package your judgment into a recurring monthly fee, typically $5,000 to $15,000 per client, and take on 4 to 6 clients at once, which can add up to real six-figure annual income without hiring a team or building a product.",
+    "best": "Someone with a genuine, provable track record of running or operating a business, not someone who has only studied the theory of business strategy.",
+    "truth": "Heacock backs this up with his own real hiring experience, he's personally used a fractional CFO in his own businesses, so he's speaking from the buyer's side too, not just the seller's side. That's a real credibility signal. That said, landing the first client still requires real, sometimes slow, relationship-based sales, this isn't a fast-start idea, even if the eventual payoff is strong.",
+    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
+    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-06-19",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "story-led-personal-brand-pdf-guide-product",
+    "name": "Story-led short-form personal brand monetized with your own digital guide",
+    "title": "Personal Brand Digital Guide",
+    "category": "Content & personal brand",
+    "tags": [
+      "personal brand",
+      "short-form video",
+      "digital product",
+      "pdf guide",
+      "instagram"
+    ],
+    "cost": "Near-zero cost (a phone and a free product checkout page)",
+    "found": "Hot Smart Rich",
+    "what": "You post short-form videos daily or near-daily, aimed at the version of yourself two to three years younger, and build a following around your own story and message. The guest maps content with a \"creator vision\" exercise (what you believe, who you speak to, and why it matters to you) and suggests a weekly mix of roughly three story-based attract posts, one behind-the-scenes nurturing post, two expertise posts and one sales post. Before building anything, you survey your audience with stories, polls and lives to find what they actually want. You then sell your own digital product; his first was a 63-page PDF study guide for students, later followed by a book and paid programs.",
+    "pitch": "The guest argues that affiliate deals and brand sponsorships pay only a small cut, while owning a product keeps the full margin. He says his first PDF made $100,000 in its first month, that his businesses have reached about $12-13 million in under three years, and that he started with a cracked phone and no equipment.",
+    "best": "People comfortable showing their face and telling personal stories on camera, who can post consistently for months or years before the audience is large enough to sell to.",
+    "truth": "The content framework and the advice to validate a product with your audience before building it are practical and cheap to try. The income figures are the guest's own and unverified, and he describes about four years of posting before any real business income, with a following in the millions by the time products sold well, so typical results will be far smaller. He sells his own paid personal-branding programs (Creator College), and the show itself runs sponsor reads during the interview. This is a long interview, so much of it is personal story and mindset rather than step-by-step instruction.",
+    "url": "https://www.youtube.com/watch?v=0bQtZz36QG4",
+    "video_title": "How I Built A $13M Creator Empire From A Broken iPhone (& Gave My Dad $500K) Jun Yuh",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-07-01",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "90-day-result-offer-async-coaching-jasmine-star",
+    "name": "90-day result-based digital offer with asynchronous coaching (\"hybrid offer\")",
+    "title": "Result-Based Hybrid Coaching Offer",
+    "category": "Digital & subscription products",
+    "tags": [
+      "coaching program",
+      "digital offer",
+      "async coaching",
+      "high ticket",
+      "online business"
+    ],
+    "cost": "Low startup cost (course or community platform; ads optional later)",
+    "found": "Nathan Barry",
+    "what": "Instead of selling a general course or membership, you package your expertise as a specific result in a set time frame (her example: help women in perimenopause lose 10 lbs and sleep through the night in 90 days) and pair the lessons with ongoing support. Pricing comes from interviewing likely buyers (she suggests up to 100 calls) about what outcome they want and what they would pay, then testing it with a small seed launch. Support is asynchronous: clients send questions in writing and get a recorded video reply, often the same day, plus accountability check-ins on their weekly commitments, rather than scheduled weekly calls. Early sales come through Instagram DMs and voice memos, with webinars and ads added later.",
+    "pitch": "The guest says only about 8% of buyers finish a course and members stay under three months on average, so people pay more for a promised result than for information. She says first-time sellers who planned to charge $87 often find buyers paying $500-$1,000 in a seed launch, and that her own course launches earned seven figures in earlier years.",
+    "best": "People with a real, provable skill or service business who can reliably get clients a measurable result and are comfortable selling in DMs and on calls.",
+    "truth": "The core idea, selling a specific outcome with hands-on async support rather than an information product, is a sound and widely used model, and the buyer-interview pricing step is useful. It is a coaching business, though: you must deliver results, answer clients quickly, and sell through conversations and calls, and her own version runs with a team of seven coaches, closers and paid ads. The income figures are her own and unverified. The guest sells this exact method as a paid 90-day program (\"Consistent 10K\") and ends by inviting viewers to DM her, and also runs a paid software product, so the interview doubles as a pitch for her offer.",
+    "url": "https://www.youtube.com/watch?v=15lQRVPE0Tw",
+    "video_title": "Forget Courses, Sell This in 2027 To Make 7 Figures",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-09-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "one-person-kdp-ebook-business-claude-portfolio",
@@ -48958,41 +49394,6 @@
     "cost_level": "$100\u2013$500"
   },
   {
-    "id": "fractional-executive-services",
-    "name": "Fractional executive services",
-    "title": "Fractional Executive Services",
-    "category": "Local & professional services",
-    "tags": [
-      "consulting",
-      "executive",
-      "low startup cost",
-      "experience required"
-    ],
-    "cost": "Low startup cost",
-    "found": "David Heacock",
-    "what": "Offer part-time senior leadership, CFO, COO, or CMO, to businesses that need executive-level guidance but can't afford, or don't need, a full-time hire. You work with several clients at once, each paying a monthly retainer for a set number of hours or specific deliverables.",
-    "pitch": "Package your judgment into a recurring monthly fee, typically $5,000 to $15,000 per client, and take on 4 to 6 clients at once, which can add up to real six-figure annual income without hiring a team or building a product.",
-    "best": "Someone with a genuine, provable track record of running or operating a business, not someone who has only studied the theory of business strategy.",
-    "truth": "Heacock backs this up with his own real hiring experience, he's personally used a fractional CFO in his own businesses, so he's speaking from the buyer's side too, not just the seller's side. That's a real credibility signal. That said, landing the first client still requires real, sometimes slow, relationship-based sales, this isn't a fast-start idea, even if the eventual payoff is strong.",
-    "url": "https://www.youtube.com/watch?v=EnSJN9zl-yA",
-    "video_title": "100% REMOTE Boring Businesses (That Almost Never Fail)",
-    "situation_tags": [
-      "Home office, client-facing"
-    ],
-    "published": "2026-06-19",
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits",
-      "noai"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "ai-voice-assistant-real-estate-zillow-loom-pitch",
     "name": "AI voice assistant for real estate agents, prospected via Zillow with a reusable demo",
     "title": "AI Voice Assistant for Realtors",
@@ -49239,42 +49640,6 @@
       "noai"
     ],
     "cost_level": "Under $100"
-  },
-  {
-    "id": "niche-subscription-tracker-app-seo-growth",
-    "name": "Niche subscription tracker app grown with SEO articles and free web tools",
-    "title": "Niche Subscription App With SEO",
-    "category": "Digital & subscription products",
-    "tags": [
-      "mobile app",
-      "subscription app",
-      "seo",
-      "vibe coding",
-      "recurring revenue"
-    ],
-    "cost": "Low to moderate startup cost (developer accounts, hosting, analytics and app tools, optional freelance writers)",
-    "what": "You build a mobile app for a fast-growing niche where similar apps already sell (the guest built a peptide tracker after seeing GLP-1 apps succeed), with a hard paywall of about $30 a month or $130 a year. The guest used an AI app builder to go from idea to working app in about a week. Growth comes from a marketing website with blog articles answering the questions people ask on Reddit and Google, plus free calculators that push visitors to sign up for the app.",
-    "pitch": "The guest says the app reached about $14,000-$15,000 a month in recurring revenue and over $115,000 in its first year, with about 70% of clicks and revenue coming free from Google. He argues you don't need a new idea, just a differentiated version in a proven category and a patient SEO strategy.",
-    "best": "People with some technical or product skill, ideally an interest in the niche, who can wait six months or more for search traffic to build.",
-    "truth": "The revenue is shown on a RevenueCat dashboard, which makes it more credible than most claims, but the guest is a software engineer with 25 years of experience, so his speed is not typical for beginners. He says SEO took six to seven months to pay off. Health-related apps carry extra responsibility and app-store scrutiny, and peptides in particular are a medically and legally sensitive area. The channel uses the video to collect emails for its free app idea database.",
-    "situation_tags": [
-      "Strictly in-home"
-    ],
-    "filters": [
-      "older",
-      "parent",
-      "health",
-      "outside",
-      "nosales",
-      "nocamera",
-      "noinventory",
-      "novisits"
-    ],
-    "found": "Starter Story",
-    "url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
-    "video_title": "How a Solo Dev Built a $14K/Month App on the Side",
-    "published": "2026-11-15",
-    "cost_level": "$100\u2013$500"
   },
   {
     "id": "home-cooked-tiffin-meal-service",
@@ -49639,6 +50004,41 @@
     "url": "https://www.youtube.com/watch?v=BGqIhAd0wV0",
     "video_title": "This Boring Website Makes $1,800/Day. Here's How to Clone It (No Coding!)",
     "published": "2026-11-26",
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-support-agent-demo-from-prospect-website-vendasta",
+    "name": "AI customer-support agents for businesses, sold with a free demo built from the prospect's own website",
+    "title": "Demo-First AI Support Agents",
+    "category": "AI & automation",
+    "tags": [
+      "ai customer support agent",
+      "chatbot for businesses",
+      "ai agency",
+      "setup fee and retainer",
+      "ai voice agent"
+    ],
+    "cost": "Very low startup cost (AI chatbot platform subscription)",
+    "found": "Vendasta",
+    "what": "You set up AI agents that answer a business's customer-support tickets, website chats and phone calls, trained on the company's own documentation. Before you contact a prospect, you point the AI platform at their public website so it builds a working demo bot, and you send them a link to try it. In this interview, guest Aaron Edwards, founder of the chatbot software DocsBot, says agencies typically charge about $2,000 to set one up plus about $500 a month. The monthly fee covers reviewing the conversation logs, fixing gaps in the bot's knowledge (often by interviewing the owner) and sending a report showing time and money saved. He suggests targeting businesses with roughly 3 to 500 employees and steady inbound questions, such as law firms, dental and medical practices, and larger HVAC or landscaping companies.",
+    "pitch": "The guest calls selling AI agents a generational opportunity and says a working demo built from the prospect's own site sells better than any pitch. He recommends pricing so the bot delivers 5 to 10 times its cost in saved staff time or captured leads, and taking payment up front with a refund guarantee instead of offering a free trial.",
+    "best": "Suits people comfortable talking with business owners, especially existing marketing agencies with local clients who already trust them.",
+    "truth": "The demo-first approach is practical and the pricing is plausible, but the $2,000 setup and $500 monthly figures are the guest's general description of what agencies charge, not shown results. The guest founded DocsBot, the software used in the demo, and the video is produced by Vendasta, which sells to agencies, so the episode doubles as promotion for both. He notes that very small businesses such as car washes or restaurants may not find even $50 a month worthwhile, and that bots typically resolve about 70-75% of questions at first, so you still need a clean handoff to human staff. Finding and closing clients takes ongoing sales work.",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=IO1vMYWSeVU",
+    "video_title": "The Easiest $1M AI Business to Start Right Now (No Experience)",
+    "published": "2026-11-25",
     "cost_level": "Under $100"
   },
   {
@@ -50665,41 +51065,6 @@
     "cost_level": "$100\u2013$500"
   },
   {
-    "id": "ai-support-agent-demo-from-prospect-website-vendasta",
-    "name": "AI customer-support agents for businesses, sold with a free demo built from the prospect's own website",
-    "title": "Demo-First AI Support Agents",
-    "category": "AI & automation",
-    "tags": [
-      "ai customer support agent",
-      "chatbot for businesses",
-      "ai agency",
-      "setup fee and retainer",
-      "ai voice agent"
-    ],
-    "cost": "Very low startup cost (AI chatbot platform subscription)",
-    "found": "Vendasta",
-    "what": "You set up AI agents that answer a business's customer-support tickets, website chats and phone calls, trained on the company's own documentation. Before you contact a prospect, you point the AI platform at their public website so it builds a working demo bot, and you send them a link to try it. In this interview, guest Aaron Edwards, founder of the chatbot software DocsBot, says agencies typically charge about $2,000 to set one up plus about $500 a month. The monthly fee covers reviewing the conversation logs, fixing gaps in the bot's knowledge (often by interviewing the owner) and sending a report showing time and money saved. He suggests targeting businesses with roughly 3 to 500 employees and steady inbound questions, such as law firms, dental and medical practices, and larger HVAC or landscaping companies.",
-    "pitch": "The guest calls selling AI agents a generational opportunity and says a working demo built from the prospect's own site sells better than any pitch. He recommends pricing so the bot delivers 5 to 10 times its cost in saved staff time or captured leads, and taking payment up front with a refund guarantee instead of offering a free trial.",
-    "best": "Suits people comfortable talking with business owners, especially existing marketing agencies with local clients who already trust them.",
-    "truth": "The demo-first approach is practical and the pricing is plausible, but the $2,000 setup and $500 monthly figures are the guest's general description of what agencies charge, not shown results. The guest founded DocsBot, the software used in the demo, and the video is produced by Vendasta, which sells to agencies, so the episode doubles as promotion for both. He notes that very small businesses such as car washes or restaurants may not find even $50 a month worthwhile, and that bots typically resolve about 70-75% of questions at first, so you still need a clean handoff to human staff. Finding and closing clients takes ongoing sales work.",
-    "situation_tags": [
-      "Home office, client-facing",
-      "Phone/sales-based"
-    ],
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "noinventory",
-      "novisits"
-    ],
-    "url": "https://www.youtube.com/watch?v=IO1vMYWSeVU",
-    "video_title": "The Easiest $1M AI Business to Start Right Now (No Experience)",
-    "published": "2026-11-25",
-    "cost_level": "Under $100"
-  },
-  {
     "id": "youtube-channel-management-for-instagram-experts-commission",
     "name": "Running a YouTube channel for Instagram experts in exchange for a commission on sales",
     "title": "YouTube Channel Management Service",
@@ -50844,6 +51209,40 @@
     "video_title": "They tried to TRASH thousands of dollars of stuff",
     "published": "2026-11-23",
     "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-web-agency-cold-email-speedrun-landscapers-dylan-power",
+    "name": "AI web design agency for landscapers, run from cold email to a closed sale with a pre-built demo site and an SEO audit",
+    "title": "Cold-Email AI Web Agency",
+    "category": "Local & professional services",
+    "tags": [
+      "ai web design agency",
+      "cold email outreach",
+      "landscaper websites",
+      "demo website sales",
+      "local business seo"
+    ],
+    "cost": "Moderate startup cost (about $600 a month for cold-email inboxes and domains, plus lead scraping, email verification and a CRM)",
+    "found": "Dylan Power",
+    "what": "You pick one trade niche (landscapers in this video), brand a small agency in an afternoon with AI (name, logo, headshot and a Lovable-built website), and sell local businesses a rebuilt website plus Google Business Profile work. Leads come from a Google Maps scraper (about $20-30 for 3,000 contacts), get checked with an email verifier, and are mailed through warmed-up cold-email inboxes at roughly 2,500 sends a day. When an owner replies, you phone them, book a short video call, and build a demo site beforehand by rebuilding a Framer template in Lovable with their name and town. On the call you walk through an AI-generated SEO audit and local competitor report, then show the demo. Pricing in the video is $199 a month (starter) or $499 a month (full marketing), or a one-off $2,300 plus $50 a month hosting for owners who refuse a subscription.",
+    "pitch": "The creator says his agency has averaged about $30,000-40,000 a month with this offer and that the low monthly packages are an easy, sticky sell, with about 30 clients needed to reach $10,000 a month. He says the cold-email setup should book 10-15 meetings a month, and that the pre-built demo site plus the audit is what separates you from other web designers. He walks through live booking calls and a recorded sales call his closer won.",
+    "best": "Suits someone comfortable on the phone and on sales calls who can spend several hundred dollars a month on outreach before the first client pays.",
+    "truth": "The process shown is concrete and the tools are real, and building a demo site before the call is a sensible way to sell to busy trade owners. The income figures are the creator's own and unaudited, and the closed deal in the video was won by his paid closer after a setter had pre-qualified the lead, not by a beginner. The cold-email stack costs around $600 a month and needs 10-14 days of inbox warm-up before sending, and the creator says the cheap domains wear out fast. Expect real sales work: chasing no-shows, long discovery calls and payment haggling (the client shown could only put down a $100 deposit at first). The creator links to his own longer course video and a resources document.",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=CjLymC5ZIOc",
+    "video_title": "speedrunning an AI web design agency from $0 to first sale",
+    "published": "2026-11-18",
+    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "claude-code-faceless-reels-70-ebook-comment-dm",
@@ -51094,40 +51493,6 @@
       "noai"
     ],
     "cost_level": "Under $100"
-  },
-  {
-    "id": "ai-web-agency-cold-email-speedrun-landscapers-dylan-power",
-    "name": "AI web design agency for landscapers, run from cold email to a closed sale with a pre-built demo site and an SEO audit",
-    "title": "Cold-Email AI Web Agency",
-    "category": "Local & professional services",
-    "tags": [
-      "ai web design agency",
-      "cold email outreach",
-      "landscaper websites",
-      "demo website sales",
-      "local business seo"
-    ],
-    "cost": "Moderate startup cost (about $600 a month for cold-email inboxes and domains, plus lead scraping, email verification and a CRM)",
-    "found": "Dylan Power",
-    "what": "You pick one trade niche (landscapers in this video), brand a small agency in an afternoon with AI (name, logo, headshot and a Lovable-built website), and sell local businesses a rebuilt website plus Google Business Profile work. Leads come from a Google Maps scraper (about $20-30 for 3,000 contacts), get checked with an email verifier, and are mailed through warmed-up cold-email inboxes at roughly 2,500 sends a day. When an owner replies, you phone them, book a short video call, and build a demo site beforehand by rebuilding a Framer template in Lovable with their name and town. On the call you walk through an AI-generated SEO audit and local competitor report, then show the demo. Pricing in the video is $199 a month (starter) or $499 a month (full marketing), or a one-off $2,300 plus $50 a month hosting for owners who refuse a subscription.",
-    "pitch": "The creator says his agency has averaged about $30,000-40,000 a month with this offer and that the low monthly packages are an easy, sticky sell, with about 30 clients needed to reach $10,000 a month. He says the cold-email setup should book 10-15 meetings a month, and that the pre-built demo site plus the audit is what separates you from other web designers. He walks through live booking calls and a recorded sales call his closer won.",
-    "best": "Suits someone comfortable on the phone and on sales calls who can spend several hundred dollars a month on outreach before the first client pays.",
-    "truth": "The process shown is concrete and the tools are real, and building a demo site before the call is a sensible way to sell to busy trade owners. The income figures are the creator's own and unaudited, and the closed deal in the video was won by his paid closer after a setter had pre-qualified the lead, not by a beginner. The cold-email stack costs around $600 a month and needs 10-14 days of inbox warm-up before sending, and the creator says the cheap domains wear out fast. Expect real sales work: chasing no-shows, long discovery calls and payment haggling (the client shown could only put down a $100 deposit at first). The creator links to his own longer course video and a resources document.",
-    "situation_tags": [
-      "Home office, client-facing",
-      "Phone/sales-based"
-    ],
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "noinventory",
-      "novisits"
-    ],
-    "url": "https://www.youtube.com/watch?v=CjLymC5ZIOc",
-    "video_title": "speedrunning an AI web design agency from $0 to first sale",
-    "published": "2026-11-18",
-    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "chatgpt-skill-discovery-freelance-roadmap",
