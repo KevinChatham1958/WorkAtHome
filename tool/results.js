@@ -82,7 +82,7 @@ function viewersFor(i) {
   if (!pub || isNaN(pub)) return null;
   return (Date.now() - pub) / 86400000 < VIEWERS_WAIT_DAYS ? ['This video is still new. We\u2019ll summarize the comments once it\u2019s been out a few weeks.', ''] : null;
 }
-const st = { cats: new Set(), topics: new Set(), chips: new Set(), q: '', sort: 'shuffle', savedOnly: false, shown: PAGE, open: new Set(), pin: null, kind: '', fixes: [] };
+const st = { cats: new Set(), topics: new Set(), chips: new Set(), q: '', sort: 'newest', savedOnly: false, shown: PAGE, open: new Set(), pin: null, kind: '', fixes: [] };
 let saved = new Set(loadSaved());
 const $ = id => document.getElementById(id);
 
