@@ -59619,39 +59619,5 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
-  },
-  {
-    "id": "airport-cargo-time-critical-freight-courier-giganomic",
-    "name": "Independent courier hauling airport cargo and time-critical freight with security credentials (TWIC, STA)",
-    "title": "Airport Cargo Courier",
-    "category": "Local & professional services",
-    "tags": [
-      "courier",
-      "air cargo",
-      "freight",
-      "twic card",
-      "delivery contracts"
-    ],
-    "cost": "Low startup cost (your own car, SUV or cargo van; about $125 for a TWIC card)",
-    "found": "Giganomic Era",
-    "what": "Instead of chasing only medical deliveries, you use your own car, SUV or cargo van to move freight between businesses and airport cargo terminals, freight forwarders and logistics hubs: aircraft parts, auto parts, pharmaceuticals and other time-critical shipments. The creator explains the credentials: a TWIC card (about $125, valid five years, applied for through the TSA) that also opens seaport and some base work, and a TSA Security Threat Assessment that the carrier company usually arranges. He suggests searching terms like 'airport tender for couriers', next flight out (NFO) and aircraft on ground (AOG), and checking SAM.gov, DemandStar and similar bid sites for courier contracts in your city. The goal is dedicated routes, such as a daily morning airport pickup, plus after-hours and weekend rush runs.",
-    "pitch": "The creator says businesses facing costly delays care more about a reliable, cleared driver than the cheapest one, so this freight pays better than app-based package work. He says dedicated contracts give predictable hours and income instead of waiting on app notifications.",
-    "best": "Reliable drivers who already run a courier business or own a suitable vehicle and want steadier, contract-based work.",
-    "truth": "The credential explanations are practical, and time-critical freight is a real, better-paying corner of courier work. The video gives no pay figures, and the five companies are only listed in the description. Commercial auto and cargo insurance, vehicle wear and the independent-contractor setup are not covered, and government bids on SAM.gov and similar sites take registration and paperwork and are competitive. The work happens on the road, not at home.",
-    "situation_tags": [
-      "Local travel required",
-      "Requires a license or certification",
-      "Requires equipment/vehicle investment"
-    ],
-    "filters": [
-      "older",
-      "nocamera",
-      "noinventory",
-      "noai"
-    ],
-    "url": "https://www.youtube.com/watch?v=spRmExS_JRQ",
-    "video_title": "Why You're Losing Money on Medical Deliveries (Get Airport Contracts Instead)",
-    "published": "2026-11-29",
-    "cost_level": "$100\u2013$500"
   }
 ]
