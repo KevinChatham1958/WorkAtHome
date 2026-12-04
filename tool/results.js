@@ -612,7 +612,17 @@ $('list').addEventListener('click', e => {
   const idea = ALL.find(x => x.id === id);
   const act = b.dataset.act;
   if (act === 'toggle') { const opening = !st.open.has(id); opening ? st.open.add(id) : st.open.delete(id); render(); if (opening) track('view_idea', ideaParams(idea)); }
-  if (act === 'save') { if (saved.has(id)) saved.delete(id); else { saved.add(id); track('save_idea', ideaParams(idea)); } persistSaved(); render(); }
+  if (act === 'save') {
+    if (saved.has(id)) saved.delete(id); else { saved.add(id); track('save_idea', ideaParams(idea)); }
+    persistSaved();
+    // Dec 4, 2026 (Kevin): saving must not move the page. Update just this heart and the
+    // saved counter instead of redrawing the whole list (the redraw made the page jump).
+    // In the "Saved" view, un-saving removes the gig, so that view still redraws.
+    if (st.savedOnly) { render(); return; }
+    const on = saved.has(id);
+    b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', on ? 'Remove from saved' : 'Save this gig'); b.textContent = on ? '\u2665' : '\u2661';
+    $('saved-n').textContent = saved.size; syncSavedClear();
+  }
   if (act === 'copy') {
     const i = ALL.find(x => x.id === id);
     const text = gigText(i);
