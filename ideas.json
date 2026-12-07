@@ -4725,6 +4725,43 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "ai-fashion-avatar-tiktok-shop-affiliate-vinnie-williams",
+    "name": "AI fashion avatar for TikTok Shop affiliate videos, picking products with sales data and copying real movement videos",
+    "title": "AI Fashion Avatar Affiliate",
+    "category": "E-commerce",
+    "tags": [
+      "tiktok shop",
+      "ai avatar",
+      "affiliate",
+      "fashion",
+      "ai video"
+    ],
+    "cost": "Low startup cost (a sales-data tool plus AI image and video credits)",
+    "found": "Vinnie Williams",
+    "what": "Each day you pick about 15 women's-wear products on TikTok Shop that are already selling and already have AI videos and ad spend behind them, using filters in a sales-data tool such as Kalodata. You create one consistent AI woman as your avatar, use Claude connected to Higgsfield to put her in each outfit, and copy the movements of real UGC videos found on Pinterest so she moves naturally. You post the videos as a TikTok Shop affiliate and earn commission on sales, with brands' ad spend boosting the videos that convert.",
+    "pitch": "The creator says AI fashion avatars bring him over $3,000 a day on TikTok Shop and that the whole routine takes about two hours a day once you stop fiddling with prompts. He argues that choosing products already proven to sell matters more than hyper-realistic visuals.",
+    "best": "People comfortable with AI image and video tools who can post consistently and keep up with platform rules.",
+    "truth": "The income figure is the creator's own claim and is not shown in detail. TikTok requires AI-generated content to be labeled and products to be shown accurately, and copying other creators' videos or movements can raise rights problems. Results depend on volume and on commission and ad programs that can change. He promotes his coaching program, Affiliate Freedom AI, and mentions a 15-year-old student, although TikTok Shop affiliate programs have age requirements.",
+    "url": "https://www.youtube.com/watch?v=K8NLYz_vvf0",
+    "video_title": "How To Make AI Fashion Avatars That Make $30K/Mo (2hrs a Day)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-02",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "local-lead-gen-site-rental",
     "name": "Local lead generation website rental business",
     "title": "Local Lead-Gen Website Rental",
@@ -50001,6 +50038,44 @@
       "health",
       "outside",
       "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "print-on-demand-glass-cutting-boards-etsy-courtney-nichole",
+    "name": "Print-on-demand glass cutting boards with nature-scene designs for one specific buyer, sold on Etsy",
+    "title": "Print-on-Demand Glass Cutting Boards",
+    "category": "Physical & print products",
+    "tags": [
+      "print on demand",
+      "etsy",
+      "cutting boards",
+      "kitchen decor",
+      "gift products"
+    ],
+    "cost": "Very low startup cost (Etsy listing fees; designs in Canva; a sample board optional)",
+    "found": "Courtney Nichole",
+    "what": "You look through a print-on-demand catalog for products few Etsy sellers offer, check their demand with a research tool, and design for them. The creator's example is a tempered glass cutting board printed with a meadow scene framed by a faux-wood \"river table\" border. You make several designs for one type of customer (an herb-garden cook, a coastal-decor fan, a cottage-style home), list both sizes in one listing, and title them the way that buyer searches (\"herb garden kitchen decor\"). Printify prints and ships each board when it sells.",
+    "pitch": "The creator points to a four-month-old Etsy listing that a research tool estimates at about 295 sales a month at $38.80, around $11,400 in sales. With the board costing about $11 to make and roughly $4 in Etsy fees, she works out about $23 profit each, and argues that products most sellers never scroll to face far less competition than shirts and mugs.",
+    "best": "People with a good eye for decor and design who like researching niche products and buyers.",
+    "truth": "The sales figures are a third-party tool's estimate for someone else's listing, and the profit math is the creator's own calculation, not her results. Once a product like this is shown on YouTube, more sellers copy it, so the early advantage fades quickly. Copying the original design would be infringement; she says to use the idea, not the design. She uses a Printify affiliate link and the video works as Printify promotion.",
+    "url": "https://www.youtube.com/watch?v=cCFi1JQ7Mrw",
+    "video_title": "A 4-Month-Old Etsy Shop Listing Is Making $11K a Month With This",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-11-30",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
       "nocamera",
       "noinventory",
       "novisits"
