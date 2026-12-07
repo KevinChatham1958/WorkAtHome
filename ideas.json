@@ -8559,6 +8559,45 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "3d-printed-mini-figurines-multipacks-marketplaces-stlflix",
+    "name": "Selling small 3D-printed figurines on marketplaces, priced at the going rate and sold in multipacks for margin",
+    "title": "3D-Printed Mini Figurines",
+    "category": "Physical & print products",
+    "tags": [
+      "3d printing",
+      "figurines",
+      "tiktok shop",
+      "etsy",
+      "multipacks"
+    ],
+    "cost": "Low to moderate startup cost (a 3D printer, filament at about $15 a kilo, and commercially licensed model files)",
+    "found": "Stlflix",
+    "what": "You print tiny, light figurines in bulk at home (the video's example weighs about 4 grams, with around 160 fitting on one print plate over three and a half days) and sell them on marketplaces such as Shopee, TikTok Shop or Etsy. The creators found that most sales happen at one familiar price point, and that undercutting it barely helps. Profit comes from packs: because the marketplace charges a fixed fee per item listed, a pack of two, four or ten earns far more per order than a single figure. They stress using model files with a commercial license, since the viral design most sellers copy is licensed for personal use only.",
+    "pitch": "STLFLIX says it analyzed over 600 listings and 1,500 reviews of a viral figure in Brazil and estimates the market makes about $70,000 a month in profit, with the top listing near $9,700 a month. It argues products called \"saturated\" can still pay well if you price at the expected point and sell packs.",
+    "best": "People who already own or want a 3D printer and like running small, high-volume product lines.",
+    "truth": "The analysis is detailed and the multipack logic is sound, but the market figures are the creators' estimates from Brazilian marketplace data and may not carry over to US marketplaces. Margins per figure are cents, so this only works at volume, and you handle printing, packing and shipping yourself. Selling prints of files without a commercial license is infringement, which the video itself flags. STLFLIX sells licensed 3D model files and its own profit calculator, so it benefits from this approach.",
+    "url": "https://www.youtube.com/watch?v=wM2PMFB8hdY",
+    "video_title": "One Maker Woke Up to 1,184 Orders\u2026 Then This 3D Print Was Selling for 50 Cents",
+    "situation_tags": [
+      "Needs a dedicated workspace",
+      "E-commerce / fulfillment",
+      "Requires equipment/vehicle investment"
+    ],
+    "published": "2026-12-05",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai",
+      "lowcost"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-voice-agents-chris-koerner",
     "name": "AI voice agents for small local businesses",
     "title": "AI Voice Agents for Local Businesses",
