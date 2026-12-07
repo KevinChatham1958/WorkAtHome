@@ -4,6 +4,15 @@
 ## Purpose
 Maps each producer/creator to their permanent YouTube channel ID, derived from a sample video URL already logged in Notion's "Side Hustle Intel — Source Transcripts" database. Channel IDs are permanent — once resolved here, a producer never needs re-lookup, only new producers get added.
 
+## Status as of Dec 7, 2026 — rebuilt and fully checked
+- **414 channels tracked**: the 235 from Pages 1-4 plus 179 added below in one section ("Channels behind live gigs not listed above").
+- **How it was rebuilt:** every one of the ~1,125 YouTube videos behind a published gig was looked up on YouTube (videoDetails of each video), which gave 367 distinct channels. 952 of those lookups were also compared with the site's own video-to-channel file (data/video_channels.json, built by the YouTube Data API): all 952 matched. Every channel not already in Pages 1-4 was added automatically, with no IDs typed by hand.
+- **RSS check:** all 414 channel IDs returned status 200 with a live feed on Dec 7, 2026.
+- **47 channels in Pages 1-4 have no live gig any more** (gigs removed, or creators taken off the site). They stay listed so their history is kept; Guru Watch skips removed creators through its own never-pull list.
+- **Jesse Cunningham** (UC_DfvBDqCexXZ_xtEDKHVBA): as of Dec 7, 2026 he has removed almost all his videos ("removed by the uploader"; his feed shows one video). About 30 gigs on the site still link to his removed videos.
+- **AI Mastery** (UCOBoZ2Lh5wjsn9ScnxN2D8A) was dropped on Sept 14 as not WAH-relevant, but a later gig from it is live, so it is back in the list.
+- The older status notes below (Aug 28 and Sept 14) are kept as history; their counts are out of date.
+
 ## Status as of Aug 28, 2026 — REGISTRY COMPLETE (all 3 pages done); full RSS run complete across all 215 channels, 2 data bugs found+fixed
 Notion's data source had **267 distinct "Channel" text values across 364 rows** as of the original Aug 28, 2026 pull. **Updated Sept 14, 2026: 21 more producers found via a presenter-list refresh against the now-456-entry live database, bringing the total to 236 unique YouTube channel IDs** — see the new Page 4 section below. **Updated again Sept 14, 2026: AI Mastery removed (determined not WAH-relevant during batch review) — 235 unique YouTube channel IDs remain tracked.** Of those: **3 are non-YouTube sources** (excluded — see below), **1 failed to resolve** ("Business Money" — see Unresolved below), and the remaining **263 values resolve to 215 unique YouTube channel IDs**, all listed below.
 
@@ -288,15 +297,203 @@ This registry is now ready to seed the RSS-based weekly detection step described
 
 **Also this pass:** two more candidate values resolved to channels already in the registry rather than new ones — "Corey Gannon" turned out to be a guest on Greg Isenberg's channel (added as a label variant on that row above), and "Nate Herk | AI Automation (guest: Sav)" is the same channel as the existing "Nate Herk | AI Automation" row (label variant added there too). Roughly 40 other candidate "found" values from the live database were checked against this registry and matched existing rows by sample-video-ID or name overlap (guest-episode labels, mis-transcribed names) — no new rows needed for those.
 
+## Channels behind live gigs not listed above (rebuilt Dec 7, 2026 from the live database)
+
+*On Dec 7, 2026 every video behind a published gig (about 1,125 videos) was looked up on YouTube and its channel recorded. Every channel below, and every channel in the pages above, was then checked against its RSS feed. This section replaces the dated "Added from the video queue" sections (Oct 27 - Nov 28, 2026) and the PENDING presenter rows left in the Publish Logs from Nov 10 to Dec 7, 2026.*
+
+| Channel ID | Display name (from YouTube) | Notion "Channel" value(s) it covers | Sample video ID |
+|---|---|---|---|
+| UCSZg8IXjN9slVCkwvabQUwA | Abou Toure | Abou Toure (found name on the site) | AqXqID17DiU |
+| UC8RGTLQoDLuKOyFI6eJyG5A | Adrian Vonarx | Adrian Vonarx (found name on the site) | kZEQhJImmiw |
+| UC-PQKtrPhk3JXyjUleBLgQQ | AI Edge | AI Edge (found name on the site) | KeOKEYEIutQ |
+| UCOBoZ2Lh5wjsn9ScnxN2D8A | AI Mastery | AI Mastery (found name on the site) | cxhsRESxWJQ |
+| UCjPGD52_6fG8650UCV9qT-g | Alex Suzuki | Alex Suzuki (found name on the site) | 2NLzwkSqdqw |
+| UCchfCBPdLeDf5hjKUmGpVqQ | Alicia Lyttle | Alicia Lyttle (found name on the site) | R6R8LaCIaEU |
+| UCaNOJU7tS8h8Ex4d1mZcWew | Alister Shirazi | Alister Shirazi (found name on the site) | Zes05vLTzMU |
+| UCWhuT7SGSyssOEbpYhC5dJA | Amin \| Organic AI Dropshipping | Amin (found name on the site) | cpYcLHpVViY |
+| UCmVi01P49xmRqld-D8MvCEw | Andres Fep | Andres Fep (found name on the site) | ljw08YCZOjo |
+| UC11BGYIZzC_uZI6nrUiDqug | Andy Stauring | Andy Stauring (found name on the site) | 1hgmyT66YY0 |
+| UCA785fwozexkQnTEckfqjgw | Anthony Shoosh | Anthony Shoosh (found name on the site) | sF1bDqjaVgM |
+| UCfPfW6OxD9eExQMKybVRQqQ | Arejay136 | Arejay136 (found name on the site) | zvfY67bdms0 |
+| UCbRV-lNMol028MZ-CsQdpOQ | Ashley Parry | Ashley Parry (found name on the site) | 5LNHovyRnPA |
+| UCBXyfbqsczUFJuHVaWZ_clw | Asim Digital Hub | Asim Digital Hub (found name on the site) | 1z6qbdHrIvI |
+| UC3_LHFOgsHynlt7NDXNnUSA | Avery Street Design Studio | Avery Street Design Studio (found name on the site) | xZMUJOCZam0 |
+| UCtJlKgfonibsgXPzIb52uWg | Bailey Vann | Bailey Vann (found name on the site) | tEzFhuTFuiA |
+| UCvD23itWLGxAl3-CxqJJ6dQ | Balint Adorjan | Balint Adorjan (found name on the site) | hlUWWr4JuDA |
+| UC8F7X90NDmMr1mGx8897r_A | Bart Slodyczka | Bart Slodyczka (found name on the site) | h2MjhbwVKLk |
+| UCmd7GL4em9-bq53_8mOjqsQ | Baxter Persse | Baxter Persse (found name on the site) | 8Oi5CWTfQFs |
+| UCsWLcxLC1B-MLCeIpYtPiMw | BeardedVikingWoodWorks | BeardedVikingWoodWorks (found name on the site) | -tH4Nuo_ia8 |
+| UC0pLqpV5q70y7acHCw-irJw | Benji | Benji (found name on the site) | nCxoeSet6bU |
+| UCZ-zDyRWe1wHhNhHcd_zIlw | Bobby Orr | Bobby Orr (found name on the site) | 4pDPJLR4xM4 |
+| UCSQqHSlmg6qQ9vDLIXwxEMA | Brenda Turner \| The Deep Riches | Brenda Turner (found name on the site) | ZkBvm7hOT74 |
+| UCL2LNI1tZ_kpfViBL0_v1fA | Bruno Matos | Bruno Matos (found name on the site) | VcC0xpdikd0 |
+| UCs4-fl_hfO84_RVQ0ViJK9Q | Business Money | Business Money (found name on the site) | o_g25fo--Z0 |
+| UCaXVwez65knVWncAPSBaJgA | By Joel Blackman | Joel Blackman (found name on the site) | 1PL0SUZBO8M |
+| UCCMH1iLxzvLXwxXhXGU2Ojg | Carson Reed | Carson Reed (found name on the site) | 9wAjfYX95mE |
+| UCLO9E4VY1fjn_aIPByy9HSA | Cassiy Johnson | Cassiy Johnson (found name on the site) | Z-57Jd-MNJQ |
+| UCqEldXhPhvGXrOkyJ0529aw | Chris Kapka | Chris Kapka (found name on the site) | xkTUHGwnDk0 |
+| UCrc-R51Vs5_pRySTrq_ePnQ | COACH AWAJI | Coach Awaji (found name on the site) | gPDJh-lBDGk |
+| UCAG42nBbqPfW51tlA7KbLTA | Cole Gordon Clips | Cole Gordon (found name on the site) | rIySSvYEXQk |
+| UC3ZwdOFRFSGsVZuEgZ9LwpA | Conscious Reseller | Conscious Reseller (found name on the site) | 09bfm4mLQ-I |
+| UCVrbG75SpMfvIo0P0wkk8jw | Convology | Convology (found name on the site) | CL2mxJ3_SSw |
+| UCK4jxvf6uT1CUZ_LDo_KrbA | Courtney Nichole | Courtney Nichole (found name on the site) | cCFi1JQ7Mrw |
+| UCCdvyLSvarR_DDKevu_1jGw | Creator Playbook with Angela Tezeno | Angela Tezeno (found name on the site) | b_hvUP44rDk |
+| UCVYG-Ph09YdOyLNqWb1ICow | Dan k - Rebellion Resurrections | Rebellion Resurrections (found name on the site) | YvreHnFqYQs |
+| UCba-OKnXOFOe3eTXlXYuDTQ | Dan Vas | Dan Vas (found name on the site) | reIw4d8O9xw |
+| UCAZYWlcFd2zcmAwwIxhHjRA | Daniel Fazio | Daniel Fazio (found name on the site) | isiQZCSEmaw |
+| UCytHSegT0yXGN3__-tvomNA | Data Coach Claire | Data Coach Claire (found name on the site) | xTWbuMvljQw |
+| UCWhUiiaVub3qGWuMdvS3Mvg | David Kowalski | David Kowalski (found name on the site) | mC3yQa4wYsU |
+| UCU-L8AjIzHWL0DV01b6vPOg | David Pelayo | David Pelayo (found name on the site) | sTOpmv5paPk |
+| UC-JHxwWL4-WoqyQIYsBvTbA | Davie Fogarty | Davie Fogarty (found name on the site) | MxjwiA7cCpI |
+| UClGEeVqJtS_gUncBffeeivQ | Dewei Zhang | Dewei Zhang (found name on the site) | 3lhg7PuOdOI |
+| UCqaFXphJatlJEv2WfLtC-eg | DIGITAL INCOME PROJECT | Digital Income Project (found name on the site) | Br1U-RlLXT4 |
+| UCqbG7mM4bzl5_1QmV4_Ytqw | Dizzsells | Dizzsells (found name on the site) | FMZYdsaLeqo |
+| UCDdW5D-VWJTFHkRuaW0vHCA | Doby Lanete | Doby Lanete (found name on the site) | LZWqWPLdqUE |
+| UCeO8Gmc2B-3G2fgcFnRR4Xw | Dylan Jahraus | Dylan Jahraus (found name on the site) | 89oRWiYvM0A |
+| UCVMIWXoB2sVW2OQTcjXAfCw | Dylan Power | Dylan Power (found name on the site) | hv0G75NVVkQ |
+| UCQWNtcA38Czrl0U6IYZYCcQ | Dylan Sigley | Dylan Sigley (found name on the site) | tYQDkYyIjxA |
+| UCqlRXT3uD_Mj98EVB3FLjZA | Earn and Grow Ph | Earn and Grow Ph (found name on the site) | KhUuqdg-F7g |
+| UCRVsqvXIdgyPVS-a6fGa1lA | Earn Your Leisure | Earn Your Leisure (found name on the site) | pDy7lH9EOJ0 |
+| UC9cpWAtyiP9xxKjm53pt-SQ | Ed Lawrence Experiments | Ed Lawrence (found name on the site) | _hwLEpMgvIo |
+| UCZSUkWfweHw9VxAY0RvZ1lg | Emperor Jefe | Emperor Jefe (found name on the site) | 5CEuDvpJej0 |
+| UCs_MeD33BY-NyXh4mDe6Fuw | Evan Zoeteman | Evan Zoeteman (found name on the site) | MgXVRY8Hp_M |
+| UC59HWt-PdVNdH6oJ2d3dfgA | Fiction Profits Academy | Fiction Profits Academy (found name on the site) | I9tGdzJvXdI |
+| UCUmvq8oyz05MED99L0lDUkQ | flippable | Flippable (found name on the site) | 3NguwgQ_428 |
+| UCPZDrzuoMENZ13KoAIVnEqw | Flipping Junk | Flipping Junk (found name on the site) | wSJkYWL9CT8 |
+| UChZrdkeanw3e--uyBONr9TQ | Flips & Finds with Sarah | Flips & Finds with Sarah (found name on the site) | vRd4a26pIyY |
+| UC9Yv9fwZGNi77S2NDqRDgEQ | Forgotten Ways to Make Money | Forgotten Ways to Make Money (found name on the site) | deGayNS0i3s |
+| UC_IfCaHEYlyTBq0D8zuQndA | Founders School | Founders School (found name on the site) | NbAuwCLnrb0 |
+| UChpWgrkJY_i7F6wwI_TOnrg | Foundr | Foundr (found name on the site) | _AtUz7Q0t1A |
+| UCn_9IIusig3hsdaiH0e_pLA | Frey Chu | Frey Chu (found name on the site) | 5U0qyR5sqi0 |
+| UCtPH1YDhk-4yyDQk9_iEgLg | Garage Profits | Garage Profits (found name on the site) | a9avKWEkd8U |
+| UCeT5ZheaSwYYOhXBQFJLOhQ | Garrett Carlock | Garrett Carlock (found name on the site) | ofnm2BAjXQ0 |
+| UCS1k--wiYNAcO5ZgboJ82rw | GHL Wizard | GHL Wizard (found name on the site) | 9JP6I-zgERg |
+| UC-54KvK3POZ4PReGXBe7AQg | GovClose \| DoD Contract Academy | GovClose (found name on the site) | nkeswSR54gs |
+| UCTlSASzpspvFbRl0RhaJNpw | Hamza Automates | Hamza Automates (found name on the site) | C2SesKf_m44 |
+| UCl4nXWTkPOqmKlEmIN5_TJQ | Hasan Aboul Hasan | Hasan Aboul Hasan (found name on the site) | AhQoDUrEdK4 |
+| UCh13OyDSm-Kb8ij3yZArtFg | Higgsfield AI | Higgsfield AI (found name on the site) | 1dvM89NMK3s |
+| UCXFiV4qDX5ipE-DQcsm1j4g | HighLevel | HighLevel (found name on the site) | BYSvXA8CsWg |
+| UC3e5IaifT2XvVD8Vt8-vX3g | Hot Smart Rich | Hot Smart Rich (found name on the site) | 0bQtZz36QG4 |
+| UCKsji0Vg-CjqT0FSPvEK8fw | Inside the Vault with Ash Cash | Inside the Vault with Ash Cash (found name on the site) | 3wFb-P5DxSg |
+| UCY6aCe9ra031X5y35L_FkoA | Its Annie | Its Annie (found name on the site) | p0OVrQBkdYE |
+| UC1GmN9ZCpue26ImiPk9c7yg | Jacob Bartek | Jacob Bartek (found name on the site) | XK8s_9Qp8HE |
+| UC2U02nuy9c2qa2zR2U8VxHg | Jake Bay | Jake Bay (found name on the site) | qnVc0r7C10k |
+| UC_X7zuFVD5y3c7i4BdkGYCA | James Clark | James Clark (found name on the site) | bCTXGeBu27E |
+| UCWCHrLzf63qL6hC69w2fMCA | James Ranks | James Ranks (found name on the site) | _F9ovdL_MLA |
+| UCtIguTqfNy4oiM8u2Sz4a8Q | Jarid Orgeron | Jarid Orgeron (found name on the site) | 5oyFcKMFCPQ |
+| UCh39IWu1XUSScEOuXCJ3J1A | JASCOgoods | JASCOgoods (found name on the site) | KHtW2pu9sCk |
+| UCrDWsW0vT_vj4w28zCLjIng | Jay Brown | Jay Brown (found name on the site) | pps-3C0uQFY |
+| UCDQwkvLQrsPth2-qzQSvlWA | Jeff Wade | Jeff Wade (found name on the site) | npiqj7QK48U |
+| UCRT4d4eEB4WdrN_AdLSaixw | Jenny Hansen Lane | Jenny Hansen Lane (found name on the site) | hUXYX-bl3xs |
+| UCC-MB3H9yG6fmt47QKhrLTQ | Jessica D | Jessica D (found name on the site) | _6cKl4lupC4 |
+| UCchaeS4tZQbFcRJLNxdg1Pw | Jim Fung | Jim Fung (found name on the site) | C_JWBc-zfh8 |
+| UCNleq2p_chOqORPKQkMurOQ | Jimmy Reilly | Jimmy Reilly (found name on the site) | YrNxjlLdN7g |
+| UCNh9lB7D5JMiDQTJKYZ556Q | Joe Robert | Joe Robert (found name on the site) | F9GjTm13iPc |
+| UCqXT5lnIuR8vCQbD9-gkWnA | John Santos | John Santos (found name on the site) | ga_B6CjrZTI |
+| UCc5idFz_jRG5-8DNXqs0UEA | Joji Davenport | Joji Davenport (found name on the site) | L5dbwMpBAn4 |
+| UCbTbmHbi9W_HHcW8EvDRHYw | Jordan Lee Business | Jordan Lee Business (found name on the site) | SMjmw0NlfQE |
+| UCRgHu-iHp517vClgDe1IU0w | Jordan Rafealov | Jordan Rafealov (found name on the site) | CS0qPfsikSQ |
+| UCDCUmWTCA3i9WtIZW69dsEQ | Josh \| Make Money With Direct Mail | Make Money With Direct Mail (found name on the site) | Bn3pb3LeUa0 |
+| UCrBbvLadAqEiM9GdH9L83Jw | JP Middleton | JP Middleton (found name on the site) | YNVvK0aPVNE |
+| UCOSDLWym79Xa98sUM35luTQ | Jride Flips | Jride Flips (found name on the site) | OTM_TlloCho |
+| UCBlcpJgpmR_LxPzGTXX93wA | Justin Resells Extra | Justin Resells Extra (found name on the site) | GXbVZizfHzw |
+| UClVE0-ABsBWGkHn3AW-jbFQ | Kai Stone | Kai Stone (found name on the site) | 6bLYG-JD4eY |
+| UCa3JSA2nXVw54xpFrAqvMhQ | Kameron Truett | Kameron Truett (found name on the site) | JM57w5kLdco |
+| UCekIx7k0LtWGyovlIgC_2Kg | Kamil Sattar \| Make Money With AI | Kamil Sattar (found name on the site) | vRwND09Jh8Q |
+| UCSYbVR3zcEHQ20t0eKQMRfQ | Kandace Alexis | Kandace Alexis (found name on the site) | xXFb7wR1VkQ |
+| UC7aj-nrff4drYx9gTTX_UVw | Kevin Lee | Kevin Lee (found name on the site) | Pa1o_lTmcu0 |
+| UCOCrbUNEP2AtxSzGTd_4org | KINSONSWORLD | Kinsonsworld (found name on the site) | BFXgXi8lNfM |
+| UC5__fxAhXrEqZ9iCrdb2RZw | KT economics | KT economics (found name on the site) | 96c224VV7l4 |
+| UC6f73_YkU5-t2wt0nczn-Aw | Leadbase | Leadbase (found name on the site) | jP8rqDUu_e8 |
+| UCaYzklNtunlWQCVu1BtjdXQ | Lester John | Lester John (found name on the site) | fc2l4a-gFvg |
+| UCUapoLHxlsjVu_-4dlGTqFQ | Lexi Drew | Lexi Drew (found name on the site) | R8nbDhN493E |
+| UCqal-8AqDFpsYwZwxs4TaHg | Lincoln St. Woodworks | Lincoln St. Woodworks (found name on the site) | iHIRNkPFrd4 |
+| UC-LsvqLePcK8WiWKgWg5JZg | Luana França | Luana França (found name on the site) | aoWUPR1VVzc |
+| UCeoJiWrNoYcJJzgA5S6NILg | Luke Pierce | Luke Pierce (found name on the site) | tIpguowIXrw |
+| UCxYyabscRa2jAWEox8oSIZw | Marcus YT Shorts | Marcus YT Shorts (found name on the site) | IdnxC55LWK8 |
+| UCIugyPzuQAZgQnEnE6VsPdw | Max Perzon | Max Perzon (found name on the site) | HPkrO_36EYg |
+| UCqaOmLGwTziUxgCWDiLNwLg | Melvin Mendoza | Melvin Mendoza (found name on the site) | DEQ2pC3uYGM |
+| UCJoO6AIpVLkz-7XMQHECX4w | Mike Vidan | Mike Vidan (found name on the site) | c9a2GKWFJCE |
+| UCAm8TlOEXTPq2B04yQ0lDuA | Mission Side Hustle | Mission Side Hustle (found name on the site) | dC4jijxnzSM |
+| UCziN2RSV1nTWRZ-HGwGP1Jw | Moe Alamawi | Moe Alamawi (found name on the site) | zoM_g0Ng7qc |
+| UCvhcrhWYD6UUwRtl-y5W4vQ | Moe Income | Moe Income (found name on the site) | 3zN4vRVG8hc |
+| UCxiI1Gr_bfs_N0fWoDw2yAg | Molly Keyser | Molly Keyser (found name on the site) | 9nySJBfaIh4 |
+| UCMdB7Q0gUk5RHIeCNCNYXEA | Murray Frost | Murray Frost (found name on the site) | 82LD-kzT8Hw |
+| UCZ6c4DQWfelqLWQahCdG0-w | Nathan Johnson | Nathan Johnson (found name on the site) | jOBjnGKMO5Y |
+| UC8HGfwObJ9DwbRX3xmwg1xg | Nathan Nazareth | Nathan Nazareth (found name on the site) | mVox0ctDeVQ |
+| UCpRN1FS1aFAH0Fnkx4noYng | Nerd Enterprises, Inc. | Nerd Enterprises (found name on the site) | a4AD0K14JyI |
+| UCMjD7AP0wMt5qfSZUmIaWEw | Neural Nickel | Neural Nickel (found name on the site) | m4k_2zzRB3c |
+| UClNDjGWDRbZES-CqhcQc5sQ | Nick Ponte | Nick Ponte (found name on the site) | u8Xrxluoyis |
+| UCbo-KbSjJDG6JWQ_MTZ_rNA | Nick Saraev | Nick Saraev (found name on the site) | 25KVZUg56_s |
+| UCh6iqZAtREYdBHTKNDpdO7w | Nikki Connected | Nikki Connected (found name on the site) | aaxdNBoT0OU |
+| UC0QB6XI6HxxStWwy40pdQAA | Nuli Studio | Nuli Studio (found name on the site) | _VJu1kID8Hc |
+| UCpuJeRIQ_MySvluzBLFT2Pw | o Matheus da IA | Matheus da IA (found name on the site) | 0uIlZGJJfe0 |
+| UCCkgwbNGfabPtfGFlWOaJfQ | Odetta Rockhead | Odetta Rockhead (found name on the site) | 3xAzO2NI9OM |
+| UCnaA5TqsiuTki7a-6kW3WAQ | ODi Productions | ODi Productions (found name on the site) | I82CCEcosD4 |
+| UCfvyx2kfeFPuLo3YqIDamSw | Oliver Rasmussen | Oliver Rasmussen (found name on the site) | uKlIv206rDI |
+| UCs07L46sXZqkJbUSXTJa_0Q | Omar Eltakrori | Omar Eltakrori (found name on the site) | oe1u3M6g0xs |
+| UCt8HYtdheQVGhuj-Wnur0Lw | Pavlo | Pavlo (found name on the site) | 7LvrDYilzdE |
+| UCD-mPjd8cN3qjoxcE-_Fr5g | Printify | Printify (found name on the site) | z_P3AwFPf2M |
+| UCtQNqIl75_HLQfAJIiYs_aQ | Project Midas | Project Midas (found name on the site) | 0w7rwwyY6NA |
+| UChmEC0GKhZJMkN8MVgIF2dw | Ramiro Cubria | Ramiro Cubria (found name on the site) | 89oIFpQ4yyY |
+| UCZlpDxdSYinAk-Yjbgu_2AQ | Raw Material | Raw Material (found name on the site) | 5cS7cizIv7Y |
+| UCStr9B5T4swptEGMhbXSDEw | Redoption Agency | Redoption Agency (found name on the site) | 90cqIf-OCXk |
+| UCgoJjdR6-7AMu9fDitb6nVw | Replit | Replit (found name on the site) | r2vD1795JYI |
+| UC4x6Hl4YSAVdDRfPLwe2Vpw | Ritah Speaks Digital | Ritah Speaks Digital (found name on the site) | kDV57z_Nufw |
+| UClfmfiCecQnsrD4c5ralbpw | Romas Ecom | Romas Ecom (found name on the site) | ScF0pi6FSLQ |
+| UCdL5qI0uj4KhxxbJ2wIyFKg | Ron'dre Silk | Ron'dre Silk (found name on the site) | 3sdInHT5ZAY |
+| UCJG_DqXLMYJlBi0uLJhDxMA | Ross Minchev | Ross Minchev (found name on the site) | w25-tbFNsY8 |
+| UCoLULJ5Qjpt6btZ2T4kfTwQ | Rustic Buckeye Woodworks | Rustic Buckeye Woodworks (found name on the site) | pkos_2mrMk4 |
+| UCZc5ImWILZmnxxA-RNgTY-Q | Ryan Pineda | Ryan Pineda (found name on the site) | nDf8U_xDJsY |
+| UC4ZVkG3RQPzvZk7alIVjcCg | Sandeep Swadia | Sandeep Swadia (found name on the site) | WPTAr14wmco |
+| UCncMaCQkH17rj2j8SQ3cePA | Scott Smith YTA | Scott Smith (found name on the site) | aYHVWiBlUds |
+| UCuuq3lB_aWH9-bUubni59Rg | Seven Figure Agency \| Josh Nelson | Seven Figure Agency (found name on the site) | Hj1DXwCtUPQ |
+| UC_oIrLrxC4O9-z08nPCRZyA | Shannon Ingraham | Shannon Ingraham (found name on the site) | aSPfIgG4as0 |
+| UCOLNv-55tTYLdssTSkoMeCg | Sherry Beckley | Sherry Beckley (found name on the site) | mNBFFuYL3Nc |
+| UCQ9hTFJmeo2m3wEoE3fLNJw | Simply Shawna | Simply Shawna (found name on the site) | vCjyiRkKgHY |
+| UCUol4EQWxfmxKUCiKjHxUjA | Smart Money Tactics | Smart Money Tactics (found name on the site) | wamg74VXBKY |
+| UCyM4nxbnSKp093K1Yr47h3g | Standout Content | Standout Content (found name on the site) | SH4Q8Fellpg |
+| UCLbKt4FZKk41HwZ2A3Mnz4Q | Starter Story Build | Starter Story (found name on the site) | N2oWiwbBnmQ |
+| UCeMHUcrkhubgkFmWaqlSlXQ | Stephanie - Self-Published Author | Stephanie (found name on the site) | WNdJ9fz_Eas |
+| UCxrRw5EiHfbxXwhpJlH14YQ | Stephen Smith | Stephen Smith (found name on the site) | cafbljagguw |
+| UCke6o2ZrbJ7ZGrzgDI4xM4Q | STLFLIX - 3D Printing | Stlflix (found name on the site) | wM2PMFB8hdY |
+| UCWWlrm9Y5ZjYzfi_H0caBhw | Superwall | Superwall (found name on the site) | 2sLUhYP6a6k |
+| UC1ERhrf2JR1pK-oqJgyu5Yw | Synthesizer | Synthesizer (found name on the site) | Fneq8BNorSA |
+| UCSeg4azyYQ3G3nVXOjdFqQw | Tapa | Tapa (found name on the site) | g5XdteNg7X0 |
+| UC6R8KSQj87gYE_brRutz_nw | Taro | Taro (found name on the site) | qYy-BCLBnUM |
+| UCJdP8a4IrIXLY8kG3SMzliA | Tess Barclay \| Busy Blooming | Tess Barclay (found name on the site) | UU541jKuOLA |
+| UClfaHAW2112Jp0FdyYFfBVQ | The 9x12 Method | The 9x12 Method (found name on the site) | pcJFYetv9jc |
+| UCFMCRRkgaKEt6GLl1ThT5JQ | The Anatomy of a Dream | The Anatomy of a Dream (found name on the site) | DRkuOgK3AXU |
+| UCYEzHNmI-1oIqimmOnul_fg | The Koerner Office Highlights | Chris Koerner (found name on the site) | TUL1fBJt4MU |
+| UCjkvta4m0l5d8ehlt1TXHzA | The Nathan Barry Show | Nathan Barry (found name on the site) | 15lQRVPE0Tw |
+| UCNZEktrsM5oJZ-MK4jKPMOQ | The Next New Thing | The Next New Thing (found name on the site) | GE5V7yl9kzc |
+| UC4BqTVQA1pCwe9QaEPwD3MQ | The Used Book Guy | The Used Book Guy (found name on the site) | IwZM1uZxmTo |
+| UCYs_sDVxlJJqU_AEb1WwAAQ | Thrift Boss | Thrift Boss (found name on the site) | bmf_T5spxII |
+| UCIVe74ErAvK88lxl938UWHw | Thrifted BNE | Thrifted BNE (found name on the site) | GT-xjkt7d9A |
+| UCiX6-I9y8OfRlKcYCNnOLKg | Tim Sanchez-Vega | Tim Sanchez-Vega (found name on the site) | 2ft3Ei_EsqQ |
+| UCmrSWUnQ5NIG332Ji9LYP2Q | Travis Stephenson | Travis Stephenson (found name on the site) | fA07X5j8JnU |
+| UC9C7Kv0-XgL3fI-RXyqTYoQ | Tshirt Help Desk | Tshirt Help Desk (found name on the site) | 2NXwbRG0sDQ |
+| UCGawUBa9887ZV3-QlpIi8sw | Udo Onyekwere | Udo Onyekwere (found name on the site) | CmN_r9NmX9A |
+| UCrxY6VUQCwahf4mRsCFrzxQ | UpFlip Highlights | UpFlip Highlights (found name on the site) | qqDjC2QD7_E |
+| UCQb39iMLV2w_hpTwOenWIJg | Varun Oshi | Varun Oshi (found name on the site) | 1iGftjYafD4 |
+| UC9O3Wn7x5T3Lk8zfQt5Gc1w | Vinnie Williams | Vinnie Williams (found name on the site) | K8NLYz_vvf0 |
+| UCT8keSKmsDQUEJbfuww7qgQ | Vishen | Vishen (found name on the site) | T0l9ku2y3qQ |
+| UCe83vpSONtz8Ex9viQH6nNg | VTurb | VTurb (found name on the site) | dRvvQv8-g7g |
+| UC-n6QZDo6_yayHtelT94ABg | Wealth Wired | Wealth Wired (found name on the site) | gnhZQ6M8QuY |
+| UCejaHizj8RLiP7bPDv6v0tg | WhosTheVoss | WhosTheVoss (found name on the site) | 0lk5SY97KnI |
+| UCsp5weW_d50J883sXRQJxMw | Your Mom is Scary | Your Mom is Scary (found name on the site) | XO9vSUwVcqg |
+
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
 - Matt and Hannah Lee, via Sharetown (Side Hustle Nation) — sidehustlenation.com
 - Tayo and Dolu Lanlehin, Bay Area Kids Rentals (covered by CNBC Make It) — cnbc.com
 
 ## Unresolved / needs follow-up
-- **Business Money** (sample video `swRtNKlDCo0`) — page loads but `videoDetails.channelId`/`author` come back empty after repeated attempts with increasing waits. Notion shows 3 rows for this Channel value, so a different sample video from one of the other 2 rows is worth trying, or check the video manually — it may simply be a removed/restricted upload.
+- None. **Business Money** (unresolved since Aug 28) was found on Dec 7, 2026 from another of its gig videos (`o_g25fo--Z0`): channel UCs4-fl_hfO84_RVQ0ViJK9Q, listed in the Dec 7 section above.
 
 ## How to add a new producer later
-When Kevin (or the weekly Guru Watch process) finds a new creator to add: grab any one of their video URLs, navigate to it, and run this JS via the page-script tool:
+**Current method (Dec 2026):** see claude/gather-scripts.js section 6 (channel ID lookup plus RSS check) and Video Queue - How It Works, Step 8. Add one row per new channel to the Dec 7 section above (or a new dated section below it). To rebuild the whole list again, look up every gig video's channel and add any channel not listed, as was done on Dec 7, 2026.
+
+Older method: when Kevin (or the weekly Guru Watch process) finds a new creator to add: grab any one of their video URLs, navigate to it, and run this JS via the page-script tool:
 `(() => { const vd = (window.ytInitialPlayerResponse||{}).videoDetails || {}; return {n: vd.author, id: (vd.channelId||'').split('').join(' '), t: vd.title}; })()`
 Strip the spaces from `id` to get the real channel ID (the spaced request avoids a content-filter false-positive — see method notes above). Add a new row above with the channel ID, display name, and this doc's freeform "value" label for it, then feed that channel ID into the RSS monitoring list (`https://www.youtube.com/feeds/videos.xml?channel_id=<ID>`) per Production Process §11.
