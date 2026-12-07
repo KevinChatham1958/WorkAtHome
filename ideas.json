@@ -8624,6 +8624,43 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "problem-first-dropshipping-reddit-research-andy-stauring",
+    "name": "Problem-first dropshipping: finding a group with a lasting problem on Reddit, then building a one-product store around it",
+    "title": "Problem-First Dropshipping Store",
+    "category": "E-commerce",
+    "tags": [
+      "dropshipping",
+      "shopify",
+      "reddit research",
+      "facebook ads",
+      "product research"
+    ],
+    "cost": "Needs ongoing ad budget (a Shopify plan plus ad spend to test the product)",
+    "found": "Andy Stauring",
+    "what": "Before picking a product, you find a specific group of people with a problem that has lasted for years, by reading where they vent on Reddit, including city subreddits (the example is people whose hair suffers after moving somewhere with hard water). You note the exact phrases they use, study a successful brand serving them (here a filtered shower head sold with replacement-filter subscriptions), and then build your own Shopify store with AI for a similar dropshipped product, using their words in the page copy and ads. The supplier ships orders directly to customers.",
+    "pitch": "The creator says the only real difference between his failed and successful attempts was knowing exactly who he was selling to, since AI has made building the store the easy part. He points to the reference brand, which a research tool estimates at about $552,000 a month, and argues recurring needs like filters bring repeat buyers.",
+    "best": "Beginners to e-commerce who enjoy customer research and can afford to lose some ad budget while testing.",
+    "truth": "Starting from a real, lasting customer problem is solid advice, and the Reddit research method is practical. The reference brand's revenue is a third-party estimate for a company that is not a dropshipper, so it says little about what a new dropshipping store will earn. Dropshipped products often have long shipping times and quality issues, and ad costs decide profitability. He uses a Shopify referral offer in the video.",
+    "url": "https://www.youtube.com/watch?v=1hgmyT66YY0",
+    "video_title": "Easiest Way to Start Dropshipping in 2027 (FOR BEGINNERS)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-03",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "heat-press-vinyl-dtf-small-batch-logo-shirts",
     "name": "Small-batch logo shirts for local businesses made with a clamshell heat press, heat-transfer vinyl or DTF transfers",
     "title": "Small-Batch Custom Logo Shirts",
@@ -18004,6 +18041,44 @@
       "outside",
       "lowcost",
       "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "faceless-3d-stickman-youtube-shorts-channel-marcus",
+    "name": "Faceless YouTube Shorts channel in a viral format (3D stickman animations, commentary, map animations) earning Shorts ad revenue",
+    "title": "Faceless YouTube Shorts Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "youtube shorts",
+      "faceless channel",
+      "3d animation",
+      "youtube automation",
+      "ad revenue"
+    ],
+    "cost": "Near-zero cost (free or low-cost animation and editing tools)",
+    "found": "Marcus YT Shorts",
+    "what": "You run a faceless YouTube Shorts channel in a format that is currently going viral, such as 3D stickman animations, commentary clips or map animations, posting often and copying the structure of channels that are already growing. Money comes from YouTube's Shorts ad revenue share, which pays per view at a low rate, so the model depends on very high view counts. The creator switched his channel from meme videos over Reddit and Minecraft footage to 3D stickman videos, and walks through which niches he sees working.",
+    "pitch": "The creator shows his channel at about 247 million views and 200,000 new subscribers in 28 days, earning more than $26,000 in November and $15,000 in October. He argues the right trending niche matters more than anything else and that new channels in these formats can take off within a week.",
+    "best": "People who can produce short videos quickly and in volume and enjoy spotting trends before they peak.",
+    "truth": "His figures come from his own analytics and imply a very low RPM of about 11 cents per thousand views, so this only pays at enormous scale; most Shorts channels never get close. Viral formats get copied fast and fade, and YouTube's rules on reused or repetitive content can demonetize channels that copy others too closely. Income can drop sharply from one month to the next.",
+    "url": "https://www.youtube.com/watch?v=IdnxC55LWK8",
+    "video_title": "The BEST YouTube Shorts Niches to Make $10K+/Month in 2027",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-06",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
       "noinventory",
       "novisits",
       "noai"
