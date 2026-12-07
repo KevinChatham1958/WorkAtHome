@@ -9652,6 +9652,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "pay-per-lead-generation-business-one-niche-leadbase",
+    "name": "Pay-per-lead generation business: running ads in one niche and selling the resulting leads or calls to local businesses",
+    "title": "Pay-Per-Lead Business",
+    "category": "Marketing & content",
+    "tags": [
+      "lead generation",
+      "pay per lead",
+      "facebook ads",
+      "google ads",
+      "local business"
+    ],
+    "cost": "Needs ongoing ad budget (you pay for ads before clients pay for the leads)",
+    "found": "Leadbase",
+    "what": "You pick one niche and run your own ads (Meta and Google, with quizzes and tested landing pages) to generate enquiries from people who need that service, then sell each lead or phone call to businesses in that niche at a set price, or on a retainer. Profit is the gap between your cost per lead and your price: the creator's example is buying leads for $60 and selling them for $100, so cutting the cost to $30 adds $30 a lead. He uses AI to produce many ad angles, hooks and formats each week, and stresses staying in one niche for at least a year.",
+    "pitch": "The creator says his business does around $250,000 a month in lead sales, peaking at about $283,000, while he aims to work about 30 hours a week. He argues the fastest lever is better ads and landing pages that lower the cost per lead, and cites a member who cut leads from $37 to $5-6 by testing pages and headlines.",
+    "best": "People comfortable managing ad spend and testing numbers, with enough savings to absorb a few bad months.",
+    "truth": "Pay-per-lead is a real model and the creator explains its economics clearly, including months where margins drop to 10-20% or break even. You carry the ad-spend risk up front, and a bad week of leads or a client who stops paying can wipe out profit. His revenue is gross lead sales, part of it through equity partnerships, not take-home pay. This is a free training that promotes his paid program, Leadbase Pro, and his software.",
+    "url": "https://www.youtube.com/watch?v=jP8rqDUu_e8",
+    "video_title": "The Best Way To Build A Lead Gen Business In 2027",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-04",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "niche-expertise-youtube-channel-vs-ai-slop",
     "name": "Personal-brand YouTube channel built on decades of niche expertise, targeting niches currently dominated by low-quality AI content",
     "title": "Expert YouTube Channel vs. AI Content",
@@ -59488,6 +59524,42 @@
       "lowcost",
       "nocamera",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "clipping-to-short-form-content-agency-nathan-johnson",
+    "name": "From clipping to a short-form content agency: clip pages for creators, then monthly editing retainers for creators and businesses",
+    "title": "Short-Form Content Agency",
+    "category": "Marketing & content",
+    "tags": [
+      "clipping",
+      "short form video",
+      "content agency",
+      "video editing",
+      "instagram reels"
+    ],
+    "cost": "Near-zero cost (free editing apps like CapCut to start; editors' pay once you hire)",
+    "found": "Nathan Johnson",
+    "what": "You start by clipping: cutting the best moments from creators' long videos into short clips, posting them on a fan clip page, and earning from paid clipping campaigns (the creator cites about $1 per 1,000 views) and YouTube Shorts. The clip pages double as a portfolio: you message the creator or similar ones and offer to run their short-form content for a monthly fee, then use those results as case studies to DM businesses. The creator says he started at about $2,000 a month for two clips a day, and now charges $6,000-$7,000 a month with a six-month commitment for scripting, strategy, editing and posting, with a team of hired editors.",
+    "pitch": "The creator says his agency did about $2.16 million in revenue in one month and is pacing for $30 million in 2027, working for well-known creators and brands. He argues the skill that matters is spotting the best moments in long videos, that a cold DM backed by real results won his biggest client, and that local businesses are rarely approached with this offer. He says he has no course to sell.",
+    "best": "People who love short-form video, have a good eye for what holds attention, and are willing to pitch creators and businesses directly.",
+    "truth": "Clipping campaigns and short-form editing retainers are real and in demand, and the creator's path is specific. His revenue figures are shown on screen but are agency revenue, not profit, and reflect years of work and a large team; most clippers earn far less. Posting clips of a creator's content without permission can lead to takedowns, so it works best as a pitch to that creator. Retainer clients expect daily output, so this becomes a deadline-driven service business once it grows.",
+    "url": "https://www.youtube.com/watch?v=jOBjnGKMO5Y",
+    "video_title": "pov: you quit clipping to make $2m/mo doing this...",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-01",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
