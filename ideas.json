@@ -354,6 +354,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "consumer-subscription-app-ugc-creators-benji",
+    "name": "Consumer subscription app built with AI coding tools and grown with paid UGC creators and Meta ads",
+    "title": "Consumer Subscription App",
+    "category": "Digital & subscription products",
+    "tags": [
+      "mobile app",
+      "subscription app",
+      "claude code",
+      "ugc creators",
+      "app store"
+    ],
+    "cost": "Moderate startup cost (developer accounts and tools; then creator retainers and a Meta ad budget from about $50 a day)",
+    "found": "Benji",
+    "what": "You pick an app category where others already earn money (checked in Sensor Tower and the Meta Ad Library) and build a version for one specific kind of user, writing the one-line value proposition first. The creator builds with Claude Code from a saved design file, Supabase for the back end, Superwall for the paywall and Mixpanel for analytics, in about four to five hours, and tests weekly, monthly, yearly and one-time pricing. Money comes from subscriptions; growth comes from posting short videos, paying UGC creators a small retainer plus a per-view rate, and putting the best-performing creator videos behind Meta ads. His app Snack, which lists free items people are giving away nearby, sold an annual plan at $39.99 against about $20 to acquire each customer.",
+    "pitch": "The creator says Snack reached about $30,000 a month within four months and was later acquired, after he had built over 45 apps. He argues that building is now the easy part, so the edge is a clear offer and relentless distribution, and that copying an already-proven category for a narrower audience is safer than inventing something new.",
+    "best": "People comfortable with AI coding tools and data who are willing to spend most of their time and money on marketing rather than building.",
+    "truth": "The playbook is detailed and matches how many small app studios work, including cost controls on AI usage and security settings in Supabase that beginners often skip. His revenue figures are his own and unaudited, and he admits it took 45 apps to get one that lasted, so expect many failures. Paid ads and creator retainers can lose money quickly before you find a winner. He sells a $199 app club (templates, marketing system, community) and says he knows the founders of Side Shift, the creator platform he recommends.",
+    "url": "https://www.youtube.com/watch?v=nCxoeSet6bU",
+    "video_title": "How to Build an App From Zero to $30K a Month (My Exact Playbook)",
+    "situation_tags": [
+      "Strictly in-home",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-02",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "n8n-ai-automation-agency-google-maps-outreach",
     "name": "AI automation agency building n8n workflows for local businesses (setup fee + retainer)",
     "title": "AI Automation Agency",
@@ -32810,6 +32846,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "scrap-mahogany-salt-pepper-box-etsy-avery-street",
+    "name": "Scrap-wood salt and pepper boxes made in a home shop and sold on Etsy",
+    "title": "Scrap-Wood Salt and Pepper Boxes",
+    "category": "Physical & print products",
+    "tags": [
+      "woodworking",
+      "etsy",
+      "scrap wood",
+      "kitchen gifts",
+      "handmade"
+    ],
+    "cost": "Low startup cost (scrap hardwood, a dowel and cutting-board oil; assumes you already own a table saw, planer and drill press)",
+    "found": "Avery Street Design Studio",
+    "what": "You glue up leftover hardwood offcuts (the video uses mahogany) into a block about 6.5 by 3 by 2 inches, plane it, cut a lid, and drill two cavities on a drill press for salt and pepper. A short oak dowel serves as the pivot so the lid swings open, and the piece is sanded and finished with cutting-board oil, keeping the oil out of the cavities. The couple say one box takes about 20 minutes once glued up, so you can make around three an hour. They sell pieces like this on Etsy, where they say similar boxes go for $20 to $150 depending on the wood; they would price theirs around $50.",
+    "pitch": "The creators say these boxes are popular, steady sellers on Etsy and that the material cost is close to zero when you use scraps left over from other projects. Because the build is quick, they argue a pile of offcuts can be turned into a useful kitchen product with a good margin.",
+    "best": "Hobby woodworkers who already have a shop and a scrap pile and want a quick, repeatable product to list online.",
+    "truth": "The zero cost figure only holds if you already own the tools and treat offcuts as free; buying a table saw, planer, jointer and drill press is a real investment for a beginner. The 20-minute build time is the creators' own estimate and leaves out glue-up drying, photography, listing and shipping. The $20-$150 price range is wide and Etsy has plenty of competition for wooden kitchen pieces, so sales are not guaranteed. The title's claim that this project pays their house payment is not backed by any sales figures in the video.",
+    "url": "https://www.youtube.com/watch?v=xZMUJOCZam0",
+    "video_title": "This Project Pays Our house Payment Every Month!",
+    "situation_tags": [
+      "Needs a dedicated workspace",
+      "Requires equipment/vehicle investment",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-06",
+    "filters": [
+      "older",
+      "parent",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$100\u2013$500"
+  },
+  {
     "id": "ai-tech-literacy-automation-assistant-glowithgia",
     "name": "AI tools and workflow automation help for businesses (AI and tech-literacy skill)",
     "title": "AI Workflow Automation Help",
@@ -34348,6 +34421,42 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "local-city-newsletter-annual-exclusive-sponsors",
+    "name": "Local city newsletter funded by annual, category-exclusive sponsorships from local businesses",
+    "title": "Local City Newsletter",
+    "category": "Content & personal brand",
+    "tags": [
+      "local newsletter",
+      "email newsletter",
+      "sponsorships",
+      "local media",
+      "advertising"
+    ],
+    "cost": "Moderate startup cost (paid social ads to grow subscribers, an email platform and AI writing tools; part-time help later)",
+    "found": "Chris Koerner",
+    "what": "You start an email newsletter for your city covering events, community and city updates and new bylaws, leaving out crime and politics, and grow it with Facebook ads and a social account posting carousels. AI drafts the content and, later, two virtual assistants handle events and writing while you do a final review. A survey on signup (neighbourhood, homeowner or not, plans to buy or sell) lets you show advertisers who the readers are. The guest earns from local sponsors, charging about $75 per thousand opens for one-off ads but mainly selling annual sponsorships with category exclusivity, such as $12,000 a year for one ad a month, and pitches them on what a single customer is worth to them.",
+    "pitch": "The guest says he reached about 35,000 subscribers in his Canadian city in roughly 17 months and now makes $12,000-$15,000 a month, around 20 hours a week of work, most of it selling sponsors. He argues building the audience is the easy part, and that selling a year of exclusive access to local homeowners is an easy pitch to dentists, trades and event venues.",
+    "best": "People who know their city, write or edit well, and are comfortable selling advertising to local business owners.",
+    "truth": "Local newsletters are a real and growing model, and the guest gives specific numbers, but they are his own and unaudited. He says plainly that finding sponsors is where most local newsletters struggle, so expect slow ad sales at first; growing to tens of thousands of subscribers also takes ongoing ad spend. The work is sales-heavy and depends on local businesses buying a format many of them have never used. The video is a clip from Chris Koerner's podcast; the guest's Christmas-light installation side business is on-site work and is not part of this gig.",
+    "url": "https://www.youtube.com/watch?v=umi-h_nDF64",
+    "video_title": "I Built a $12K/Month Business in 17 Months",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-04",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "ai-photo-shoot-headshot-packages",
@@ -42861,6 +42970,43 @@
       "outside",
       "lowcost",
       "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "freelance-ai-video-brand-spec-work-linkedin",
+    "name": "Freelance AI video and imagery for brands, landing clients by posting spec work on LinkedIn",
+    "title": "Freelance AI Brand Videos",
+    "category": "AI & automation",
+    "tags": [
+      "ai video",
+      "generative ai",
+      "freelance",
+      "product photography",
+      "linkedin"
+    ],
+    "cost": "Low startup cost (a month or two of AI image and video tool subscriptions)",
+    "found": "Nate Herk",
+    "what": "You learn AI image and video tools and sell the output to brands: short ads and commercials, brand films (the guest says these go for $2,000 to $10,000), AI product photography (around $15 per image, more for sets), or a monthly retainer. To find the first client you make spec work, an unpaid sample commercial for a real but less famous brand in one niche, and post three or four such pieces on LinkedIn over a month while connecting with people at the brand. Then you message one person there with your best piece. Good results come from basic photography skills (lighting, composition) and high-quality product reference images, using close-up shots where labels must be legible.",
+    "pitch": "The guest, AI filmmaker Rorke Heath, says demand for generative video work is rising fast and that someone who enjoys tinkering can learn the tools in about two weeks of part-time practice. He says cold emailing failed for his students, while posting spec work on LinkedIn is how most of them landed their first client, and that brands pay for what they have already seen you make.",
+    "best": "Visually minded people who enjoy experimenting with creative tools and are comfortable showing their work publicly and talking to marketing teams.",
+    "truth": "The method of building a niche portfolio of spec work and showing it where buyers look is sound and widely used in creative freelancing. The price ranges and success rates are the guest's own figures from his paid education community (Gen HQ), which he mentions, so they are unverified and may reflect his best students. He also notes that many people dislike AI-generated media, which can limit which brands will buy it. Making unsolicited ads with real brands' names and products raises trademark questions, so label spec work clearly.",
+    "url": "https://www.youtube.com/watch?v=cSZlKTpLZWw",
+    "video_title": "AI Filmmaker Explains: AI Video Is the Biggest Opportunity of 2027",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Strictly in-home"
+    ],
+    "published": "2026-12-07",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
       "nocamera",
       "noinventory",
       "novisits"
@@ -53449,6 +53595,41 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "used-couch-flipping-marketplace-upflip",
+    "name": "Flipping used couches: buying cheap or free on Facebook Marketplace, cleaning them at home and reselling",
+    "title": "Used Couch Flipping",
+    "category": "E-commerce",
+    "tags": [
+      "furniture flipping",
+      "facebook marketplace",
+      "reselling",
+      "couches",
+      "side hustle"
+    ],
+    "cost": "Low startup cost (about $100-$300 for the first couch plus cleaning supplies; a truck or a $20-a-day rental)",
+    "found": "UpFlip",
+    "what": "You watch Facebook Marketplace, OfferUp and Craigslist for good-brand couches priced low or given away (the guest looks for leather pieces that clean up quickly, like a West Elm sofa bought for $100), pick them up, and clean and condition them at home over four to six hours. Then you photograph and relist them on the same sites, often for several hundred to a couple of thousand dollars, with the buyer collecting or you delivering for a fee. The guest works 15-20 hours a week around childcare and keeps a small storage unit for stock.",
+    "pitch": "The guest says he started by flipping a $150 couch for $500 the next day and that his books for one year showed about $40,800 in revenue and $25,300 profit, a 62% margin, with a record month of $12,500. He argues that high-end couches are often given away because owners don't want to move them, so the margin comes from knowing which ones to grab and how to clean them.",
+    "best": "Handy people with a truck (or willingness to rent one), some space to work, and time to check listings often and move fast on good deals.",
+    "truth": "The numbers come from the guest's own records shown on camera and are believable for a part-time flipping business, but the best deals go within minutes and require constant watching and quick pickups. Couches are heavy and bulky, so this needs physical effort, transport and storage, and stains or odors that won't come out can leave you holding stock. Part of the work is local driving rather than at home. UpFlip promotes its own free guides and niche-finder tool in the video; no paid product of the guest's is pitched.",
+    "url": "https://www.youtube.com/watch?v=sw1yx4Pwa0M",
+    "video_title": "Here\u2019s How To Start a $12K/Month Business From Your Backyard",
+    "situation_tags": [
+      "Requires travel to source or inspect goods",
+      "Needs a truck or cargo vehicle",
+      "Needs inventory storage"
+    ],
+    "published": "2026-12-07",
+    "filters": [
+      "parent",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "contra-commission-free-freelance-fast-payout",
     "name": "Freelance services on Contra (fast payouts after client payment clears)",
     "title": "Freelance Services on Contra",
@@ -58359,6 +58540,44 @@
     "video_title": "5 Claude AI Side Hustles You Can REALISTICALLY Do On The Weekends",
     "published": "2026-11-27",
     "cost_level": "Over $2,000"
+  },
+  {
+    "id": "paid-substack-publication-membership-tess-barclay",
+    "name": "Paid Substack publication: free articles to attract readers, a low monthly subscription for premium posts, chats and lives",
+    "title": "Paid Substack Publication",
+    "category": "Content & personal brand",
+    "tags": [
+      "substack",
+      "paid newsletter",
+      "membership",
+      "writing",
+      "subscriptions"
+    ],
+    "cost": "Near-zero cost (Substack is free to use; it takes a share of paid subscriptions, plus Stripe fees)",
+    "found": "Tess Barclay",
+    "what": "You set up a Substack publication around one audience and one mission, organized into a few recurring content themes (the creator posts on content ideas and trends, creator-economy news, \"content therapy\" and behind-the-scenes of her business). Each article goes out by email to subscribers. You connect Stripe, set a monthly price (she charges $7), and put some articles, the group chat and live sessions behind the paywall while keeping others free. Income is the monthly subscriptions.",
+    "pitch": "The creator, who moved her existing paid membership to Substack, says she had 143 paying subscribers within about three weeks and was trending in a Substack category. She argues the platform is growing fast heading into 2027 and that it handles the payments, emails and community features that made running her own membership hard, at half her old price.",
+    "best": "Writers and creators who enjoy long-form, personal writing and can publish on a steady schedule for a specific group of readers.",
+    "truth": "Substack paid publications are a real and established model, but the creator came in with an existing audience and a membership she migrated, so her first-month numbers are not what a beginner should expect. The $10,000-a-month title is a hope for 2027, not a result she shows. Most of the video is a platform tour, and she notes that free posts converted more paying readers than paid ones. The video is sponsored by Skillshare, which she promotes for its Substack class.",
+    "url": "https://www.youtube.com/watch?v=UU541jKuOLA",
+    "video_title": "We're all going to make $10k per month on Substack in 2027 & here's how..",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-02",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "kdp-kids-books-review-mining-age-specific-series",
