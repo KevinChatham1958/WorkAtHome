@@ -12577,6 +12577,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-niche-glossary-website-ads-affiliate",
+    "name": "Niche glossary websites (\"what does X mean\" pages) built with AI and monetized with ads and affiliate links",
+    "title": "Niche Glossary Website",
+    "category": "Marketing & content",
+    "tags": [
+      "niche website",
+      "seo",
+      "glossary",
+      "display ads",
+      "affiliate marketing"
+    ],
+    "cost": "Low startup cost (domain, hosting and a keyword research tool)",
+    "found": "affiliatemarketingmc",
+    "what": "You pick a niche where people constantly look up the meaning of terms (internet marketing jargon, emoji meanings, legal or financial terms) and build a website of short definition pages, one per term. AI produces the lists of terms and drafts the pages, and a keyword tool shows how many people search each one. The site earns from display ads and from affiliate links on pages whose readers are likely to buy something next, such as software, services or a lawyer.",
+    "pitch": "The creator says he has owned glossary sites that made him a lot of money, and points to a well-known emoji-definition site that was acquired for about $6.7 million. He argues that people search for definitions every day, often just before a buying decision, so a specialist glossary can attract valuable traffic with simple pages.",
+    "best": "People who enjoy research and writing clear explanations and are patient enough to wait months for search traffic to build.",
+    "truth": "Glossary and definition sites are a real niche-site format, but mass-produced AI pages face growing competition and Google's rules against low-value automated content; AI answers in search results now also answer many simple definition questions directly. The multi-million-dollar example is an established site built over many years, not a typical outcome, and the creator's own earnings are not shown. He repeatedly promotes his paid training and tools, AI Profit Scoop Elite.",
+    "url": "https://www.youtube.com/watch?v=AmHIqRsDWVE",
+    "video_title": "I Built a Boring Site - It Made $1M - Copy My Method!",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-07",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-assisted-personal-brand-multi-income",
     "name": "AI-assisted personal brand monetized through affiliates, digital products and sponsorships",
     "title": "AI-Assisted Personal Brand",
@@ -15785,6 +15822,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-middleman-b2b-client-acquisition-cold-email",
+    "name": "\"AI middleman\" client-acquisition service: using AI and cold email to book sales calls for high-value B2B businesses",
+    "title": "AI Client Acquisition Service",
+    "category": "Marketing & content",
+    "tags": [
+      "lead generation",
+      "cold email",
+      "appointment setting",
+      "b2b",
+      "ai"
+    ],
+    "cost": "Low startup cost (cold email software, sending domains and an AI subscription)",
+    "found": "Jim Fung",
+    "what": "You pick one niche of business-to-business firms where each new customer is worth $5,000 or more and there are thousands of them (recruiters, law firms, agencies, roofers), and offer to fill their calendars with sales calls. AI helps score niches, find leads, research each company and write short cold emails under 80 words. The creator suggests charging $1,000-$3,000 a month, or per booked call, for a set number of qualified sales calls, then follows a 30-day plan: niche in three days, offer by day seven, then high-volume daily outreach and closing calls yourself.",
+    "pitch": "The creator says he makes about $41,000 a month this way without coding and has taught over 400 people, citing students who signed first clients at $1,500-$6,000 a month within weeks. He argues businesses don't care about AI, only about more customers, so selling results is easier than selling technology.",
+    "best": "Persistent people comfortable with high-volume cold outreach, rejection and sales calls.",
+    "truth": "Outsourced appointment setting for B2B firms is an established service and AI does make research and writing faster. The income figures for him and his students are his own and unverified, and the success stories are a selected few. Cold email has tightening rules on deliverability and consent in many countries, and results depend on keeping your promises to clients month after month. He sells a training program and community, which the student examples come from.",
+    "url": "https://www.youtube.com/watch?v=C_JWBc-zfh8",
+    "video_title": "How I'd Start a $20K/Month AI Business With Claude in 30 Days",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-03",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "boutique-agency-contractor-arbitrage-500-per-client",
     "name": "Online boutique marketing agency using \"contractor arbitrage\": pay overseas contractors about $500 per client per month and sell the service to Western clients for $1,500 to $2,500",
     "title": "Agency Using Contractor Arbitrage",
@@ -16623,6 +16696,42 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "back-office-ai-agents-for-businesses-doby-lanete",
+    "name": "Building \"boring\" back-office AI agents for businesses (video editing, invoice chasing, lead reactivation, CRM cleanup) for a build fee plus retainer",
+    "title": "Back-Office AI Agent Builds",
+    "category": "AI & automation",
+    "tags": [
+      "ai agents",
+      "automation",
+      "small business",
+      "retainer",
+      "done for you"
+    ],
+    "cost": "Low startup cost (AI and automation tool subscriptions)",
+    "found": "Doby Lanete",
+    "what": "You build AI agents that take over repetitive jobs a business already pays people to do: a first-pass video editor that removes filler and retakes and adds captions, a content-posting agent, a daily reporting and inbox-sorting brief, an overdue invoice chaser, a no-show rebooking agent, a lead reactivation agent and a CRM cleanup agent. The creator prices each build at roughly $2,000-$4,000, with optional retainers of about $1,000-$1,500 a month to keep them running and improving, and charges one business $3,000 a month to run an editing-and-posting pair.",
+    "pitch": "The creator, who builds agents for businesses for a living, argues that money is in dull tasks companies already pay for, not in flashy new tools, so the value is easy to explain. He says one local client that started with a $6,000 project came back for his largest contract, and that bundling a few agents with retainers could add up to about $1,200 a day.",
+    "best": "Technically curious people who can learn automation tools and are comfortable talking to business owners about their workflows.",
+    "truth": "The creator is upfront that some of the nine agents are only ideas he hasn't built, and the $1,200-a-day figure is a projection, not his reported income. The prices he quotes are his own and assume you can find clients and deliver reliable systems, which takes real skill and ongoing maintenance when tools change. Agents that touch invoices, customer messages or CRM data can cause real damage if they misfire, so testing and human review matter. He promotes his paid community, AI Agent Operators.",
+    "url": "https://www.youtube.com/watch?v=LZWqWPLdqUE",
+    "video_title": "9 BORING AI Agents That Can Make $1,200 A Day!",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-11-29",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "front-porch-micro-bakery-saturday-preorders-koerner",
@@ -56916,6 +57025,41 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "vertical-software-for-your-own-trade-fence-os",
+    "name": "Industry-specific software built with an AI app builder from your own trade business and sold to other contractors",
+    "title": "Vertical Software for a Trade",
+    "category": "Digital & subscription products",
+    "tags": [
+      "vertical saas",
+      "software",
+      "contractors",
+      "replit",
+      "subscription"
+    ],
+    "cost": "Low to moderate startup cost (an AI app-builder subscription and hosting; deep knowledge of one trade)",
+    "found": "Replit",
+    "what": "You take the workflows you already know from running a business in one trade (here a residential fence company) and build software around them with an AI app builder: scheduling, a drawing and estimating tool that prices jobs, and the rest of the steps from sale to install. Once it runs your own company, you sell it as a subscription to other businesses in the same trade. The guest's product, Fence OS, is designed only for fence contractors, and he says about 30-35 companies use it.",
+    "pitch": "The guest says software built for one specific trade beats general tools adapted from other industries, because it matches how those owners actually work and he talks to contractors every day. Replit's host credits him with about $350,000 a year from the software, and the guest argues a niche product doesn't need millions of users to be a good business.",
+    "best": "People who already know one trade or industry inside out and are willing to support and sell software to other owners in it.",
+    "truth": "The real advantage here is the guest's years in the trade and a prior startup background, not the AI tool; someone without that inside knowledge would struggle to build something contractors will pay for. The revenue figure is stated on the show and not broken down. This is a two-hour promotional showcase from Replit, the app builder he uses, so expect a favorable framing. Selling and supporting software to busy contractors takes ongoing work.",
+    "url": "https://www.youtube.com/watch?v=r2vD1795JYI",
+    "video_title": "The Fence Guy Who Built a $350K/Year Software Business (Showcase)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-04",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "90-day-result-offer-async-coaching-jasmine-star",
