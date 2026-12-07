@@ -9892,6 +9892,42 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "pre-built-ai-websites-restaurants-free-site-paid-management",
+    "name": "Pre-building AI websites for local restaurants and offering them free or cheap in exchange for a monthly management fee",
+    "title": "Pre-Built Restaurant Websites",
+    "category": "Local & professional services",
+    "tags": [
+      "website design",
+      "ai website builder",
+      "restaurants",
+      "local business",
+      "cold outreach"
+    ],
+    "cost": "Low startup cost (an AI agent subscription and a domain or hosting per client)",
+    "found": "Joel Blackman",
+    "what": "You use an AI agent (the creator uses Grok bot) to build a complete website for a local business, often from one prompt plus the business's current site as a reference, in about ten minutes. You find restaurants and salons with weak or missing websites, build their new site before contacting them, and send a message saying it's already done. The creator suggests either selling the site for $499 plus $99 a month to manage it, or giving the site away free and charging $199 a month for updates and SEO.",
+    "pitch": "The creator, who builds sites for restaurant clients in the UK, says showing an owner a finished site gets far more replies than a cold pitch, and that each build uses so little of his AI plan that he could make around 80 a week. He argues selling five to ten a month from a few hundred messages is realistic.",
+    "best": "People comfortable with cold outreach who want a low-cost service they can sell to local businesses anywhere.",
+    "truth": "Pre-built spec websites are a known, effective outreach tactic, and the AI build speed is believable for simple sites. The sales projections are the creator's own estimates, not results he shows; most recipients will still ignore the message. A $199 monthly fee needs real ongoing work, and pulling images from a business's current site or the web raises copyright issues, so get permission. No paid product of the creator's is pitched in this video.",
+    "url": "https://www.youtube.com/watch?v=1PL0SUZBO8M",
+    "video_title": "The Easiest Way to Make $5,000/Month With Grok Bot:",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-05",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "remote-sales-rep-saas-high-ticket-2022-list",
     "name": "Remote sales rep for a high-ticket coaching offer or software company, paid mostly on commission",
     "title": "Remote Commission Sales Rep",
@@ -12642,6 +12678,43 @@
       "outside",
       "lowcost",
       "nosales",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-tiktok-shop-fashion-product-videos-project-midas",
+    "name": "AI-generated short product videos for a TikTok Shop fashion and accessories account",
+    "title": "AI TikTok Shop Fashion Videos",
+    "category": "E-commerce",
+    "tags": [
+      "tiktok shop",
+      "ai video",
+      "fashion",
+      "faceless",
+      "product videos"
+    ],
+    "cost": "Very low startup cost (AI image and video credits, roughly $0.30-$1.20 per 10-second video)",
+    "found": "Project Midas",
+    "what": "You pick women's fashion and accessory products on TikTok Shop (purses, jeans, pajamas, nails) and make very short showcase videos with AI. The creator generates a first-frame image of the product on a model in ChatGPT (optionally a reusable AI avatar, often with the face hidden behind a phone), then animates it with a video model through Higgsfield, comparing models that cost about 30 to 70 cents per clip. Videos are labeled as AI, kept under about ten seconds with text overlay and TikTok music, and posted in volume, up to 20-30 a day. Money comes from sales of the featured products through the account.",
+    "pitch": "The creator shows an all-AI account that he says made nearly $88,000 in revenue in 30 days, with single 10-second clips driving thousands of dollars in sales. He argues fashion is easy to show with AI, the videos cost pennies, and the process can be automated so a month of content takes minutes.",
+    "best": "People comfortable with AI tools who can post high volumes consistently and check that every video shows the product accurately.",
+    "truth": "The $88,000 figure is revenue from a third-party analytics tool for someone else's account, not profit and not the creator's own result. TikTok Shop requires AI content to be labeled and to depict products accurately; the creator stresses this, and accounts that misrepresent products risk violations. Results depend on volume and luck, since most videos get few views. The creator mentions building an automation but pitches no paid product in this video.",
+    "url": "https://www.youtube.com/watch?v=0w7rwwyY6NA",
+    "video_title": "How to Create AI TikTok Shop Fashion Videos ($88K Case Study)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-04",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
       "noinventory",
       "novisits"
     ],
@@ -36062,6 +36135,43 @@
     "cost_level": "$500\u2013$2,000"
   },
   {
+    "id": "single-industry-marketing-agency-glass-companies",
+    "name": "Digital marketing agency serving one industry (glass and shower-door companies) with SEO, websites and Google ads",
+    "title": "Single-Industry Marketing Agency",
+    "category": "Marketing & content",
+    "tags": [
+      "marketing agency",
+      "seo",
+      "niche agency",
+      "google ads",
+      "local business"
+    ],
+    "cost": "Low startup cost (SEO and ad tools; your time to learn the skills and win first clients)",
+    "found": "Seven Figure Agency",
+    "what": "You pick one industry and offer it SEO, website design, conversion-rate improvements and Google paid ads on monthly retainers. The guest, a former Walmart systems engineer, chose glass companies (shower doors, railings, partitions) after one client grew to several locations and referred others. He charges about $1,697 a month for SEO with add-ons for extra locations, around $1,000 a month to manage ads, and offers websites on a lease-to-own contract. New clients must first take a paid roadmap audit, and he positions the agency as a consultant rather than a vendor that just runs campaigns.",
+    "pitch": "The guest says committing to a single industry made clients appear, because his results, case studies and trade-show presence all spoke to the same buyers. He reports 59 clients averaging about $1,750 a month, around $110,000 in monthly recurring revenue, and says glass companies have good profit margins to spend on marketing.",
+    "best": "People with marketing or technical skills who are willing to learn one trade deeply and sell to its business owners.",
+    "truth": "Niche specialization is a well-tested way to grow a local marketing agency, and the guest's numbers are specific, but they are his own and took about ten years of building, starting as a nights-and-weekends side job. This is client service work with sales conversations and real responsibility for results, not passive income. The video comes from a podcast run by an agency coaching program, which the guest has attended.",
+    "url": "https://www.youtube.com/watch?v=Hj1DXwCtUPQ",
+    "video_title": "How Kraig Bond Rebuilt His Agency to $100K/Month Serving Glass Companies",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-04",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$100\u2013$500"
+  },
+  {
     "id": "weekly-podcast-daily-posts-expert-brand-hormozi",
     "name": "Expert content brand from zero followers: years of weekly podcasts and daily short-form posts plus daily outreach",
     "title": "Long-Haul Expert Podcast Brand",
@@ -37741,6 +37851,45 @@
     "filters": [
       "older",
       "health",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "valentines-niche-print-on-demand-etsy-cassiy-johnson",
+    "name": "Seasonal print-on-demand on Etsy: Valentine's designs cross-niched with hobbies, professions and Galentine's gifts",
+    "title": "Seasonal Etsy Print-on-Demand",
+    "category": "Physical & print products",
+    "tags": [
+      "print on demand",
+      "etsy",
+      "valentines day",
+      "seasonal niches",
+      "gift products"
+    ],
+    "cost": "Very low startup cost (Etsy listing fees, a few samples and a niche-research tool)",
+    "found": "Cassiy Johnson",
+    "what": "Months before a holiday, you research which Valentine's Day designs and products sold well the year before on Etsy, then create designs that combine the holiday with a narrower group: Galentine's gifts for friends, hobbies (puns like \"love at first serve\"), professions such as nurses and teachers, and more. You put them on print-on-demand products through a company such as Printify, so nothing is printed until someone orders. The creator and her guest point to shirts, matching sets and newer products like heart-shaped jewelry trays, one of which they say sold 329 times in a January.",
+    "pitch": "The creators say generic Valentine's shirts are crowded, but cross-niching the holiday with a hobby or profession reaches buyers who feel the design was made for them. Both say they have built much of their business on profession designs, and that planning designs a few months ahead lets listings gain traction before the rush.",
+    "best": "Creative people who like spotting trends and making designs in batches ahead of each holiday.",
+    "truth": "Seasonal, cross-niche print-on-demand is a common and workable Etsy approach, and the video is useful as niche research. The sales figures come from a research tool's estimates and the creators' own shops, not audited numbers. Seasonal sales are concentrated in a few weeks, so income is lumpy, and Etsy competition is heavy. The creators invite viewers into their community and promote Printify products; Arielle's part two is on her own channel.",
+    "url": "https://www.youtube.com/watch?v=Z-57Jd-MNJQ",
+    "video_title": "Don't Sell Random Valentine's Shirts! (Try One Of These 9 Niches Instead)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-04",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
       "lowcost",
       "nosales",
       "nocamera",
@@ -53418,6 +53567,44 @@
     "url": "https://www.youtube.com/watch?v=_zUVrPbJBFU",
     "video_title": "They tried to TRASH thousands of dollars of stuff",
     "published": "2026-11-23",
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "print-on-demand-embroidered-hats-etsy-tiktok-printify",
+    "name": "Print-on-demand embroidered hats with short witty designs, sold on Etsy and TikTok Shop",
+    "title": "Print-on-Demand Hats",
+    "category": "Physical & print products",
+    "tags": [
+      "print on demand",
+      "hats",
+      "etsy",
+      "tiktok shop",
+      "embroidery"
+    ],
+    "cost": "Very low startup cost (a few sample hats; optional print-on-demand premium plan)",
+    "found": "Printify",
+    "what": "You design short phrases or small icons for about four inches of hat front and list them on print-on-demand hats (dad caps, truckers, distressed, vintage, corduroy and five-panel styles), which the print company embroiders and ships when an order comes in. Dad caps and truckers can be sold on TikTok Shop as well as Etsy; the textured styles suit Etsy, where buyers search by style and gift occasion. The video gives a dad cap's cost at about $12 with Printify's premium plan and suggests pricing textured hats at $30 or more. Personalized designs (new dad, bride squad, hometown) turn one listing into many gifts, and mockups and short videos can be made with AI or a phone.",
+    "pitch": "Printify says hats are easier to sell than shirts because they come in one size, so there are no size charts or fit returns, and they make an easy gift. It points to an established brand's one-word snapback that has sold over 21,000 times on TikTok Shop at about $39, and notes that the premium-looking styles cost only a couple of dollars more to make.",
+    "best": "People who can write short, funny or sentimental phrases for a clear group of buyers and want a low-cost product line with no inventory.",
+    "truth": "This video comes from Printify, the print-on-demand company that makes and ships the hats, so it is promotional and includes a pitch for its paid premium plan. The 21,000-sale hat belongs to an established brand, as the video itself says, and is not a typical result. Print-on-demand margins are thin and Etsy and TikTok Shop are crowded, so sales depend on design and finding a niche. The production costs quoted can change.",
+    "url": "https://www.youtube.com/watch?v=z_P3AwFPf2M",
+    "video_title": "This $39 Hat Sold 21,000 Times (Here\u2019s How to Make Your Own)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-05",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
     "cost_level": "Under $100"
   },
   {
