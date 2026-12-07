@@ -49168,6 +49168,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "claude-code-ai-receptionist-local-business",
+    "name": "AI phone receptionists for local businesses, built in minutes by a Claude Code agent and priced at a share of the missed-call revenue they recover",
+    "title": "AI Receptionist Service",
+    "category": "AI & automation",
+    "tags": [
+      "ai receptionist",
+      "claude code",
+      "voice agent",
+      "local business",
+      "missed calls"
+    ],
+    "cost": "Low startup cost (Claude subscription, voice-agent platform billed per minute, calendar tool)",
+    "found": "Anthony Shoosh",
+    "what": "You set up Claude Code once as a builder agent: connect it to a voice-agent platform (he uses Retell) with an API key, have it read the platform's documentation, and give it standing instructions to research each client's industry, build and publish the receptionist, add a phone number and test it. For each client (his demo is a hair salon), you paste the business website and Claude Code builds an AI receptionist that answers calls, books appointments into the client's calendar through Cal.com, answers questions from a knowledge base and transfers other calls to the shop. The business then has its phone carrier forward calls to the AI's number. He prices it from the revenue the business loses to missed calls: in his example the salon misses about 180 calls a month worth about $15,000, the AI costs about 12 cents a minute to run, and he charges roughly 10% of the recovered value, about $1,500 a month.",
+    "pitch": "He says most small businesses miss a large share of their calls, so an AI that never misses one is an easy sell when you show the lost revenue. He argues Claude Code removes the hard technical part, so you only need to focus on marketing and selling.",
+    "best": "People comfortable with AI tools who are willing to sell to local business owners and look after a handful of client systems.",
+    "truth": "The demo call works well, and the cost-per-minute math is a useful way to price the service. The $15,000 lost-revenue figure is a hypothetical example, not a real client result, and he shows no client list or earnings. Getting businesses to pay $1,500 a month takes real sales work, and many owners are wary of AI answering their phones. The full builder prompt is in his paid community, Anthony's AI Circle.",
+    "url": "https://www.youtube.com/watch?v=sF1bDqjaVgM",
+    "video_title": "Claude Code Builds $1,500/mo AI Receptionists in Minutes",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-05",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "goodwill-bins-clothing-crosslisting-42-a-day",
     "name": "Reselling Goodwill Bins clothing across eBay, Poshmark and Depop with a daily listing quota",
     "title": "Goodwill Bins Clothing Reselling",
@@ -53630,6 +53666,42 @@
       "outside",
       "lowcost",
       "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "printable-diy-decor-files-etsy-from-content",
+    "name": "Printable DIY decoration files sold on Etsy after followers ask for them in project videos",
+    "title": "Printable DIY Decor on Etsy",
+    "category": "Digital & subscription products",
+    "tags": [
+      "etsy printables",
+      "digital download",
+      "christmas decor",
+      "stay at home mom",
+      "facebook reels"
+    ],
+    "cost": "Near-zero cost (Etsy listing fees; optional small Etsy ad budget)",
+    "found": "Jessica D",
+    "what": "You share a home project on social media and turn the part people ask about into a printable file. The creator, a mom of three, posted a series about turning her hallway into a Christmas village; viewers kept asking where she got the storefront signs, which she had designed with ChatGPT. She first sent the file through a ManyChat comment automation, then within a few hours listed it on Etsy for $4.49 with printing instructions and pointed the automation to the listing. She says it made about $926 in two weeks (32 orders on its best day), alongside her Facebook monetization and Amazon affiliate links for the supplies.",
+    "pitch": "She says the product sold because it solved a problem people already had and her videos showed it in use, rather than being a product made first and marketed later. She likes that Etsy delivers digital files automatically, with nothing to pack or ship.",
+    "best": "People who already post home, craft or holiday projects online and can spot what their viewers keep asking for.",
+    "truth": "This is a modest, honestly told result, and she is upfront that her existing social media following made it much easier. The product is seasonal and sales were already tapering off. Her earnings are her own report, and she isn't sure whether fees were already taken out. She doesn't sell a course in this video; she says she will share more on affiliate income later.",
+    "url": "https://www.youtube.com/watch?v=_6cKl4lupC4",
+    "video_title": "The Etsy Side Hustle I Never Saw Coming: $900+ IN 2 WEEKS",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-03",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
       "noinventory",
       "novisits"
     ],
@@ -59927,6 +59999,44 @@
       "novisits"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "pickleball-print-on-demand-tee-brand-hostinger",
+    "name": "Print-on-demand pickleball T-shirt brand on a low-cost Hostinger store connected to Printful",
+    "title": "Pickleball Print-on-Demand Tees",
+    "category": "E-commerce",
+    "tags": [
+      "print on demand",
+      "t-shirt brand",
+      "pickleball",
+      "printful",
+      "online store"
+    ],
+    "cost": "Low startup cost (yearly web hosting, domain, design and mockup tools)",
+    "found": "Tshirt Help Desk",
+    "what": "You pick a fast-growing hobby, here pickleball, and design a T-shirt line for its players with a recognizable style (he goes for a classic preppy, tennis-club look with puns like 'Pickle Society'). Instead of Shopify, he builds the store with Hostinger's AI store builder, using a cheap domain, then connects Printful so each shirt is printed and shipped only when ordered. He makes model and lay-flat mockups with an AI image tool, writes product descriptions with ChatGPT and prices shirts at about $24.99. There is no inventory; your profit is the gap between your price and Printful's cost.",
+    "pitch": "The creator, who says he has 30 years in the apparel industry, points to pickleball's fast growth and millions of players who need something to wear. He argues a year of Hostinger hosting costs about what Shopify charges per month, which keeps a beginner's costs low.",
+    "best": "Beginners who like graphic design and a particular hobby and want to test a T-shirt brand without buying stock.",
+    "truth": "The setup walkthrough is practical, but he shows no sales from the store, so there's no evidence yet that this brand sells. Getting traffic is the hard part of print-on-demand and the video doesn't cover it. The video strongly promotes Hostinger; the transcript doesn't say whether he is paid for that. His view that copying other brands is just how the industry works needs care: copying protected logos, names or designs can get a store shut down.",
+    "url": "https://www.youtube.com/watch?v=2NXwbRG0sDQ",
+    "video_title": "I Built a Pickleball Brand WITHOUT Shopify!",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-01",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "thrift-clothing-ebay-reselling-ai-lister-tycetycebaby",
