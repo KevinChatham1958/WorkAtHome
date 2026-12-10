@@ -59119,41 +59119,6 @@
     "cost_level": "Under $100"
   },
   {
-    "id": "ai-tools-assessment-service",
-    "name": "The $999 AI tools assessment service",
-    "title": "$999 AI Tools Assessment",
-    "category": "Local & professional services",
-    "tags": [
-      "consulting",
-      "AI tools",
-      "local business",
-      "productized service"
-    ],
-    "cost": "Low startup cost",
-    "found": "Corey Ganim",
-    "what": "A fixed, productized service where you meet with a small business owner for about 45 minutes, ask structured questions to find where they're losing time, and then recommend three to seven off-the-shelf AI tools they can start using immediately. No coding or technical implementation required, you're prescribing existing tools, not building anything new.",
-    "pitch": "Gannon charges $999 for a 45-minute assessment where he recommends off-the-shelf AI tools rather than building anything custom, backed by a money-back guarantee if he can't find at least five hours a week of time savings. He says the average client saves about seven hours a week, and the assessment opens the door to bigger, higher-priced implementation work afterward.",
-    "best": "Someone who wants the lowest-friction possible entry into AI consulting, no coding or automation-building, and who's comfortable running a structured 45-minute conversation with a business owner to diagnose their specific pain points.",
-    "truth": "The pitch is explicit that this works because most small businesses (his stated sweet spot is 2-20 employees, $500K-5M revenue) are barely using AI beyond basic chatbots, a believable and checkable claim rather than a vague one. The money-back guarantee is a genuine credibility signal. As with every consulting-based idea in this database, the real bottleneck is still finding and booking that first assessment call, not delivering it once booked.",
-    "url": "https://www.youtube.com/watch?v=dhbcVxYhWaQ",
-    "video_title": "The $1,000/hour Solo AI business (Full Course)",
-    "situation_tags": [
-      "Home office, client-facing",
-      "Phone/sales-based"
-    ],
-    "published": "2026-07-15",
-    "filters": [
-      "older",
-      "health",
-      "outside",
-      "lowcost",
-      "nocamera",
-      "noinventory",
-      "novisits"
-    ],
-    "cost_level": "Under $100"
-  },
-  {
     "id": "amazon-wholesale-reselling",
     "name": "Amazon wholesale reselling",
     "title": "Amazon Wholesale Reselling",
@@ -59288,6 +59253,41 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "ai-tools-assessment-service",
+    "name": "The $999 AI tools assessment service",
+    "title": "$999 AI Tools Assessment",
+    "category": "Local & professional services",
+    "tags": [
+      "consulting",
+      "AI tools",
+      "local business",
+      "productized service"
+    ],
+    "cost": "Low startup cost",
+    "found": "Corey Ganim",
+    "what": "A fixed, productized service where you meet with a small business owner for about 45 minutes, ask structured questions to find where they're losing time, and then recommend three to seven off-the-shelf AI tools they can start using immediately. No coding or technical implementation required, you're prescribing existing tools, not building anything new.",
+    "pitch": "Gannon charges $999 for a 45-minute assessment where he recommends off-the-shelf AI tools rather than building anything custom, backed by a money-back guarantee if he can't find at least five hours a week of time savings. He says the average client saves about seven hours a week, and the assessment opens the door to bigger, higher-priced implementation work afterward.",
+    "best": "Someone who wants the lowest-friction possible entry into AI consulting, no coding or automation-building, and who's comfortable running a structured 45-minute conversation with a business owner to diagnose their specific pain points.",
+    "truth": "The pitch is explicit that this works because most small businesses (his stated sweet spot is 2-20 employees, $500K-5M revenue) are barely using AI beyond basic chatbots, a believable and checkable claim rather than a vague one. The money-back guarantee is a genuine credibility signal. As with every consulting-based idea in this database, the real bottleneck is still finding and booking that first assessment call, not delivering it once booked.",
+    "url": "https://www.youtube.com/watch?v=dhbcVxYhWaQ",
+    "video_title": "The $1,000/hour Solo AI business (Full Course)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-07-15",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "walmart-creator-program-affiliate-storefront",
