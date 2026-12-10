@@ -54512,6 +54512,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "book-chapters-to-ai-narrated-faceless-course-videos-dollwet-b6",
+    "name": "Turning book chapters into AI-narrated faceless course videos",
+    "title": "Faceless AI Course Videos",
+    "category": "Digital & subscription products",
+    "tags": [
+      "online course",
+      "ai voiceover",
+      "faceless",
+      "slides",
+      "book repurposing"
+    ],
+    "cost": "Very low startup cost (paid AI voice plan for commercial use)",
+    "found": "Sean Dollwet",
+    "what": "You take a chapter of a book or guide you already own, rewrite it as a conversational script, and build a short slide deck in Google Slides or PowerPoint with the script in the speaker notes. The slides are exported as PNG images and placed on a timeline in ElevenLabs Studio, where an AI voice from its library (or a clone of your own voice) reads each slide's script, and each slide is stretched to match its audio. He adds a few audio tags for tone, a pronunciation dictionary for tricky words, and auto-generated captions, then exports the lesson as video. Repeating this per chapter produces a full course that can be sold on a course platform, used to train staff, or given away as a bonus to book buyers (for example via a QR code in the book).",
+    "pitch": "He says courses add value to almost any business and that this method lets you produce a polished lesson without ever showing your face or recording your own voice. He presents it as a way to get more out of content you have already written, such as turning one of his self-help books into a lesson series. He notes that keeping the same voice and pronunciation rules across lessons makes the course sound consistent.",
+    "best": "Authors, KDP publishers or anyone with existing written expertise who wants a course product without filming themselves. Less useful for someone with no content or audience to sell to yet.",
+    "truth": "This is mainly a production tutorial: it shows how to make one lesson, but gives no sales figures, pricing, or evidence that anyone has bought a course made this way, so the income side is untested in the video. Slide-plus-voiceover courses are easy to make, which also means buyers have plenty of cheap alternatives; the value will depend on the content and on having a way to reach buyers. Repurposing your own book is fine, but turning someone else's book into a course would infringe copyright. The video is sponsored by ElevenLabs and uses his affiliate link, and he notes a paid plan is required to sell the videos; his description also promotes his paid 1:1 coaching and his Coauthor AI book software.",
+    "url": "https://www.youtube.com/watch?v=BX37Wal-9D8",
+    "video_title": "How to Create Faceless Course Videos With AI (Step by Step)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-30",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "sell-before-teach-over-40-content-strategy",
     "name": "\"Sell before you teach\" content strategy for building a coaching business around decades of professional experience",
     "title": "Coaching From Your Experience",
