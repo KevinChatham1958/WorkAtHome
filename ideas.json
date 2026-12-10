@@ -2386,6 +2386,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "faceless-woodworking-clickbank-affiliate-channel-quiz-geekbotai",
+    "name": "Faceless woodworking YouTube channel promoting a ClickBank plans library, with a quiz page",
+    "title": "ClickBank Woodworking Plans Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "clickbank affiliate",
+      "faceless youtube",
+      "woodworking",
+      "ai video",
+      "quiz funnel"
+    ],
+    "cost": "Low startup cost (ChatGPT Plus plus AI video credits)",
+    "found": "Geekbot AI",
+    "what": "You start a faceless YouTube channel about beginner woodworking and earn from a ClickBank affiliate link instead of YouTube ads, so the first video can earn before the channel is monetized. The example product is Ted's Woodworking, a library of plans with a gravity score of 82 and an average commission of about $57. An AI agent researches 10 beginner-problem video ideas, drafts the script and titles, and builds a hosted quiz page (\"what kind of woodworker are you\") whose result points to the affiliate link. The videos are made as whiteboard-style AI animations, and the shortened Bitly link goes in the description, a pinned comment and the quiz page.",
+    "pitch": "He says the method doesn't depend on reaching 1,000 subscribers and the watch-hour threshold, because a link earns from the first view. He argues woodworkers are reliable buyers and that every beginner video naturally ends at \"you need a plan,\" which is the product. He also walks through the traps that stop beginners: unclickable links on new channels until YouTube's advanced features are verified, ClickBank's five-sale first-payout rule, and FTC affiliate disclosure.",
+    "best": "Patient beginners comfortable with AI tools who want a faceless channel and can keep publishing for months without early results.",
+    "truth": "The step-by-step setup is practical, and he's unusually direct about disclosure, YouTube's inauthentic-content policy and the need to edit AI scripts. His only income illustration is what-if math (10,000 views, 1% click, 1 in 50 buys = $114 per video), not results from this channel, and the fitness channel he shows as proof earns from ads, not affiliate sales. ClickBank's older info-products can have refund issues, so check the product carefully, and ChatGPT Plus usage limits plus video credits are ongoing costs. VidSaga, the video tool he recommends, is his own product, and the video promotes it with sign-up links.",
+    "url": "https://www.youtube.com/watch?v=7xwrjoH_T5M",
+    "video_title": "How To Make Passive Income On Day 1 With ChatGPT6 Astra (New Method)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-16",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "forbes-test-youtube-or-blog-affiliate",
     "name": "Choosing YouTube or a blog with the 'Forbes test': screen-share tutorials for crowded niches, simple blogs for hobbies",
     "title": "YouTube or Blog? The Forbes Test",
@@ -3387,6 +3424,44 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "kdp-themed-letter-tracing-workbooks-jokes-jeffsetlife",
+    "name": "Themed handwriting tracing workbooks with jokes for kids on Amazon KDP",
+    "title": "Themed Handwriting Workbooks",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "handwriting workbook",
+      "letter tracing",
+      "kids books",
+      "jokes"
+    ],
+    "cost": "Near-zero cost",
+    "found": "JeffSetLife",
+    "what": "You publish letter-tracing and handwriting practice workbooks aimed at a specific audience, such as boys ages 6 to 10. The example uses boy-focused objects and a cover with pizza and basketballs, and replaces generic practice sentences with jokes, riddles and fun facts kids trace and then copy. He shows about 2,100 search results, a niche score of 76, and an average first-page bestseller rank around 82,000.",
+    "pitch": "He admits this is the most competitive of his five niches but says demand is the highest, pointing to KDP books estimated at $800 to almost $10,000 a month. He argues a themed angle with humor adds value that generic tracing books lack.",
+    "best": "Publishers who can write kid-friendly humor and design clean, age-appropriate practice pages.",
+    "truth": "The royalty figures are research-tool estimates, and the top earners are established books that are hard to displace. Plain tracing workbooks are heavily saturated, so the theme and content quality decide whether a new book gets noticed. Jokes and facts need to be age-appropriate and accurate. His description includes affiliate links to KDP tools and a free KDP roadmap lead magnet.",
+    "url": "https://www.youtube.com/watch?v=OJOIbPMZK8g",
+    "video_title": "If I Were Starting KDP for 2027 Right Now... I\u2019d Pick These 5 Niches",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-15",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "diode-laser-engraver-personalized-keepsakes",
     "name": "Diode laser engraver for personalized cutting boards, slate coasters, tumblers and signs",
     "title": "Laser Engraving Business",
@@ -3632,6 +3707,44 @@
       "E-commerce / fulfillment"
     ],
     "published": "2026-12-03",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "mediavine-recipe-blog-pinterest-ebooks-kowalski",
+    "name": "Templated recipe blog earning from display ads, affiliate links and its own ebooks, with Pinterest traffic",
+    "title": "Recipe Blog With Ads",
+    "category": "Content & personal brand",
+    "tags": [
+      "food blog",
+      "recipe site",
+      "mediavine",
+      "pinterest traffic",
+      "recipe ebook"
+    ],
+    "cost": "Very low startup cost (domain, hosting and WordPress recipe plugins)",
+    "found": "David Kowalski",
+    "what": "You run a WordPress recipe site in one clear lane, often baking or desserts, and publish posts that follow a fixed template: jump-to-recipe button, intro, ingredients, step-by-step method, storage and variations, FAQ and a recipe card (WP Recipe Maker is the common plugin). Traffic comes mainly from Pinterest pins that answer recipe searches, with seasonal recipes timed to holidays. Money comes from display ads (Mediavine's main network requires about $5,000 a year in ad revenue to join), Amazon affiliate links for pans and mixers, an email list, and your own ebooks or meal plans priced around $7 to $19.",
+    "pitch": "He reviewed 50 Mediavine food sites and says the median one has only 468 posts, its Pinterest account has around 12,000 followers, and only about a quarter of posts include video. He says you don't need thousands of posts or a camera, just consistent structure, search-matching pins and stacked income from ads, affiliates and products.",
+    "best": "Home cooks and bakers who can write, photograph their own recipes and stick with slow-building content for a year or more.",
+    "truth": "This is a survey of other people's sites, not his own results, and it counts only sites that already succeeded. Reaching Mediavine's threshold takes steady traffic that can take many months to build, and ad income per visitor is small. Each recipe needs real testing and photos. AI-drafted recipes with wrong amounts can hurt reader trust. He sells Recipe Writer, a WordPress plugin that bulk-drafts recipe posts, and promotes his paid Pin Lions and Claude Lions communities.",
+    "url": "https://www.youtube.com/watch?v=FC6H9MUJWJo",
+    "video_title": "$5,000 Made With Food Blogs? \ud83d\udc40",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-08",
     "filters": [
       "older",
       "parent",
@@ -4094,6 +4207,43 @@
       "lowcost",
       "nocamera",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "sleep-sounds-channel-with-bedtime-guide-thinkverse",
+    "name": "Original sleep-sound YouTube channel with a low-price bedtime guide in the description",
+    "title": "Sleep Sounds Channel With Guide",
+    "category": "Content & personal brand",
+    "tags": [
+      "sleep sounds",
+      "ambient youtube",
+      "faceless channel",
+      "digital guide",
+      "10-hour videos"
+    ],
+    "cost": "Near-zero cost (free sound libraries; optional paid video tool)",
+    "found": "Thinkverse AI",
+    "what": "You publish long ambient sleep videos (a cozy place plus a continuous sound, such as a rain cabin or forest creek) and sell a short sleep guide or bedtime checklist, around $7, linked in the description. The video breaks down another creator's 30-day experiment: keyword research for low-competition searches, themed weeks, A/B-tested thumbnails and one accidental hit, a 10-hour video of a car failing to start that finally starts at the end. The shortcut version uses Claude to brainstorm 50 place-plus-sound ideas, YouTube autocomplete to check demand, an AI still image with slow zoom, and a one-line ffmpeg command to loop a short clip to 10 hours in minutes. A companion narrated explainer video about building the channel is suggested as a second, better-paying format.",
+    "pitch": "He points to a sleep video with over 500 million views and says sleep viewers generate long watch time. He argues the real money is the guide sold to people lying awake looking for a fix, which works whether or not YouTube ever monetizes the channel. He adds that a \"payoff at the end\" sleep video is a retention trick almost nobody uses on purpose.",
+    "best": "Low-budget creators who like audio and atmosphere, are willing to make genuinely original mixes and scenes, and can wait a long time for results.",
+    "truth": "He's unusually frank: the case-study channel made just under $10 in 30 days from about 7,500 views, and that was on a channel already monetized. He notes YouTube's inauthentic and reused-content policies target exactly the looped stock-footage version, so approval needs original scenes and sound blends, and he admits he hasn't taken a sleep channel through review himself. The $7 guide idea is untested in the video and sales from half-asleep viewers are unproven. He promotes the VidSaga AI tool through a sign-up link in the description.",
+    "url": "https://www.youtube.com/watch?v=fmuMztc9wYg",
+    "video_title": "He Posted Sleeping Videos for 30 Days Using AI to Make Generational Wealth",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-22",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
@@ -6059,6 +6209,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "scrap-wood-slatted-dish-drying-mat-etsy-avery-street",
+    "name": "Slatted wooden dish drying mats from scrap mahogany or cedar",
+    "title": "Wooden Dish Drying Mats",
+    "category": "Physical & print products",
+    "tags": [
+      "woodworking",
+      "dish drying mat",
+      "scrap wood",
+      "etsy",
+      "kitchen goods"
+    ],
+    "cost": "Low startup cost (assumes a table saw, planer and brad nailer; cedar pickets under $4 each)",
+    "found": "Avery Street Design Studio",
+    "what": "You build a slatted drying mat that sits on the counter to hold plates and dishes: seven half-inch-thick slats 18 inches long and 1.25 inches wide, joined underneath by three 13.25-inch cross pieces with water-resistant glue, 3/4-inch brads and 3/4-inch spacers, then sanded and finished with cutting-board oil. Mahogany, cedar, oak, teak or cypress all work; one 6-foot cedar fence picket yields two to almost three mats. They sell them for about $97 and suggest matching 6-by-6-inch trivets as add-ons or sets for an Etsy shop.",
+    "pitch": "They say it is an evergreen product that sells all year, so it pays the bills between seasonal items, and that it takes about five minutes to assemble from scraps for what they call a huge profit.",
+    "best": "Hobby woodworkers with a basic shop who want a simple, repeatable product for an Etsy listing.",
+    "truth": "The $97 price is stated without any sales numbers, and the 'five minutes' covers only nailing it together, not cutting, planing, sanding, oiling and drying. Shipping an 18-inch mat adds real cost, and handmade wooden kitchen goods face plenty of competition on Etsy. Materials are cheap only if you already own the saw, planer and nailer; use a food-safe finish. The channel sells no course or product in this video.",
+    "situation_tags": [
+      "Needs a dedicated workspace",
+      "E-commerce / fulfillment",
+      "Requires equipment/vehicle investment"
+    ],
+    "filters": [
+      "parent",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai",
+      "lowcost"
+    ],
+    "url": "https://www.youtube.com/watch?v=iIZ5q7prdiY",
+    "video_title": "Simple Scrap Wood Project That Will Make You A Ton of Money!",
+    "published": "2026-11-15",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "youtube-scriptwriting-for-agency-founders",
     "name": "AI-assisted YouTube scriptwriting service for agency founders",
     "title": "YouTube Scriptwriting for Founders",
@@ -6758,6 +6945,43 @@
       "outside",
       "lowcost",
       "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "outlier-research-niche-youtube-income-ladder-joshuamayo",
+    "name": "On-camera niche YouTube channel built from outlier research and monetized through an income ladder",
+    "title": "Niche YouTube Channel Income Ladder",
+    "category": "Content & personal brand",
+    "tags": [
+      "youtube channel",
+      "outlier videos",
+      "affiliate links",
+      "sponsorships",
+      "on-camera"
+    ],
+    "cost": "Very low startup cost (a phone and window light work; he lists $80-$300 mid-range gear)",
+    "found": "Joshua Mayo",
+    "what": "You start a talking-head YouTube channel aimed at one specific viewer (for example, people who never learned to cook), not a broad topic. Using a research tool, you collect 'outlier' videos that did many times a channel's average views across five or six channels, ask an AI to find what they have in common, and spin those ideas into your own version with a new angle. Scripts follow a five-part intro (hook, problem, twist, plan, promise), and you film on a phone or entry camera, edit out dead space, and A/B test thumbnails. Money comes in four layers: affiliate links in review and comparison videos from day one, YouTube ad revenue after Partner Program approval, sponsorships, and finally your own products such as templates, courses or coaching, backed by an email list.",
+    "pitch": "He says he went eight months earning nothing before it worked, and that his YouTube business has since earned millions, including well over $1 million from affiliate links alone. He argues that a small channel with a specific audience can land sponsors, noting his second channel closed several brand deals with under 2,000 subscribers. He says ad revenue is only one small piece and that the viewer you pick decides how much each view is worth.",
+    "best": "Someone comfortable on camera with a subject they can talk about for years, who can keep publishing through months of little or no income.",
+    "truth": "This is a sound, detailed production tutorial, and the income ladder (affiliate links, ads, sponsors, own products) is how most education channels actually earn. The income figures are the creator's own and unaudited, and he admits his own start took eight months with no money; most new channels grow slower than this. The research workflow centers on Poppy AI, which the video promotes with a $1 trial affiliate link, and the description also links his own paid courses (Pro YouTuber, Self Made Blueprint) and affiliate gear and music links. You do not need the paid tool to apply the method; YouTube's own analytics and manual outlier hunting cover much of it.",
+    "url": "https://www.youtube.com/watch?v=D0cMbAr7R8c",
+    "video_title": "How To Start A YouTube Channel That ACTUALLY Makes Money In 2027",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
       "noinventory",
       "novisits",
       "noai"
@@ -9035,6 +9259,43 @@
       "novisits",
       "noai"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "paid-sponsored-posts-x-ai-companies-cold-dm-alexsuzuki",
+    "name": "Paid sponsored posts on X for AI and tech companies",
+    "title": "Sponsored Posts on X",
+    "category": "Content & personal brand",
+    "tags": [
+      "x twitter",
+      "sponsorships",
+      "brand deals",
+      "influencer",
+      "cold dm"
+    ],
+    "cost": "Near-zero cost (needs an established, engaged X account)",
+    "found": "Alex Suzuki",
+    "what": "Once you have an X account with a well-targeted audience, you get paid by companies, especially AI tool makers, to write tweets, threads or quote-retweets about their products. You find deals by cold-DMing about 30 companies a day with your view counts, engagement rate and audience demographics, or by joining influencer networks that send you offers. He says he has been paid $2,000-$3,000 per post and up to $10,000 a week, sometimes with bonuses when a post passes view milestones. Keeping deals means hitting deadlines, following each brief closely and never revealing deal terms.",
+    "pitch": "He says AI companies are spending heavily on influencers and that follower count matters less than audience quality, so accounts with 5,000-10,000 followers can land repeat sponsorships. He argues that even a 0.3% acceptance rate on 900 DMs a month brings three deals worth $6,000-$10,000.",
+    "best": "People who already run an X account with a defined professional audience and are comfortable pitching brands and meeting deadlines.",
+    "truth": "This is a way to monetize an audience you already have, not a starting point; a new account with little reach is unlikely to get paid deals. His per-post rates are his own unverified claims, and the acceptance math is hypothetical. He says access to the sponsorship networks he uses is reserved for his paid coaching clients, so the free version is cold outreach only. Paid posts need clear sponsorship disclosure under FTC rules and X's policies, and he says a slip in confidentiality once cost him over $70,000.",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=Xw0sbypE4eI",
+    "video_title": "FULL COURSE : $6.5M per year AI digital products on X",
+    "published": "2026-11-16",
     "cost_level": "Under $100"
   },
   {
@@ -12379,6 +12640,41 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "ai-website-rebuild-local-business-cold-pitch-welch",
+    "name": "Building new websites with AI for local businesses that have outdated sites",
+    "title": "AI Websites for Local Businesses",
+    "category": "Local & professional services",
+    "tags": [
+      "web design",
+      "local businesses",
+      "claude",
+      "website agency",
+      "cold calling"
+    ],
+    "cost": "Near-zero cost (AI subscription)",
+    "found": "Jordan Welch",
+    "what": "You use an AI tool such as Claude to build modern websites for local businesses whose sites are old and neglected. The approach is to find businesses in your city with weak sites, sometimes build the new site first, then call or visit the owner and offer to sell it. He estimates most beginners will charge $500 to $1,000 per site, and $1,000 to $3,000 if you are good at sales.",
+    "pitch": "He ranks it B tier and calls it a strong entry-level model, saying many owners do not know AI can do this, so the knowledge gap makes the sale easy. He thinks a beginner could land a first sale within a month. He says his own company now builds nearly all of its sites with AI.",
+    "best": "Someone willing to make cold calls or walk into local shops and handle rejection, who wants a first service income with little upfront cost.",
+    "truth": "The service is real and low-cost to start, and the creator is candid that sales is the hard part and that income is capped by how many sites you can sell at a few hundred to a few thousand dollars each. The price figures are his estimates, not documented client results. Building a site on spec before you have a buyer can waste time, and clients usually expect ongoing hosting, edits and support that the video does not cover. This was one item on a 20-model tier list, and the video's description promotes his free course, which he says is funded by Shopify paying him per referral, plus a Shopify affiliate link.",
+    "url": "https://www.youtube.com/watch?v=BYtYokupnrM",
+    "video_title": "best ways to make money with ai in 2027 (TIER LIST)",
+    "situation_tags": [
+      "Phone/sales-based",
+      "Home office, client-facing"
+    ],
+    "published": "2026-11-16",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "freight-dispatcher-for-owner-operator-truckers",
     "name": "Freight dispatcher finding loads for owner-operator truckers",
     "title": "Freight Dispatcher",
@@ -13231,6 +13527,43 @@
     "published": "2026-09-14",
     "filters": [
       "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "kdp-yearly-vision-board-clip-art-book-jeffsetlife",
+    "name": "Year-dated vision board clip art books on Amazon KDP",
+    "title": "Vision Board Clip Art Books",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "vision board",
+      "clip art book",
+      "new year",
+      "low content books"
+    ],
+    "cost": "Near-zero cost (optional AI image and research tool subscriptions)",
+    "found": "JeffSetLife",
+    "what": "You publish a paperback of cut-out pictures, quotes, words and affirmations for building a vision board, dated for the coming year (2027 in the video). Buyers cut the pages up and paste them onto their own board. He suggests using AI to generate the clip art and splitting the niche into sub-niches such as women, men, travel, health, finance or business. He shows about 281 search results for the 2027 version and books priced at $15.99 to over $25.",
+    "pitch": "He calls this the most lucrative niche on his list, saying demand peaks at the start of the year but these books sell year-round. He points to several KDP books his research tool estimates at $1,000 to $2,600 a month, including a new release already ranked around 22,000.",
+    "best": "KDP publishers who enjoy visual curation and can have a polished, varied book ready before the January rush.",
+    "truth": "The royalty figures are estimates from a research tool, not the publishers' actual earnings. Year-dated books have a short shelf life and must be redone each year, and the timing matters: a book published late in January misses much of the demand. AI images must be disclosed to KDP and still need checking for quality and anything resembling trademarked material. His description includes affiliate links to KDP tools (Book Bolt, Publisher Rocket, Kittl, Canva and others) and a free KDP roadmap lead magnet.",
+    "url": "https://www.youtube.com/watch?v=OJOIbPMZK8g",
+    "video_title": "If I Were Starting KDP for 2027 Right Now... I\u2019d Pick These 5 Niches",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-15",
+    "filters": [
+      "older",
+      "parent",
       "health",
       "outside",
       "lowcost",
@@ -14727,6 +15060,44 @@
       "noinventory",
       "novisits"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "large-print-easy-sudoku-seniors-kdp-jeffsetlife",
+    "name": "Large-print easy sudoku books for seniors on Amazon KDP",
+    "title": "Large-Print Sudoku Books",
+    "category": "Physical & print products",
+    "tags": [
+      "kdp",
+      "sudoku",
+      "large print",
+      "seniors",
+      "puzzle books"
+    ],
+    "cost": "Near-zero cost (KDP is free; research and design tools optional)",
+    "found": "JeffSetLife",
+    "what": "You publish large-print books of easy sudoku puzzles aimed at older adults through Amazon KDP. Puzzles come from one of the many sudoku generator tools and are laid out one per page in large type with a plain cover. His example has 120 easy puzzles, 155 pages and a price of $11.95; with a best-seller rank near 31,000 it is estimated at $600-$1,000 a month. Amazon prints and ships on demand and pays a royalty.",
+    "pitch": "He calls sudoku a beginner-friendly niche that has existed since KDP began, with strong demand scores and several independent books on the first page. His example, published in 2020, took off in mid-2025 after years of modest sales, which he presents as proof that older books can still find buyers.",
+    "best": "People who want a simple, repeatable puzzle-book product and are comfortable with basic layout software.",
+    "truth": "Royalty estimates are not actual earnings. Competition is heavy (almost 5,000 results), and the sudden 2025 surge he shows for one book is not something a new title can count on. With little difference between interiors, sales come down to cover, title keywords, reviews and correct puzzles with answer keys. Royalty figures are estimates from the Self-Publishing Titans research tool (an affiliate link in his description), not publishers' actual statements. His description also carries affiliate links for Publisher Rocket, Book Bolt, Canva and Creative Fabrica, plus a free KDP roadmap that collects emails.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=oTMai89nhqw",
+    "video_title": "KDP Niches That Never Die and Just Keep Selling",
+    "published": "2026-12-08",
     "cost_level": "Under $100"
   },
   {
@@ -16890,6 +17261,43 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "three-tier-digital-product-ladder-stan-store-email-funnel-glowithgia",
+    "name": "Three-product digital store with an email funnel and auto-DM traffic",
+    "title": "Digital Product Funnel Store",
+    "category": "Digital & subscription products",
+    "tags": [
+      "digital products",
+      "stan store",
+      "email funnel",
+      "lead magnet",
+      "upsells"
+    ],
+    "cost": "Very low startup cost (Stan Creator Pro subscription after a 30-day trial)",
+    "found": "Glowithgia",
+    "what": "You find a problem people keep complaining about in YouTube and TikTok comments, Facebook groups, Amazon reviews or Reddit, check that people already pay to solve it, then build a three-step product ladder: a free template or checklist, a cheap product under about $5 such as a prompt pack, and a pricier bundle. Products are drafted with ChatGPT or Claude (or adapted from resale-rights templates) and covers made in ChatGPT. Everything sits in a Stan Store: the freebie collects emails and triggers a 3-5 email sequence, a funnel offers upsells, downsells and a checkout order bump, and Instagram reels with a 'comment template' prompt send the link automatically by DM.",
+    "pitch": "She says you don't need a big audience, and that her digital products that have made thousands are all priced under $30. She argues an email list is the most underrated asset because you own it, and that order bumps and upsells grow revenue from people you already have; Stan says order bumps can lift order value by more than 35%.",
+    "best": "Beginners with some knowledge or skill to package who are willing to post helpful short videos regularly and set up simple email automation.",
+    "truth": "The video is sponsored by Stan and includes her Stan referral link, a Notion affiliate link and paid one-on-one calls, so the platform choice is not neutral; Etsy, Gumroad or Payhip can do much of the same. She gives no sales figures for the example store she builds. Her suggestion to start from master-resale-rights templates is a weak shortcut: those products are sold to many people, so buyers may already have seen them and quality varies, and your own product is the stronger path. She is right that revenue is not profit: software subscriptions, payment-processing fees and refunds come out first.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=CVlirk_-xd0",
+    "video_title": "How To Sell Your FIRST Digital Product This Week (No Website Needed)",
+    "published": "2026-11-26",
+    "cost_level": "Under $100"
   },
   {
     "id": "custom-foam-insert-fabrication",
@@ -19078,6 +19486,40 @@
     "cost_level": "$500\u2013$2,000"
   },
   {
+    "id": "family-3d-print-farm-tiktok-live-freebie-friday-stlflix",
+    "name": "Family 3D print shop selling hundreds of products on TikTok Shop live",
+    "title": "3D Prints Sold Live",
+    "category": "Physical & print products",
+    "tags": [
+      "3d printing",
+      "tiktok shop",
+      "live selling",
+      "print farm",
+      "family business"
+    ],
+    "cost": "Moderate startup cost (started with one printer; now 100+ printers and about $1,000 a month in design licenses)",
+    "found": "Stlflix",
+    "what": "A family business, Creation Circus, prints small items such as clickers, fidget toys and seasonal pieces in their basement and sells them mostly through TikTok Shop live streams, twice a day. They now run more than 100 printers across two family homes, keep about 2,000 rolls of filament on hand, and pay over 60 designers roughly $1,000 a month to license commercial print files. During lives they pin products from a cart of thousands of items, pack orders on camera, and run a weekly 'Freebie Friday' where a $20 order earns a free print. One filmed morning live ran 2 hours 49 minutes and sold 323 items.",
+    "pitch": "The family says about 85 to 90 percent of their sales come from TikTok and that they have sold over $400,000 there in almost four years. They credit a large catalog, licensed designs rather than cheap copies, strict quality control and a live show people return to every week. The host says the real lesson is the system, not the number of printers.",
+    "best": "Hands-on makers, or families, willing to run printers, pack and ship orders, and host regular live shows.",
+    "truth": "The $400,000 figure is gross sales over several years, not profit, and the video gives no margins after filament, design licenses, equipment, power and shipping. This is a mature operation that grew from one printer since 2020; a newcomer starts far smaller, and the setup here includes an air-conditioned print room, air purifiers, a spare-parts closet and a battery backup they put at up to $15,000. Heat, fumes and constant printer maintenance are real issues the family addresses openly, and the live-selling side is a twice-daily on-camera commitment tied to TikTok Shop's availability in your country. STLFLIX sells print-file subscriptions and a lifetime deal with courses, and the family mentions launching a paid live-selling course.",
+    "url": "https://www.youtube.com/watch?v=cC0jIZT4nKU",
+    "video_title": "323 Sales in One Morning: How This Family Sells 3D Prints Live on TikTok",
+    "situation_tags": [
+      "Needs a dedicated workspace",
+      "E-commerce / fulfillment",
+      "Needs inventory storage"
+    ],
+    "published": "2026-11-12",
+    "filters": [
+      "older",
+      "nosales",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Over $2,000"
+  },
+  {
     "id": "seasonal-senior-year-photo-prop-sign-canva-etsy",
     "name": "Seasonal printable photo prop signs (senior year) made in Canva for Etsy",
     "title": "Printable Photo Prop Signs",
@@ -19791,6 +20233,44 @@
     "video_title": "I'm Shocked at How Fast These Sell",
     "published": "2026-09-17",
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "word-fill-in-puzzle-books-large-print-kdp-jeffsetlife",
+    "name": "Large-print word fill-in puzzle books on Amazon KDP",
+    "title": "Word Fill-In Puzzle Books",
+    "category": "Physical & print products",
+    "tags": [
+      "kdp",
+      "puzzle books",
+      "word fill-in",
+      "large print",
+      "low content"
+    ],
+    "cost": "Near-zero cost (KDP is free; research and design tools optional)",
+    "found": "JeffSetLife",
+    "what": "You publish word fill-in puzzle books through Amazon KDP, where solvers fit lists of words of three to eleven letters into a crossword-style grid until none are left. His example is a large-print adult edition priced at $10.99 with 129 pages and a best-seller rank around 84,000. Puzzles can be built with generator tools and laid out as print-ready interiors, and Amazon prints and ships each copy on demand, paying a royalty.",
+    "pitch": "He says word fill-in has been around as long as KDP yet shows only about 2,096 results, with a research-tool demand score of 6 and opportunity score of 9. He points to several independent books, some from 2021, still estimated at $200-$600 a month in royalties.",
+    "best": "Detail-oriented people who enjoy puzzles and want a low-cost publishing project with steady, modest sales.",
+    "truth": "Royalty estimates are not actual earnings. The niche is old and the gap he shows is based on tool scores, so a new book still has to compete on cover, title keywords and puzzle quality; puzzles must be checked so every grid actually solves. Royalty figures are estimates from the Self-Publishing Titans research tool (an affiliate link in his description), not publishers' actual statements. His description also carries affiliate links for Publisher Rocket, Book Bolt, Canva and Creative Fabrica, plus a free KDP roadmap that collects emails.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=oTMai89nhqw",
+    "video_title": "KDP Niches That Never Die and Just Keep Selling",
+    "published": "2026-12-08",
+    "cost_level": "Under $100"
   },
   {
     "id": "custom-ai-k-drama-videos-etsy-upwork-higgsfield-mrcash",
@@ -21436,6 +21916,42 @@
       "outside",
       "lowcost",
       "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "browser-use-secret-shopper-lead-response-audit-ganim",
+    "name": "AI secret-shopper audit of a business's lead response times",
+    "title": "Lead Response Audit",
+    "category": "AI & automation",
+    "tags": [
+      "speed to lead",
+      "secret shopper",
+      "lead response",
+      "ai agents",
+      "assessment"
+    ],
+    "cost": "Near-zero cost (free open-source tool plus AI usage)",
+    "found": "Corey Ganim",
+    "what": "Over seven days you 'secret shop' a client's website contact forms, chat and booking tools using Browser Use, an open-source tool that lets an AI agent operate a web browser, and have Claude score how quickly and how well the business responds. Corey targets home-service companies, med spas and law firms that pay for Google or Meta ads, opening with a free test where you fill in their form and report how long they took to reply. The full assessment sells for $999, with an upsell to build an automated speed-to-lead system on a monthly fee.",
+    "pitch": "He says most businesses take 12 to 48 hours to answer a new lead, and cites research showing that replying within five minutes makes a lead far more likely to qualify. Because a missed lead costs ad-driven firms real money, he says the follow-up system can command $1,000 a month or more.",
+    "best": "People comfortable with basic AI tools and pitching businesses that spend on ads.",
+    "truth": "The free form-response test is a simple, persuasive opener, and slow lead response is a common problem. The income numbers are illustrations, not results, and the main money depends on building and supporting the follow-up system, which takes more technical skill than the audit. Submitting test enquiries to businesses without their knowledge may annoy some prospects, so be upfront once you share results. Corey promotes his paid AI Operator Academy community and a free live training that leads into it.",
+    "url": "https://www.youtube.com/watch?v=tkTu5kBspVY",
+    "video_title": "3 github repos that print $$$ before 2027",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-11-17",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
       "nocamera",
       "noinventory",
       "novisits"
@@ -24028,6 +24544,44 @@
     "cost_level": "$500\u2013$2,000"
   },
   {
+    "id": "kdp-money-savings-challenge-books-jeffsetlife",
+    "name": "Money savings challenge books on Amazon KDP",
+    "title": "Savings Challenge Books",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "savings challenge",
+      "budgeting",
+      "color-in tracker",
+      "low content books"
+    ],
+    "cost": "Near-zero cost",
+    "found": "JeffSetLife",
+    "what": "You publish a paperback of savings challenges, each page a goal such as \"save $450 in 30 days\" drawn as a jar or a set of bills split into sections the buyer colors in as they save. Pages include start and finish dates and extras like a savings bingo page. He shows just under 1,000 search results, a niche score of 50, and examples priced as low as $6.99.",
+    "pitch": "He says buyers care about the interior, not the cover, pointing to plain-covered books still estimated at $100 to $500 a month. Reviews he reads show people find the color-in progress motivating, and he ties the niche to New Year money goals.",
+    "best": "Publishers who like designing simple, useful trackers and want a niche with steady year-round demand.",
+    "truth": "The royalty numbers are research-tool estimates. The format is simple to copy, so variety and well-designed challenges are what earn reviews, as the customer comment he reads suggests. Low price points mean small royalties per sale after printing costs. His description includes affiliate links to KDP tools and a free KDP roadmap lead magnet.",
+    "url": "https://www.youtube.com/watch?v=OJOIbPMZK8g",
+    "video_title": "If I Were Starting KDP for 2027 Right Now... I\u2019d Pick These 5 Niches",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-15",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "mini-electroplating-refinishing-cortex",
     "name": "Small-scale electroplating to refinish jewelry, watches and hardware in gold, silver, nickel or chrome",
     "title": "Electroplating Refinishing",
@@ -24058,6 +24612,44 @@
       "noai"
     ],
     "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "faceless-x-accounts-affiliate-info-product-promotion-alexsuzuki",
+    "name": "Promoting affiliate info products from faceless X (Twitter) accounts",
+    "title": "X Affiliate Info-Product Accounts",
+    "category": "Marketing & content",
+    "tags": [
+      "x twitter",
+      "affiliate marketing",
+      "faceless account",
+      "auto dm",
+      "info products"
+    ],
+    "cost": "Near-zero cost (Tweet Hunter about $30/month for scheduling and auto-DMs)",
+    "found": "Alex Suzuki",
+    "what": "You run an anonymous, text-only X account in a niche and post up to five educational tweets a day promoting someone else's digital program for a commission. His examples: a $197 faceless-Instagram course paying 90%, a $40-a-week sports-picks subscription paying 50% recurring, and an $8,000 TikTok Shop program paying 30%. Tweet Hunter schedules a month of posts in about an hour and automatically DMs everyone who likes or comments with the checkout link. He suggests finding post ideas by feeding 50-100 viral tweets in your niche to Claude and copying their hooks and formats, then adding more accounts in other niches over the following months.",
+    "pitch": "He says X converts far better than video platforms, so a post with a few hundred views can still produce a $300 sale, and the work is text, so each post takes seconds rather than hours. He lays out a three-month plan in which one account grows to five and reaches about $54,000 a month, and says recurring commissions keep paying after you stop posting.",
+    "best": "Writers comfortable producing short persuasive text daily who want to sell without showing their face, and who are careful about which offers they put their name to.",
+    "truth": "The income figures, including his own $6.5 million in Stripe revenue and the three-month plan, are his own unaudited claims and illustrative what-if math, not results anyone has shown for a new account. Several of his example offers are make-money-online courses and a sports-betting picks service, which are the kind of products that can burn your audience's trust and carry regulatory and reputational risk; affiliate links must also be disclosed. The video is a long funnel for his paid one-on-one coaching and revenue-share partnerships (he takes 15-50% of partner accounts), and the pieces he calls most important (lists of the best-converting affiliate offers, his retweet circle, his roster of closers) are available only to paying clients. He says he is not sponsored by Tweet Hunter.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=Xw0sbypE4eI",
+    "video_title": "FULL COURSE : $6.5M per year AI digital products on X",
+    "published": "2026-11-16",
+    "cost_level": "Under $100"
   },
   {
     "id": "protein-bites-small-batch-dash",
@@ -25034,6 +25626,45 @@
     "url": "https://www.youtube.com/watch?v=SAXuoU2OulI",
     "video_title": "The Smartest Way to Start POD With Almost No Money",
     "published": "2026-08-22",
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "etsy-pod-shirt-young-shop-roadmap-profittree-hannah",
+    "name": "Etsy print-on-demand shirt shop modeled on fast-growing young shops",
+    "title": "Etsy Shirts Copying Young Shops",
+    "category": "E-commerce",
+    "tags": [
+      "etsy",
+      "print on demand",
+      "t-shirts",
+      "product research",
+      "printify"
+    ],
+    "cost": "Very low startup cost (Etsy listing fees and sample orders; research tool has a free tier)",
+    "found": "Hannah Gardner",
+    "what": "You commit to one channel (Etsy), one model (print on demand through a provider like Printify), one product type (shirts) and one consistent look. Using the ProfitTree research tool, on its own or connected to ChatGPT or Claude, you find Etsy shirt shops opened in the last few months that are selling fast; her examples include a 4-month-old shop with about 1,600 sales on 387 listings. You study their best-selling listings, then make your own improved version, for example adding personalization, and match their pricing, mockups and listing volume. Each new listing is tracked against those competitors over time.",
+    "pitch": "She says both of her Etsy shops hit five figures in their first six months, and one reached six figures in a year, by staying narrowly focused. She argues that new shops spread across several platforms and product types stall, while young shops that go deep on one product and aesthetic grow quickly. She says the data shows what already sells so you are not guessing.",
+    "best": "Patient sellers who can produce good-looking designs and mockups in volume and are willing to compete closely on price.",
+    "truth": "Her own five-figure results came from handmade shops, so the print-on-demand shirt plan here is not backed by her own sales figures. The competitor sales counts are estimates from a research tool, and the shops she copies have hundreds of listings, so expect a lot of design work before results. Making a 'spin-off' of a best seller can stray into copying, and loss-leader pricing on print on demand leaves thin margins after Etsy fees and production costs. The ProfitTree link in the description carries a tracking code and the tool is promoted throughout, so treat it as a sponsor or affiliate relationship.",
+    "url": "https://www.youtube.com/watch?v=ow-seq0Omhs",
+    "video_title": "How I Scaled 2 New Etsy Shops to 5 Figures in 6 Months (Exact Strategy)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-11-18",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
     "cost_level": "Under $100"
   },
   {
@@ -31846,6 +32477,41 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "chatgpt-business-profile-claim-opener-ghl-nickponte",
+    "name": "Helping local businesses claim their ChatGPT business profile, then upselling a monthly AI marketing service",
+    "title": "ChatGPT Business Profile Setup",
+    "category": "Local & professional services",
+    "tags": [
+      "chatgpt business profile",
+      "local business",
+      "gohighlevel",
+      "agency",
+      "recurring retainer"
+    ],
+    "cost": "Low to moderate startup cost (GoHighLevel subscription after a free trial; he recommends the $497/month plan)",
+    "found": "Nick Ponte",
+    "what": "You text or email business owners asking whether they have claimed their new ChatGPT business listing, which he compares to a Google Business Profile. Owners who reply get a short call where you help them claim and fill out the listing, then you pitch an AI growth plan. He says the follow-on product is a $300-a-month service delivered through GoHighLevel, such as AI voice agents, review-request automation, missed-call text-back or AI websites. Clients stack up month by month as recurring income.",
+    "pitch": "He says almost no businesses have claimed their ChatGPT profile yet, so it works like the early Google Maps land grab and gets owners asking for a call instead of brushing you off. He says one email produced 11 booked calls within two hours, and that his own agency runs at $120,000 to $140,000 a month on recurring services.",
+    "best": "People comfortable with outreach and sales calls who want to build a local-business retainer service.",
+    "truth": "The ChatGPT business-profile feature, his response numbers and his agency revenue are his own claims and weren't checked here. The opener only gets you a call; the income depends on selling and delivering a $300-a-month service, and a one-off listing claim is something owners can do themselves for free. The video is largely a pitch for GoHighLevel through his affiliate links (he says he earns commission once you pay after the trial), plus his free training, community and paid course.",
+    "url": "https://www.youtube.com/watch?v=SUtG1_k3wM0",
+    "video_title": "The EASIEST Way To Get Agency Clients Right Now (Brand NEW)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-02",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "large-print-eldercare-organizer-printables",
     "name": "Large-print organizer printables for adult children caring for aging parents",
     "title": "Eldercare Organizer Printables",
@@ -33182,6 +33848,44 @@
       "nosales",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "kdp-valentines-love-coupon-books-jeffsetlife",
+    "name": "Love coupon books for couples on Amazon KDP",
+    "title": "Valentine's Love Coupon Books",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "coupon book",
+      "valentines day",
+      "couples gift",
+      "low content books"
+    ],
+    "cost": "Near-zero cost",
+    "found": "JeffSetLife",
+    "what": "You publish a paperback book of tear-out style \"love coupons\" for him or for her, such as 50 pre-filled coupons plus 10 blanks. Every page uses the same coupon template, often with a fake barcode and terms, and only the center text changes, so the book is quick to build. He shows about 289 search results, a niche score of 88, and an example priced at $12.97 with 123 pages.",
+    "pitch": "He says few KDP publishers focus on this niche, so competition is low while demand is seasonal and predictable. He notes sales spike around Valentine's Day, December and June, with estimated royalties on example books of roughly $100 to $700 a month.",
+    "best": "Beginners who want a simple, template-based KDP book and are willing to write genuinely fun, specific coupon ideas.",
+    "truth": "The royalties are research-tool estimates, not confirmed earnings. Because the interior is repetitive and easy to copy, the niche can fill up quickly, and the coupon wording is the only real differentiator. Sales are concentrated in a few seasonal windows. His description includes affiliate links to KDP tools and a free KDP roadmap lead magnet.",
+    "url": "https://www.youtube.com/watch?v=OJOIbPMZK8g",
+    "video_title": "If I Were Starting KDP for 2027 Right Now... I\u2019d Pick These 5 Niches",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-15",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -35376,6 +36080,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "activitywatch-time-leak-assessment-small-business-ganim",
+    "name": "Time-leak audit for small businesses using a free screen-activity tracker",
+    "title": "Time-Leak Audit Service",
+    "category": "AI & automation",
+    "tags": [
+      "time audit",
+      "ai consulting",
+      "small business",
+      "productivity",
+      "assessment"
+    ],
+    "cost": "Near-zero cost (free open-source tool plus a $20/month Claude plan)",
+    "found": "Corey Ganim",
+    "what": "You install ActivityWatch, a free open-source tool that records how time is spent on a computer, for a business owner and up to two staff, then turn the data into a ranked list of their top five time sinks with an AI fix for each. Corey suggests selling it to companies with 5 to 50 employees for a flat $999. Leads come from scraping Google Maps for owners and operations managers, offering a free 15-minute mini assessment that uncovers one pain point, then pitching the full audit. The paid audit is meant to lead into implementation work billed separately.",
+    "pitch": "He says most owners have no idea where their week goes, so a concrete ranked list is easy to value. The tool is free and keeps data on the client's machine, and he says four sales already come to about $4,000 before any build work.",
+    "best": "People with some business-operations sense who are comfortable pitching owners and explaining AI tools.",
+    "truth": "This is a sound, low-cost service idea, but the $4,000 figure is what-if math, not a reported result. Getting staff to agree to activity tracking can be a hurdle, and turning raw logs into credible recommendations takes judgment. Finding clients relies on cold outreach to scraped leads, which takes persistence. Corey promotes his paid AI Operator Academy community and a free live training that leads into it.",
+    "url": "https://www.youtube.com/watch?v=tkTu5kBspVY",
+    "video_title": "3 github repos that print $$$ before 2027",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-11-17",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-voice-receptionist-for-realtors-loom-free-trial-nnee",
     "name": "AI voice receptionist for top realtors, sold with a personalized Loom and free trial",
     "title": "AI Voice Receptionist for Realtors",
@@ -36961,6 +37701,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-clipping-paid-per-view-creator-campaigns-welch",
+    "name": "Clipping big creators' videos with AI tools for pay-per-view clipping campaigns",
+    "title": "Paid Clipping Campaigns",
+    "category": "Marketing & content",
+    "tags": [
+      "clipping",
+      "short-form video",
+      "creator campaigns",
+      "cpm",
+      "ai clipping tool"
+    ],
+    "cost": "Near-zero cost (clipping tool subscription optional)",
+    "found": "Jordan Welch",
+    "what": "Large creators run campaigns that pay people to cut their long videos into short clips and post them, paying per view. You run a creator's video through an AI clipping tool that cuts it into viral-style short clips, post them on your own accounts, and get paid by the campaign for the views. Campaigns he shows pay around $1 per 1,000 views, and some pay more.",
+    "pitch": "He says it beats a faceless AI channel because you post clips of real content instead of AI-made filler, and the creator's per-view rate is usually higher than YouTube ad pay. He adds that strong accounts can also earn ad revenue on top.",
+    "best": "Someone who enjoys short-form video and can post a high volume of clips without being on camera.",
+    "truth": "Paid clipping campaigns exist and are open to beginners, but at about $1 per 1,000 views you need hundreds of thousands of views to earn meaningful money, and many clips get very few. Campaign budgets run out and platforms can reject views they consider low quality. The clipping tool he shows belongs to a friend of his, and he gives no income results of his own for this model. The video's description promotes his free course, which he says Shopify funds through referral payments, plus a Shopify affiliate link.",
+    "url": "https://www.youtube.com/watch?v=BYtYokupnrM",
+    "video_title": "best ways to make money with ai in 2027 (TIER LIST)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-16",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "niche-calculator-digital-product-london",
     "name": "Niche calculator tools, like a rental property calculator, sold as low-priced digital products to a specific audience",
     "title": "Niche Calculator Tools",
@@ -38464,6 +39241,42 @@
       "outside",
       "lowcost",
       "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-product-marketing-image-packages-kittl-claude-odetta",
+    "name": "AI product photo and social graphics packages for small product businesses",
+    "title": "AI Product Marketing Packages",
+    "category": "Marketing & content",
+    "tags": [
+      "product photography",
+      "ai images",
+      "small business marketing",
+      "social media graphics",
+      "kittl"
+    ],
+    "cost": "Low startup cost (design tool subscription plus an AI assistant)",
+    "found": "Odetta Rockhead",
+    "what": "You sell small marketing packages to businesses that sell physical products such as candles, skincare, clothing or jewelry. From one product photo the client sends, you generate premium-looking product images, background swaps, mockups, social graphics and short promo videos. The demo connects the Kittl design tool to Claude (or ChatGPT) through an MCP connector so prompts like \"use Kittl to create three premium marketing images for this candle photograph\" run from the chat window. Her example offer is a $250 package; four clients would be $1,000 in gross revenue.",
+    "pitch": "She says product businesses constantly need photos, ads and mockups, and that one tool can now handle images, background removal, upscaling and batch collections in a single prompt. She presents it as a way to earn from AI design skills without waiting to build your own audience.",
+    "best": "People with a good eye for product presentation who are comfortable finding and pitching small-business clients.",
+    "truth": "The pricing and the $1,000 figure are her own hypothetical examples, and she says plainly that you still have to find clients and pay for the tools. AI-edited product shots must still represent the real product accurately, or the client risks returns and complaints. Low barriers mean many competitors offer similar AI image services. The video is sponsored by Kittl, and her link and promo code are affiliate links.",
+    "url": "https://www.youtube.com/watch?v=_InNWbnjpF0",
+    "video_title": "These AI Podcast Videos Get MILLIONS of Views! Here's How to Make Your Own ($5K/Month)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-11-23",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
       "nocamera",
       "noinventory",
       "novisits"
@@ -41475,6 +42288,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "tiktok-shop-live-stream-affiliate-impulse-products-shophouse",
+    "name": "Selling TikTok Shop affiliate products through daily live streams",
+    "title": "TikTok Shop Live Selling",
+    "category": "E-commerce",
+    "tags": [
+      "tiktok shop",
+      "live selling",
+      "affiliate commissions",
+      "live streaming",
+      "flash sales"
+    ],
+    "cost": "Very low startup cost (phone, two lights, free product samples)",
+    "found": "Shop House podcast",
+    "what": "You go live on TikTok Shop from home and sell other brands' products for an affiliate commission, using free samples the brands send you. Guest Lee Black, a former school janitor, started by selling a $30 battery chainsaw on live before and after his day job and says he sold over 10,000 of them. His format is a short pitch built on personal experience, a 10-minute 'live-only' flash sale, and walking viewers through the checkout on a second phone; he streams every morning at 7am and again at night, sometimes for many hours. For a first $1,000 in commission he suggests picking an impulse product under $30 (or your best seller from videos), keeping eight bullet points beside the camera, and getting reps in while studying top live sellers.",
+    "pitch": "Lee says live selling works because people want to buy from a real person in a kitchen or garage, and that sales can come even with 10 to 15 viewers in the room. He claims over $8 million in live-stream sales and $30,000 to $60,000 a month in commissions, and says brands watching your lives will start offering paid retainers and ad-backed 'mega lives'. He expects live shopping to spread to other platforms within a year.",
+    "best": "Outgoing people comfortable talking on camera for hours who can keep a regular streaming schedule.",
+    "truth": "Lee's story is real-world rather than theory, but his $8 million figure is gross sales, not his income; his commission claims are his own and unaudited, and he says himself he thinks he 'got lucky'. Live selling is a performance job: long, scheduled sessions on camera, with results driven by product choice, consistency and stamina. Commissions on cheap impulse items are only a few dollars each, so volume matters, and TikTok Shop affiliate selling is limited to the countries where it operates and requires reaching the follower minimum first. The host promotes his paid Shop House University and the video is sponsored by the Cruva Creators app; Lee also promotes Live Academy, the paid coaching community he belongs to and coaches in.",
+    "url": "https://www.youtube.com/watch?v=UdhEBSaETGw",
+    "video_title": "He Sold 10,000 Chainsaws on His Phone Before Going to Work",
+    "situation_tags": [
+      "Strictly in-home",
+      "Phone/sales-based"
+    ],
+    "published": "2026-11-21",
+    "filters": [
+      "older",
+      "health",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "niche-professional-toolkit-swipe-file-templates-leslie",
     "name": "Niche toolkit or template pack that saves a working professional time",
     "title": "Professional Template Toolkits",
@@ -43776,6 +44625,44 @@
     "video_title": "I Studied 100+ Profitable Apps, Here\u2019s What Actually Works",
     "published": "2026-11-14",
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "bible-verse-coloring-books-kids-kdp-jeffsetlife",
+    "name": "Bible verse coloring books for children on Amazon KDP",
+    "title": "Bible Verse Coloring Books",
+    "category": "Physical & print products",
+    "tags": [
+      "kdp",
+      "coloring books",
+      "bible verses",
+      "christian",
+      "kids"
+    ],
+    "cost": "Near-zero cost (KDP is free; research and design tools optional)",
+    "found": "JeffSetLife",
+    "what": "You publish coloring books that pair Bible verses with patterned backgrounds or simple scene illustrations, sold through Amazon KDP. His example, an inspirational verse coloring book for girls priced at $7.99 with about 35 coloring pages, has a best-seller rank near 6,200 and estimated royalties of $1,000-$1,500 a month. He suggests separate editions for girls, boys, teens, adults and seniors to cover sub-niches.",
+    "pitch": "He says the niche is not overloaded with independent publishers (26 of 48 first-page books) and has opportunity scores of 9. His example started selling in late 2022 and has held steady with rising reviews without any updates, which he calls the kind of book that sells like clockwork.",
+    "best": "Creators with an interest in faith-based content who can produce clean, legible verse layouts and illustrations.",
+    "truth": "Royalty estimates are not actual earnings. His figures describe a few top books, not what a typical new entry earns. Verses should come from a public-domain translation such as the King James Version or be licensed, since many modern translations limit how much text may be reproduced. Any AI-made illustrations must be disclosed to KDP. Royalty figures are estimates from the Self-Publishing Titans research tool (an affiliate link in his description), not publishers' actual statements. His description also carries affiliate links for Publisher Rocket, Book Bolt, Canva and Creative Fabrica, plus a free KDP roadmap that collects emails.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=oTMai89nhqw",
+    "video_title": "KDP Niches That Never Die and Just Keep Selling",
+    "published": "2026-12-08",
+    "cost_level": "Under $100"
   },
   {
     "id": "niche-ai-prompt-library-for-business-owners-rggp",
@@ -47133,6 +48020,42 @@
       "noinventory",
       "novisits",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "elmo-ai-search-visibility-assessment-monitoring-ganim",
+    "name": "AI search visibility assessment with monthly monitoring for local firms",
+    "title": "AI Search Visibility Audits",
+    "category": "Marketing & content",
+    "tags": [
+      "ai visibility",
+      "chatgpt search",
+      "local business",
+      "monitoring",
+      "assessment"
+    ],
+    "cost": "Near-zero cost (free to self-host, or about $29/month hosted)",
+    "found": "Corey Ganim",
+    "what": "You use Elmo, an open-source tool that tracks how often ChatGPT, Claude, Perplexity, Gemini and others mention a brand, to show a local business whether AI tools recommend it or its competitors. Corey suggests targeting law firms, med spas and dentists, opening with a free screenshot of what ChatGPT says when asked for the best firm in town. The full report, comparing the client with its top three competitors and listing gaps, sells for $999, with a $300-a-month monitoring upsell.",
+    "pitch": "He says more 'best near me' searches are moving from Google to AI tools, so firms that depend on local search will want to know where they stand. He frames four assessments plus four monitoring clients as about $4,000 up front and $1,200 a month in recurring revenue.",
+    "best": "People with some marketing or SEO background who can explain AI search results to business owners.",
+    "truth": "Interest in AI search visibility is real, but the revenue figures are hypothetical, and the tool he names is small and not widely used. Clients will want to know how to fix the gaps, and reliable methods for improving AI recommendations are still unsettled, so you need to be careful about what you promise. AI answers also vary from one query to the next, which makes single screenshots a weak basis for conclusions. Corey promotes his paid AI Operator Academy community and a free live training that leads into it.",
+    "url": "https://www.youtube.com/watch?v=tkTu5kBspVY",
+    "video_title": "3 github repos that print $$$ before 2027",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-11-17",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
@@ -53625,6 +54548,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "google-maps-ai-website-packages-genspark-baddie",
+    "name": "AI-built websites for well-reviewed local businesses found on Google Maps",
+    "title": "AI Websites for Local Businesses",
+    "category": "Local & professional services",
+    "tags": [
+      "website design",
+      "google maps",
+      "local businesses",
+      "ai website builder",
+      "freelancing"
+    ],
+    "cost": "Low startup cost (AI tool subscription)",
+    "found": "Baddie In Business",
+    "what": "You search Google Maps for local service businesses, such as pressure washers, roofers or dog groomers, that have good reviews but no website or a weak one. Using AI (Claude or ChatGPT for copy, Genspark in her demo for the brand kit and site), you build a sample website for the business plus a pricing sheet with three packages, around $300, $500 and $800. You then email, call or text the owner with the sample and close the sale, optionally taking payment through a Fiverr or Upwork listing. The same listing can also bring in clients who find you there.",
+    "pitch": "She says many small businesses know they need a better website but keep putting it off, and a $300-$800 site is easy to justify when one new job is worth that much to them. She says AI lets a beginner with no design skills produce a professional site in minutes, and the work can be done from anywhere without showing your face.",
+    "best": "People willing to do regular outreach to small business owners and handle client revisions, who want a service they can start with only AI tools.",
+    "truth": "The video shows a demo for a sample business, not paying clients, and the package prices are her suggestions rather than reported results. Website services for local businesses are a crowded field, and the hard part is the outreach and follow-up, which the video covers only briefly. Hosting, domains, ongoing edits and platform fees (Fiverr and Upwork take a cut) are not addressed. The video is sponsored by Genspark with an affiliate discount link, and the creator also sells one-on-one coaching.",
+    "url": "https://www.youtube.com/watch?v=9-bQkw0fHUQ",
+    "video_title": "I Found a SECRET Side Hustle Using Google Maps + Claude AI (HOW TO START NOW)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-11-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "printify-tiktok-shop-faith-apparel",
     "name": "Print-on-demand apparel via Printify and TikTok Shop",
     "title": "Print-on-Demand via TikTok Shop",
@@ -55302,6 +56261,44 @@
       "outside",
       "lowcost",
       "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "pinterest-five-day-freebie-email-digital-product-rochellebe",
+    "name": "Five-day Pinterest setup that sends pin traffic to a freebie, email list and digital product",
+    "title": "Pinterest Digital Product Funnel",
+    "category": "Digital & subscription products",
+    "tags": [
+      "pinterest",
+      "digital products",
+      "email list",
+      "freebie",
+      "keyword research"
+    ],
+    "cost": "Near-zero cost (free Pinterest business account; email tool has a free plan)",
+    "found": "Rochelle Be",
+    "what": "You treat Pinterest as a search engine that sends buyers to your own digital product. Over five days you open a Pinterest business account, collect at least 20 keywords from Pinterest's search suggestions, put the top five in your profile and board names, set up an email tool with a freebie signup page and automatic follow-up emails, and pick one product, checking demand on Etsy. You then post about five static pins a day (three of your own, two repins), batched in one or two sessions a month, sending clicks either straight to the product or to the freebie so emails can sell it later.",
+    "pitch": "She says she left her 9-to-5 through Pinterest marketing and has made over $250,000 selling digital products. She says the freebie-to-email route earns her more than sending people straight to the product, because far more people take a free download than buy, and she cites a McKinsey finding that email converts about 40 times better than social media. She stresses you never need to be on camera and could do it all in one evening a month while employed.",
+    "best": "Someone with a digital product idea who prefers quiet, batch-style work to posting on camera, and who can wait a few months for Pinterest traffic to build.",
+    "truth": "The setup steps are practical and free to try, and Pinterest-to-email is a well-established way to sell digital products. Her $250,000 figure is her own, unaudited revenue across years, not profit, and a new account usually takes months of steady pinning before sales show up. The video is sponsored by Omnisend (with her discount code), includes an EverBee affiliate link, and promotes her own paid Pin Perfection tool and Pinterest coaching community. The often-quoted '40 times' email statistic is an old claim, so treat it loosely.",
+    "url": "https://www.youtube.com/watch?v=q74CNqqIDZ0",
+    "video_title": "Start Making Money on Pinterest in Just 5 Days! (Full Guide)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-11-12",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
       "noinventory",
       "novisits",
       "noai"
@@ -57494,6 +58491,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-voice-agent-receptionist-replacement-welch",
+    "name": "Selling 24/7 AI voice agents to local businesses to replace receptionist and support staff",
+    "title": "AI Voice Agent Service",
+    "category": "AI & automation",
+    "tags": [
+      "ai voice agent",
+      "receptionist",
+      "local businesses",
+      "agency",
+      "phone answering"
+    ],
+    "cost": "Low startup cost (voice-agent platform fees)",
+    "found": "Jordan Welch",
+    "what": "You approach local businesses and offer to replace part of their front-desk and support staff with an AI voice agent that answers calls around the clock. You set up the agent for a fee and can keep clients on an ongoing arrangement. He gives the example of an owner happily paying $1,000 for setup to cut thousands in payroll, and says $2,000 to $3,000 a month is reachable.",
+    "pitch": "He ranks it B tier and calls it a great beginner model because owners immediately grasp the value of round-the-clock answering at a fraction of payroll. He says that makes the sale fairly easy to close.",
+    "best": "A beginner who can do sales conversations with local owners and is willing to learn a voice-agent platform and look after clients.",
+    "truth": "The offer is easy to explain, but the setup fee and monthly figures are his rough estimates, not shown results, and he warns the model is capped and feels like having several bosses. Voice agents need testing, call-flow tuning and ongoing fixes when they mishandle callers, and the platform usage fees come out of your margin. The video gives no build steps; it was one entry on a 20-item tier list. The description promotes his free course, which he says Shopify funds through referral payments, and a Shopify affiliate link.",
+    "url": "https://www.youtube.com/watch?v=BYtYokupnrM",
+    "video_title": "best ways to make money with ai in 2027 (TIER LIST)",
+    "situation_tags": [
+      "Phone/sales-based",
+      "Home office, client-facing"
+    ],
+    "published": "2026-11-16",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-app-digital-toolkit-passionate-hobby-niches",
     "name": "$27 AI-app digital toolkits for passionate niches (card collectors, fantasy football, new puppy owners, job seekers)",
     "title": "AI-Powered Niche Toolkits",
@@ -59661,6 +60694,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-competitor-reel-pattern-templates-instagram-digital-product-jimmyreilly",
+    "name": "Selling your digital product with AI-researched Instagram reel templates",
+    "title": "AI-Researched Instagram Sales Reels",
+    "category": "Marketing & content",
+    "tags": [
+      "instagram reels",
+      "digital products",
+      "manychat",
+      "content templates",
+      "ai research"
+    ],
+    "cost": "Near-zero cost (AI subscription; free tiers of transcription tools and ManyChat)",
+    "found": "Jimmy Reilly",
+    "what": "You use AI to list competing digital products in your market, then have Meta's Muse agent or an AI browser extension find Instagram reels promoting them with a comment-or-link call to action, logging views and comments in a spreadsheet. Sorting by comments divided by views shows which reels actually convert. You transcribe the top reels with free tools such as Eden, TalkScript or ReelScribe, have Claude or ChatGPT extract the common hooks, formats and calls to action into a niche template, and then generate 60-second scripts from your own product materials. You film one to three reels a day on your phone (or make faceless versions with stock footage and an ElevenLabs voice), and ManyChat DMs commenters a freebie that collects emails and pitches your product.",
+    "pitch": "He says the method took a new Instagram account from under 500 to over 20,000 followers, with 1.3 million views and 51,000 comments in 90 days. He argues that copying patterns that already convert in your niche beats guessing, and that a proven template can be reused for months.",
+    "best": "People who already have a digital product and want a structured way to market it on Instagram, especially those willing to appear on camera.",
+    "truth": "You need a product first; this is a marketing method, not a business on its own. His view and comment counts are his own, and he never states the product, its price or how many sales the leads produced, so the revenue side is unverified. Using AI browser extensions to scrape Instagram can conflict with the platform's terms, and he notes some sites already restrict it. His prompts are given away in exchange for an email, which feeds his own funnel, and ManyChat costs money beyond its free tier.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=Ei1CIWI-drs",
+    "video_title": "I Let AI Sell My Digital Product On Instagram for 90 Days",
+    "published": "2026-11-16",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "sell-free-retail-catalogs-vintage-phone-books-ebay-justinresells",
     "name": "Selling free retail toy catalogs, vintage catalogs and old phone books on eBay",
     "title": "Reselling Catalogs and Phone Books",
@@ -60086,6 +61156,42 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "viral-trend-3d-prints-etsy-same-day-shipping-stlflix",
+    "name": "Trend-driven 3D-printed products on Etsy, researched first and shipped same day from pre-printed stock",
+    "title": "Viral 3D Prints on Etsy",
+    "category": "Physical & print products",
+    "tags": [
+      "3d printing",
+      "etsy",
+      "viral products",
+      "commercial license",
+      "same-day shipping"
+    ],
+    "cost": "Moderate startup cost (multiple printers, filament, commercial STL licenses)",
+    "found": "Stlflix",
+    "what": "The guest, Anderson, runs 17 Bambu and Snapmaker printers in his garage and sells viral, movie-inspired and seasonal items on Etsy, such as a cat planter with a moving eye, a Game Boy-style cartridge holder and a pen holder based on a film character. Before buying anything he spends three or four days researching demand with eRank and Alura, then buys a commercial license for the STL file, test-prints to check print time, filament, hardware and assembly, and only lists items that clear about $15 profit each. He keeps fast sellers pre-printed (10 or more on hand) so orders ship the same day, adds cheap add-ons like $1 straws bought at 50 for $9.99, and pays someone in Bangladesh to write listings. He reports 826 sales and about $21,000 in five months, including $8,207 in the last 30 days, all from Etsy after stopping TikTok ads.",
+    "pitch": "He says research before printing is what works, along with same-day shipping, upsells and careful quality, and that his first sale came two days after listing. The hosts say viral items beat mass manufacturers to market and suggest adding steadier lines such as retro gaming accessories and home decor, aiming at $40,000 a month.",
+    "best": "Hands-on makers with garage or spare-room space who enjoy spotting trends and can keep up a constant flow of new listings and daily shipping.",
+    "truth": "The sales figures are his own Etsy revenue, not profit, and leave out the cost of 17 printers, filament, licenses, packaging and a lost free-shipping period. Viral products fade fast, as the hosts admit, so the shop depends on finding new items every week, and movie-themed items carry copyright and trademark risk the hosts flag. He pulled one design when its creator refused a commercial license, which shows why licensing matters. STLFLIX, which hosts the show, sells STL files and commercial licenses, and one of his best sellers was its design.",
+    "url": "https://www.youtube.com/watch?v=EB4WZi3c4Ys",
+    "video_title": "$8,000 in 30 Days on Etsy\u2026 He Restarted 3D Printing Just 5 Months Ago",
+    "situation_tags": [
+      "Needs a dedicated workspace",
+      "E-commerce / fulfillment",
+      "Requires equipment/vehicle investment"
+    ],
+    "published": "2026-11-29",
+    "filters": [
+      "older",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "uv-flatbed-printed-gifts-signs-kevinlee",
@@ -64526,6 +65632,44 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "dot-to-dot-activity-books-kids-kdp-jeffsetlife",
+    "name": "Connect-the-dots activity books for young children on Amazon KDP",
+    "title": "Kids' Dot-to-Dot Books",
+    "category": "Physical & print products",
+    "tags": [
+      "kdp",
+      "activity books",
+      "dot to dot",
+      "kids",
+      "low content"
+    ],
+    "cost": "Near-zero cost (KDP is free; research and design tools optional)",
+    "found": "JeffSetLife",
+    "what": "You create dot-to-dot books for children aged about 3-8 and publish them on Amazon KDP. Each page shows part of a picture plus numbered dots that the child connects in order to finish it. He suggests generating a simple line image with AI, erasing parts of the lines in an editing program and adding numbered dots. His example sells with a best-seller rank near 29,000 for estimated royalties of $400-$700 a month.",
+    "pitch": "He calls these among the simplest books to create and says they have sold steadily since he started in 2019, with several independent titles estimated at $200 to over $1,100 a month. He suggests micro-niches within dot-to-dot to reduce competition.",
+    "best": "Beginners who want an easy first KDP book and are willing to target a narrower theme rather than the general niche.",
+    "truth": "Royalty estimates are not actual earnings. He shows the weaknesses himself: over 6,000 competing results, no independent books in the top row, and a sales chart for his example that peaked in 2020-2022 and has slid as competition grew. Placing and numbering dots by hand is more fiddly than it sounds, and pages need to be tested for age-appropriate difficulty. Royalty figures are estimates from the Self-Publishing Titans research tool (an affiliate link in his description), not publishers' actual statements. His description also carries affiliate links for Publisher Rocket, Book Bolt, Canva and Creative Fabrica, plus a free KDP roadmap that collects emails.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=oTMai89nhqw",
+    "video_title": "KDP Niches That Never Die and Just Keep Selling",
+    "published": "2026-12-08",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "beginner-3d-print-shop-etsy-plan",
     "name": "Beginner 3D printing shop on Etsy with one multicolor printer and royalty-free designs",
     "title": "3D Printing Etsy Shop",
@@ -65657,6 +66801,41 @@
     "filters": [
       "nosales",
       "nocamera",
+      "noai"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "facebook-messenger-shared-postcard-16-spot-mailer-keaton",
+    "name": "Shared postcard mailer selling 16 ad spots to local businesses via Facebook Messenger",
+    "title": "Shared Local Postcard Ads",
+    "category": "Marketing & content",
+    "tags": [
+      "direct mail",
+      "shared postcard",
+      "local advertising",
+      "facebook messenger outreach",
+      "ad space sales"
+    ],
+    "cost": "Low to moderate startup cost (about $1,200 per mailing, usually covered by pre-sold spots)",
+    "found": "ItsKeaton",
+    "what": "You sell ad spots on one large postcard that goes to about 2,500 local homes, with 8 businesses on the front and 8 on the back. Each business pays around $150-$200 instead of the thousands a solo mailing would cost. The guests in this interview found advertisers by sending short messages to local business Facebook pages, about 10 a day, and filled all 16 spots each month once it got rolling. A print shop they use (Printing for Super Cheap, in New York) prints, bundles and takes the cards to the post office, so they never handle them. At roughly $1,200 cost per mailing and 16 spots at $200, they kept about $2,000 a mailing and later sold websites to some of the advertisers.",
+    "pitch": "The guests say business owners already understand direct mail, so there is little explaining to do, and splitting the cost makes it affordable for small shops. They say messages to Facebook business pages skip spam filters and land as notifications on the owner's phone. Host Keaton frames it as a way to get paid to start relationships you can later turn into higher-value marketing clients.",
+    "best": "People comfortable with steady local sales outreach who want a simple product to sell to small businesses, ideally with plans to offer other marketing services afterward.",
+    "truth": "The numbers (16 spots, about $1,200 cost, $200 per spot) come from the guests and are unaudited, and they describe this as an earlier stage of their business. You need about half the card sold to break even, and the guests admit some people struggle to fill those spots. Advertisers may not see measurable results from one mailing, which makes repeat sales harder, and the method relies on US mail. Most of the episode is about a different offer (free specials boards placed in restaurants), and it promotes the guests' paid community ($297 setup plus $51 a month) through an affiliate link, along with Keaton's GoHighLevel affiliate link.",
+    "url": "https://www.youtube.com/watch?v=TYGH2bJbxv4",
+    "video_title": "The Weirdest Way to Get Agency Clients (It Makes Them $29K/mo)",
+    "situation_tags": [
+      "Phone/sales-based",
+      "Home office, client-facing"
+    ],
+    "published": "2026-11-28",
+    "filters": [
+      "older",
+      "health",
+      "nocamera",
+      "noinventory",
+      "novisits",
       "noai"
     ],
     "cost_level": "$500\u2013$2,000"
