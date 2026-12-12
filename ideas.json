@@ -2170,6 +2170,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "prebuilt-demo-websites-local-prospecting-itskeaton",
+    "name": "Build demo websites for every local business in a niche with an AI site builder, then sell the full site plus a monthly marketing package",
+    "title": "Pre-Built Website Prospecting",
+    "category": "Local & professional services",
+    "tags": [
+      "web design",
+      "local business websites",
+      "lead generation",
+      "cold calling",
+      "wordpress",
+      "monthly retainer"
+    ],
+    "cost": "Low startup cost (site-builder subscription from about $49 a month, plus hosting)",
+    "found": "ItsKeaton",
+    "what": "You scrape a list of local businesses from Google Maps (the demo pulls 239 plumbers in Salt Lake City, with owner names, emails and phone types), then have an AI tool build a personalized one-page demo website for each, with their logo, services, service areas and reviews. You send each owner the link by text, Facebook message or email, or call and say you've already built their site; when one wants it, you build the full WordPress site (about three minutes, plus up to two hours of edits) and charge to put it live. The guest's users charge $500-$1,500 up front plus about $500 a month bundled with SEO or other marketing. He also suggests posting free sites in trade Facebook groups and offering free help inside paid coaching groups for a trade.",
+    "pitch": "The guest, Bennett Black, says showing owners a finished site instead of pitching makes the sale far easier: offering free value is what took his electrician agency from about $3,000 to $12,000 a month. He cites users collecting $3,500 in a week from three sites and another passing $5,000 a month in recurring fees. Because the build takes minutes, he says, you spend your time selling, and you avoid competing with $10 overseas websites by selling the site as part of a marketing package.",
+    "best": "Suits people comfortable cold-calling or messaging local trades who want to run a small web-design and marketing agency.",
+    "truth": "Showing a prospect their own site is a strong, well-known opener, and the tool demo is real. The income examples are the guest's own users, unaudited, and the work is still sales: you need volume outreach, follow-up and enough marketing skill to justify a monthly fee once the site is cheap to make. Be careful with outreach rules: he notes himself that bulk unsolicited texting is illegal in the US, and cold email has its own rules. The guest owns One Click Website and Local Prospects AI, the tools used throughout, and the host promotes them; similar results are possible with other site builders.",
+    "url": "https://www.youtube.com/watch?v=QEx2OaqGU2g",
+    "video_title": "He Made $22,000 Selling Websites That Take 3 Minutes to Build",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-11",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "freeze-dried-candy-home-business",
     "name": "Freeze-dried candy and treats made with a home freeze dryer",
     "title": "Freeze-Dried Candy",
@@ -26319,6 +26356,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "expertise-courses-sold-through-jv-partners-espino-koerner",
+    "name": "Courses and live online workshops built from what you know, sold through partners who already have an audience",
+    "title": "Courses Sold Through Partners",
+    "category": "Digital & subscription products",
+    "tags": [
+      "online course",
+      "joint venture",
+      "affiliate partners",
+      "zoom workshop",
+      "influencer outreach"
+    ],
+    "cost": "Very low startup cost (a camera or laptop, AI tools, a course platform)",
+    "found": "Chris Koerner",
+    "what": "You turn something you already know into a course or a live online workshop, using AI to outline it, build the slide deck and coach you through recording. Instead of buying ads, you borrow other people's audiences: joint-venture partners with large email lists run the webinar and emails while you teach, or you recruit affiliates and influencers (he suggests YouTubers and Instagram accounts with 5,000-100,000 followers) and pay them around 50% of each sale. The guest, Dave Espino, sells pre-recorded courses and four-hour Zoom workshops at about $1,200 each, mostly through partners and a list of about 8,000 affiliates he built from earlier low-priced course launches. Once a presentation works, he has AI re-shape it for a narrower audience, such as coaches and consultants, and charges more.",
+    "pitch": "The guest says he grossed about $174,000 in the last 12 weeks, keeping roughly $68,000 after partner splits, and earlier sold over $140 million of eBay courses through a TV infomercial over 11 years. His argument is that digital products cost nothing to copy, so you can give partners half and still profit, and that most creators don't know how to make money from their audiences, so a good offer is welcome. The host adds that few people send influencers real offers, so a small account with a trusting audience can say yes.",
+    "best": "Suits people with a genuine skill or hard-won experience who are comfortable teaching on camera and reaching out to partners.",
+    "truth": "Selling courses through partners is a long-established model, and the guest's history makes his numbers plausible, though they are his own and unaudited. The catch is the starting point: his sales lean on decades of contacts, a JV partner with a tested marketing system and a large affiliate list, none of which a beginner has. Expect to send many partner pitches before one says yes, and remember partners protect their audiences, so the course has to be truly good. His current courses teach AI-agent and 'mega site' strategies, a hype-prone field; a course in a field you actually know will be easier to stand behind. The episode includes sponsor reads and the host's own software.",
+    "url": "https://www.youtube.com/watch?v=7vBeRqLSdgE",
+    "video_title": "He Makes $63K/Month With a Team of AI Bots",
+    "situation_tags": [
+      "Strictly in-home",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-11",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "kdp-puzzle-book-organic-reels-no-ads-nilsen",
     "name": "Amazon KDP activity and puzzle books sold through automated organic Reels and TikToks instead of Amazon ads",
     "title": "KDP Books Via Organic Reels",
@@ -26935,6 +27008,42 @@
     "url": "https://www.youtube.com/watch?v=O3g_m2i2IGU",
     "video_title": "Every AI Business Ranked from Worst to Best",
     "published": "2026-11-05",
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "conversion-focused-tiktok-shop-affiliate-nick-fowler",
+    "name": "Conversion-focused TikTok Shop affiliate account: reach 5,000 followers with educational posts, then post product videos from free samples",
+    "title": "TikTok Shop Affiliate Videos",
+    "category": "Content & personal brand",
+    "tags": [
+      "tiktok shop",
+      "affiliate",
+      "free samples",
+      "product videos",
+      "kalodata"
+    ],
+    "cost": "Near-zero cost (a phone; brands send free samples; product research tools optional)",
+    "found": "Nick Fowler",
+    "what": "You earn a commission each time someone buys a product through your TikTok video or live stream; brands send the products free as samples and handle shipping. The creator lays out five phases: pick something you can teach and post educational videos in a narrow niche to reach 5,000 followers (sometimes TikTok lets you in at 1,000 through a pilot program); then switch to 'conversion' content, short product videos aimed purely at sales; request samples in the app and use a research tool such as Kalodata to find products with growing sales; and once you're selling, use your numbers to ask brands for more samples and higher commission. At around $20,000 a month in sales he suggests hiring editors so you only film.",
+    "pitch": "The creator says he has done over $4 million in TikTok Shop sales and mentored over $30 million, including his sister, his mother (about $28,000 profit in her second month) and two friends at about $2 million each. His case is that you need no inventory, warehouse or customer service, that each video can sell on its own regardless of follower count, and that you build two valuable skills, sales and content.",
+    "best": "Suits people willing to be on camera every day who enjoy trying products and can stick with posting for months before the sales come.",
+    "truth": "TikTok Shop affiliate commissions are real and the walkthrough is thorough and practical. All the earnings figures are the creator's own and those of family and clients, unaudited, and they describe top results, not typical ones. The rules (follower thresholds, sample access, how many shop videos you may post) change often and vary by country, and commissions depend on brands' rates and returns. The free samples pile up, and income swings with the algorithm. He sells a paid mentorship program by application and runs a free community that leads to it, and the video includes a sponsored product he links.",
+    "url": "https://www.youtube.com/watch?v=tbYc86NE31M",
+    "video_title": "2027's FULL Guide to TikTok Shop Affiliate [MUST WATCH]",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-09",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
     "cost_level": "Under $100"
   },
   {
@@ -28084,6 +28193,42 @@
       "noai"
     ],
     "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "ai-image-tiktok-shop-slideshows-high-volume-taro-creates",
+    "name": "Faceless TikTok Shop affiliate slideshows made with AI images, posted at high volume for products brands are advertising",
+    "title": "AI TikTok Shop Slideshows",
+    "category": "E-commerce",
+    "tags": [
+      "tiktok shop",
+      "slideshows",
+      "faceless",
+      "chatgpt images",
+      "affiliate"
+    ],
+    "cost": "Very low startup cost (ChatGPT and other AI subscriptions; a product research tool such as Kalodata)",
+    "found": "Taro Creates",
+    "what": "You post TikTok Shop photo slideshows, not videos, with a product link attached, and earn a commission on each sale. The guest, a 19-year-old called Evan, makes the images with ChatGPT so he never orders, films or shows his face, and posts slideshows for about 120 different products a day split across two accounts (TikTok capped him at 60 posts a day per account). He picks products with Kalodata, looking for brands likely to put ad money behind affiliate posts and for discounts, especially around Black Friday, rather than caring what the product is. He prepares a batch each day and posts it the next.",
+    "pitch": "Evan says he made about $341,700 in November (best day about $43,000 on Black Friday), after about $9,000-$10,000 in October, and that one slideshow with 1.2 million views earned about $6,000-$7,000. The host argues that AI lets you test far more products than anyone ordering samples, and that focusing on one format beats spreading yourself across many.",
+    "best": "Suits people already comfortable with TikTok who can work long, steady hours on product research and posting without being on camera.",
+    "truth": "The mechanics are clear and need no inventory, but the headline month is one exceptional case in a peak shopping season, with figures that are the guest's own and unaudited; he spent about four years on TikTok first and works nearly all day. Slideshow access is the big catch: in the US it came through a brand partnership arranged by the host's paid program, and the host says new US accounts rarely have it yet. AI images must show the real product accurately or risk violations, and running several accounts exposes you to bans. The video is a case study for the host's paid coaching program, Elite, and his free Discord.",
+    "url": "https://www.youtube.com/watch?v=NtjIepFSjX0",
+    "video_title": "How He Made $340,000 In 1 Month on TikTok Shop Using ChatGPT (Without Showing His Face)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-07",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "ai-receptionist-agency-diamond",
@@ -29487,6 +29632,42 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "ai-search-visibility-service-local-business-koerner",
+    "name": "Monthly AI search visibility service that gets local businesses recommended by ChatGPT, Claude and Gemini",
+    "title": "AI Search Visibility Service",
+    "category": "Marketing & content",
+    "tags": [
+      "ai search optimization",
+      "geo",
+      "chatgpt visibility",
+      "local business marketing",
+      "monthly retainer"
+    ],
+    "cost": "Near-zero cost (an AI assistant; optional AI-visibility checking tools, some free)",
+    "found": "Chris Koerner",
+    "what": "You sell local businesses (plumbers, roofers, dentists, lawyers) a monthly service that gets them named when customers ask an AI assistant for a recommendation. You start by asking ChatGPT, Claude and others the five questions a customer would ask, screenshot the answers and show the owner who gets named instead of them. Then you add three things to their website, written by AI from facts the owner gives you: a plain text file for AI tools (llms.txt), a fact sheet page for AI assistants and one honest comparison page. You submit the site to Bing and Brave search, help them collect a few genuine reviews, email writers of 'best in town' articles that left them out, and add 'Did an AI send you, and what did you type?' to their contact form. Each month you rerun the same questions as a scheduled report.",
+    "pitch": "The creator built this from studying Tally, a form-builder company he says went from about $3 million to $6 million a year as 43% of new customers began saying an AI assistant sent them. He argues AI tools recommend businesses based on what reviews and other sites say about them, that almost no local business is checking what AI says, and that the tools agencies use for this cost $100-$160 a month, so $500-$1,500 a month is a fair price. He expects a one-to-three-year head start before it becomes common.",
+    "best": "Suits people comfortable approaching local business owners who like simple, checklist-style marketing work and can explain a new idea plainly.",
+    "truth": "The checklist is honest and low-risk: real reviews, clear fact pages, comparison pages and search-engine submissions are sound practice, and the creator stresses not faking anything. What's unproven is the selling: his only demo is on his own small sites, his own crane-rental lead site was not named by ChatGPT, and there are no client results or before-and-after numbers yet. AI answers change from day to day, so promising rankings is risky; sell the work and the monthly report, not a guaranteed spot. The Tally figures come from the company's public posts and the creator's own tests. The episode carries sponsor reads, and he promotes his own bookkeeping software and an AI program for small businesses.",
+    "url": "https://www.youtube.com/watch?v=m2ULmUqOALQ",
+    "video_title": "The Easiest $15K+/Month AI Business Nobody Is Talking About",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-09",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "business-calculator-toolkit-digital-product-rggp",
@@ -37397,6 +37578,42 @@
     "cost_level": "$500\u2013$2,000"
   },
   {
+    "id": "premium-single-audience-supplement-brand-2027-ryan-daniel-moran",
+    "name": "Premium supplement or personal-care brand for one specific person in a growing health trend (2027 trend list)",
+    "title": "Single-Audience Supplement Brand",
+    "category": "E-commerce",
+    "tags": [
+      "supplement brand",
+      "private label",
+      "amazon",
+      "shopify",
+      "consumable products"
+    ],
+    "cost": "Moderate startup cost (manufacturer minimum orders, branding and marketing)",
+    "found": "Ryan Daniel Moran",
+    "what": "You launch a premium, high-margin consumable brand aimed at one clearly defined buyer, using a contract supplement or skincare manufacturer and selling on Amazon and Shopify. The creator's 2027 list of niches: companion products for people on GLP-1 weight-loss drugs (he'd make an 'off-ramp' appetite product for people coming off them), premium oral care such as probiotic or remineralizing mouthwash, muscle, brain and bone 'longevity' products for seniors, perimenopause supplements, liver-health products marketed to women as inside-out beauty, peptide skincare for men, and probiotics aimed at one symptom such as sleep or bloating. His formula is product plus audience plus sales channel, and he favors consumables because customers reorder every month.",
+    "pitch": "He argues each niche is a growing trend that big old brands serve poorly, citing figures such as about 10% of Americans on a GLP-1, men's skincare demand up over 50% in two years, a liver-shot brand that grew over 100% in a year, and recent billion-dollar exits of probiotic drink brands. Re-aiming a known product at a new audience, he says, can be enough to build a seven-figure brand.",
+    "best": "Suits people with some capital who are willing to learn branding, Amazon and supplement regulations, and to wait a year or more for a brand to grow.",
+    "truth": "Consumable brands with repeat buyers are a real model, and his reasoning about narrow audiences is sound. But this is a trend list, not a how-to: there are no costs, margins, launch steps or examples of beginners doing it, and the market figures are his own. Supplements and skincare mean inventory risk, manufacturer minimums, heavy ad competition and real legal limits on health claims (especially around GLP-1 drugs, menopause and anything that sounds like treating a disease), so get advice before you write a label. He runs a paid brand-building community and coaching through capitalism.com, which the video promotes throughout.",
+    "url": "https://www.youtube.com/watch?v=HSJceCbcs6s",
+    "video_title": "7 Best Businesses to Start in 2027",
+    "situation_tags": [
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-09",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "government-contract-prime-subcontract-broker-koerner",
     "name": "Bidding on government service contracts from home and subcontracting the work to local companies for a markup",
     "title": "Government Contract Subcontracting",
@@ -43417,6 +43634,40 @@
       "nocamera",
       "novisits",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-assisted-free-marketplace-item-flipping-kamil-sattar",
+    "name": "Flipping free and cheap Facebook Marketplace items on eBay or Marketplace, with Claude finding deals and writing listings",
+    "title": "AI-Assisted Marketplace Flipping",
+    "category": "E-commerce",
+    "tags": [
+      "reselling",
+      "facebook marketplace",
+      "ebay",
+      "flipping",
+      "claude in chrome"
+    ],
+    "cost": "Near-zero cost (free items to start; a paid Claude plan to automate the searching, or do it by hand on the free plan)",
+    "found": "Kamil Sattar",
+    "what": "You collect items people are giving away free or selling for $5-$25 on Facebook Marketplace (moving out, 'must go today'), clean and photograph them, and resell them for what they're really worth. The creator uses the Claude in Chrome browser extension, kept on research only, to scroll Marketplace within about 20 miles, check each item's recent sold prices on eBay, and report profit after fees, size and its confidence, skipping clothes, mattresses, broken items and often-faked brands. Claude also drafts your message to the seller, reads model numbers from your photos, writes the listing with a list price, lowest price and quick-sale price, and drafts replies to buyers while flagging common scams; you send everything yourself. Big items sell locally on Marketplace; small, valuable ones (speakers, consoles, power tools) go on eBay.",
+    "pitch": "The creator says reselling took him from nothing at 15 to his first $10,000, and that AI now does the hours of scrolling and price-checking. He gives his own realistic math: about $120 from three flips in week one, building to around $100 a day at two flips a day, with a ceiling of a few hundred a day because you have to collect things. He sees it as the fastest way to make first money with no capital, then move that money into something that scales.",
+    "best": "Suits people with a car or the ability to carry items, a little storage space and free time for pickups, especially anyone who knows one product category well.",
+    "truth": "Buying underpriced local items and reselling them is a proven, honest hustle, and he is unusually clear about its limits and the eBay fees (about 13.6% plus 40 cents). The pickups, cleaning and storage are real physical work, and earnings are modest and capped by your time. Keep the AI to research and drafting as he advises, since Facebook restricts accounts that act like bots, and follow his safety advice: see items in person, meet in public and take cash or in-app payment. 'No money needed' means no stock costs; the automated version needs a paid Claude plan. His prompts are released only after the video reaches a like target.",
+    "url": "https://www.youtube.com/watch?v=H7BGHacPaoY",
+    "video_title": "I Told Claude to Make $1,000 With No Investment (It actually worked)",
+    "situation_tags": [
+      "Local travel required",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-11",
+    "filters": [
+      "older",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera"
     ],
     "cost_level": "Under $100"
   },
@@ -59535,6 +59786,44 @@
       "novisits"
     ],
     "cost_level": "Over $2,000"
+  },
+  {
+    "id": "benefit-niche-coloring-books-own-site-affiliatemarketingmc",
+    "name": "Benefit-focused AI coloring books (anxiety relief, Bible quiet time, affirmations) sold from your own site and promoted with color-with-me videos",
+    "title": "Benefit-Niche Coloring Books",
+    "category": "Digital & subscription products",
+    "tags": [
+      "coloring books",
+      "ai coloring pages",
+      "amazon kdp",
+      "printables",
+      "pinterest",
+      "email list"
+    ],
+    "cost": "Very low startup cost (AI image tools; optional website and domain)",
+    "found": "affiliatemarketingmc",
+    "what": "Instead of uploading another generic AI coloring book to Amazon, you pick one benefit and one audience, such as anxiety relief, relaxing Bible verses or law-of-attraction affirmations, check search volume for those coloring terms, and make clean line-art pages with an AI tool such as Claude, ChatGPT or Gemini, saved as PDFs. You get traffic yourself with 'color with me' videos (your hands coloring a page, or AI-made versions) on YouTube, Pinterest, Instagram and Facebook, offer a few free sample pages for an email address, and sell the full book from your own site, printed or digital. You also list it on Amazon, add relevant affiliate offers to your list, and can build a website of free coloring pages that earns from ads.",
+    "pitch": "The creator's argument is that making the book is easy and that everyone fails at getting sales: Amazon search has tens of thousands of competing coloring books, a $10 book pays about $3, and published income reports he gathered mostly show under $5 a month per book. Selling your own book for about $27 that costs $1.50-$2 to print, to an audience you built around a benefit, is where he says the money is. He points to coloring channels with over 100,000 subscribers and coloring-page sites reporting several thousand dollars a month.",
+    "best": "Suits patient people who enjoy making simple videos or pins and want to build a small audience around a calming or faith-based theme.",
+    "truth": "This is a more honest take than most coloring-book videos: he says plainly that most people make nothing and that Amazon won't send you buyers on its own. The plan really amounts to building a content audience, which takes months of steady posting, and the site and channel earnings he cites are third-party claims and estimates he can't verify. Avoid trademarked characters, and be careful with mental-health wording on anxiety products. He sells AI Profit Scoop Elite (a paid membership with the keyword tools shown), a high-ticket niche program and notes at downloadmynotes.com, and earns affiliate commissions on tools he mentions.",
+    "url": "https://www.youtube.com/watch?v=hol6pJQZ1C8",
+    "video_title": "EASY Amazon Side Hustle Selling Ai Coloring Books - How I ACTUALLY Make Money!",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-11",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "freelance-graphic-design",
