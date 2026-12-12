@@ -482,6 +482,9 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UC-n6QZDo6_yayHtelT94ABg | Wealth Wired | Wealth Wired (found name on the site) | gnhZQ6M8QuY |
 | UCejaHizj8RLiP7bPDv6v0tg | WhosTheVoss | WhosTheVoss (found name on the site) | 0lk5SY97KnI |
 | UCsp5weW_d50J883sXRQJxMw | Your Mom is Scary | Your Mom is Scary (found name on the site) | XO9vSUwVcqg |
+| UC8u9Evu9Vefx7bGIM_SES8w | Nick Fowler | Nick Fowler (found name; added from video queue 2026-12-11) | tbYc86NE31M |
+| UCVneetxSKb5lwa2_6c-qO8Q | Ryan Daniel Moran | Ryan Daniel Moran (found name; added from video queue 2026-12-11) | HSJceCbcs6s |
+| UCzjqYen6HQ1RH-nTVB1frTw | Taro Creates | Taro Creates (found name; added from video queue 2026-12-11) | NtjIepFSjX0 |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
