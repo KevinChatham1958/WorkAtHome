@@ -19231,6 +19231,44 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-micro-drama-series-page-claude-lunavega",
+    "name": "Faceless AI micro-drama series (one-minute soap-opera episodes) posted on YouTube, TikTok or Instagram",
+    "title": "AI Micro-Drama Series Page",
+    "category": "Content & personal brand",
+    "tags": [
+      "ai video",
+      "micro drama",
+      "faceless",
+      "short form video",
+      "youtube shorts",
+      "claude"
+    ],
+    "cost": "Low startup cost (AI video plans of about $35 to $50 a month plus a Claude subscription)",
+    "found": "Luna Vega",
+    "what": "You create short AI-generated drama episodes, about a minute each, built to hook viewers: open on the worst moment, one reveal per episode, end on a cliffhanger and give viewers a reason to root for the main character. Claude writes the episodes and turns them into scene-by-scene prompts and character sheets; an AI video tool (OpenArt or Higgsfield in the video) generates the scenes with consistent faces and voices, and you stitch them together in Claude or CapCut. You post one episode a day on a YouTube, TikTok or Instagram page with \"follow for part two,\" then earn from YouTube ads and channel memberships, TikTok's paid Series feature, or branded episodes for companies once the page has an audience.",
+    "pitch": "She points to AI drama apps such as Blink Drama and ReelShort that bring in $400,000 to $5 million a month, says she made her own scene in under 30 minutes, and urges viewers to start now before competition grows.",
+    "best": "Storytellers comfortable with AI tools who can post daily and are happy to build an audience before earning.",
+    "truth": "The millions in the title belong to app companies, not individuals; she says herself that building such an app needs a developer and heavy ad spending (one app ran 130,000 ads in a month, and $500 is \"not going to be enough\"). The realistic path she gives is a free page that must grow first. Earning requires YouTube Partner Program status for memberships or 10,000 followers for TikTok Series, and YouTube's rules refuse ad money for generic, template-based or provocation-driven content. She shows no income of her own from this. AI video credits add up with every retry, and the cheap plans won't do. A free prompt pack is linked in the description.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=qjHb5kTsRCM",
+    "video_title": "I Found a SECRET Claude AI Side Hustle Making Millions - Steal This NOW!",
+    "published": "2026-12-08",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "2x4-pumpkin-sets-voss",
     "name": "Sets of wooden pumpkins made from 2x4s, painted for fall porches",
     "title": "2x4 Pumpkin Sets",
@@ -35133,6 +35171,45 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "nine-dollar-email-newsletter-help-membership-liz-wilcox",
+    "name": "Low-priced monthly membership ($9) that helps small business owners write their email newsletters",
+    "title": "$9 Email Newsletter Membership",
+    "category": "Digital & subscription products",
+    "tags": [
+      "membership",
+      "email marketing",
+      "newsletter",
+      "low ticket",
+      "subscription",
+      "email list"
+    ],
+    "cost": "Low startup cost (an email platform and a payment page)",
+    "found": "Ubiquitous",
+    "what": "You run a low-priced monthly membership, here $9 a month, that solves one recurring problem for a specific audience: small business owners who don't know what to write in their email newsletters. Members get ready-to-use newsletter ideas, templates and help each month. The idea came from years of people on her own email list asking how she came up with her newsletters. She launched it with a single email to her list titled \"Can I have $9?\", reached 100 members in 28 days, and grew it through podcast guest appearances, an affiliate program and email rather than social media. She kept the price at $9 for about six years and offered a yearly plan with all her other products as a bonus.",
+    "pitch": "Liz Wilcox says a cheap price makes the decision easy, and that a few thousand members is all it takes: the host cites about 4,400 paying members, roughly 5% monthly churn and close to $500,000 a year. She says the membership lets her work only about 120 days a year, and that an email list is an asset you own, unlike a social media following.",
+    "best": "People who already have an email list or an audience that keeps asking them the same question, and who like writing and steady, low-key selling.",
+    "truth": "The math is simple and plausible: about 4,400 members at $9 a month is roughly $475,000 a year. The member and revenue figures were read out by the host from online sources, and she didn't dispute them, but no dashboard is shown. She did not start from zero: she had built an email list for years through an RV travel blog (which she sold) and copywriting work, and that list supplied the first 100 members. Low-priced memberships need a steady flow of new members to replace those who cancel, and she relied on many podcast appearances and affiliates to keep it growing. She now has staff helping run it. The interview is her story rather than a sales pitch, though her membership and products are what she sells.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=iy6_LxRSaig",
+    "video_title": "How Her $9 Email Membership Makes $500K a Year While She Works Just 120 Days | Liz Wilcox",
+    "published": "2026-11-20",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-landing-pages-websites",
     "name": "AI landing pages and websites for local businesses",
     "title": "AI Landing Pages for Local Businesses",
@@ -45287,6 +45364,44 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "higher-priced-medium-content-kdp-books-ads-dannyondemand",
+    "name": "Publishing a small set of higher-priced puzzle, activity, journal and self-help books on Amazon KDP, backed by Amazon ads",
+    "title": "Higher-Priced KDP Books With Ads",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "self-publishing",
+      "activity books",
+      "guided journals",
+      "amazon ads",
+      "print on demand"
+    ],
+    "cost": "Low to moderate startup cost (design and AI tools are cheap; Amazon ads are the main expense)",
+    "found": "DannyOnDemand",
+    "what": "You publish books on Amazon KDP, which prints and ships each copy when it sells, but instead of many cheap notebooks you focus on a few better books: puzzle and activity books, guided journals, cookbooks and some self-help, priced above competitors in the niche. You keep improving the covers, interiors and A+ content of your best sellers and put most of your Amazon ad budget behind them, running several ad types per book (automatic, product, keyword and video ads). Tools used are Canva, ChatGPT, Claude and a KDP research tool. Sales build toward the fourth quarter, when book sales peak.",
+    "pitch": "He reports $15,443 in royalties in November 2026 from 10 main books, with about $5 per sale, and argues that higher prices mean far fewer sales are needed than with $1 or $2 royalty books. He lists several coaching clients who reached their first $1,000 months.",
+    "best": "Patient, detail-minded people willing to learn Amazon ads and keep improving a handful of books over years.",
+    "truth": "Unusually, he shows his costs: about $6,145 on Amazon ads plus roughly $190 in tools, leaving about $9,200 before tax, so roughly 40% of the revenue went to ads. November is near the yearly peak, and he says these results come after years of publishing many other books, so a new publisher should expect far less, especially at first. Ads can lose money if you don't know your break-even point, and copycats appear when a book sells. The clients' results are his own claims, and the video promotes his paid KDP coaching (book a call through the description).",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=rD1DYZCX3jU",
+    "video_title": "How I Made $15,404.03 on Amazon KDP in November With 10 Books!",
+    "published": "2026-12-12",
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "high-ticket-skill-coaching-personal-brand-funnel",
@@ -66622,6 +66737,43 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "ai-video-editor-kit-digital-product-one-reel-charlienewnham",
+    "name": "Packaging a skill (an AI video-editing setup for Claude) as a \u00a397 digital kit sold from one viral reel",
+    "title": "Skill-Based Digital Kit From One Reel",
+    "category": "Digital & subscription products",
+    "tags": [
+      "digital products",
+      "claude",
+      "video editing",
+      "instagram reels",
+      "comment to dm",
+      "skill packaging"
+    ],
+    "cost": "Near-zero cost (a Claude subscription and a landing page; he hosted it on a tool he already paid for)",
+    "found": "Charlie Newnham",
+    "what": "You turn something you already know how to do into a digital product. In the video, Callum, who edits travel and brand videos, packaged his Claude-based AI video-editing setup as a kit: an installer, a step-by-step guide and a six-lesson video course, priced at \u00a397 because business owners could replace paid editing with it. He made one reel showing the editor at work, asked viewers to comment a keyword to get the link by DM, and sent them to a simple landing page with a demo video and examples of his reels. After buyers complained they thought it was \"just a prompt,\" he rewrote the page to explain exactly what they get.",
+    "pitch": "The host says the reel brought about 15 sales, roughly \u00a31,455, in one day, and close to \u00a32,000 within 24 to 36 hours, with no ads and almost no costs. He says anyone can find a skill they are \"level 60\" at and sell it to people at level zero.",
+    "best": "People with a practical, demonstrable skill who can show it off in short videos and handle buyer questions in DMs.",
+    "truth": "The sales were shown on camera but cover only a day or two, and they came from one reel that took off (tens of thousands of views); most launches get no such break. Callum was not a beginner: he runs a marketing agency with staff and already made polished videos. He says plainly that \"passive\" online income isn't his reality and that his business is a lot of work. Products built on fast-changing AI tools need constant updates and support. The host promotes paid calls to work with him and his partner and a tool he built to find your product idea.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=9DJU--2QI5c",
+    "video_title": "can you make \u00a31,000 in 24hrs selling digital products?",
+    "published": "2026-12-11",
+    "cost_level": "Under $100"
   },
   {
     "id": "no-website-local-business-demo-site-ai-services-bundle",
