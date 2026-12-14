@@ -496,6 +496,7 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCTv1voaI7LuEDeCbDMkCwiA | Midlife Reinvention with LeeAnn | Midlife Reinvention with LeeAnn (found name; added from video queue 2026-12-14) | YuvmTTZL1m0 |
 | UCQoXiGeYF606vG8zcrWvsnA | Nick Castle | Nick Castle (found name; added from video queue 2026-12-14) | cQESIJHULyw |
 | UCukxylq4xJppUDMW-gi-9jQ | George McConnell | George McConnell (found name; added from video queue 2026-12-14) | u4lV32cOfZI |
+| UCVJCncxDMhQNmDCV63jpPyw | Rankable Studio | Rankable Studio (found name; added from video queue 2026-12-14) | 0PrJrWOOI3k |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
