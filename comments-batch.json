@@ -1,0 +1,2511 @@
+{
+ "fetched": "2026-12-14",
+ "videos": [
+  {
+   "video": "zRkcslvpFNU",
+   "title": "The Fastest Way To Make Money & Save Time In The New Era Of AI Agents (For Non-Technical People)",
+   "channel": "The Calum Johnson Show",
+   "published": "2026-08-17",
+   "comment_total": 126,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "free-ai-website-client-wedge",
+     "title": "Free Websites to Win Clients",
+     "name": "Free AI-built websites as a client acquisition wedge"
+    }
+   ],
+   "comments": [
+    {
+     "t": "Granola is one of my favorite AI tools. I use it for every meeting. Try it out for free here: https://www.granola.ai?via=calum",
+     "likes": 6,
+     "replies": 0,
+     "creator": true
+    },
+    {
+     "t": "Calum, pinning Jack down on what \"it burns tokens\" actually means was the most useful interruption in the whole thing. I pay for my own API usage so cost per task is real to me, and most people skip straight past that word.",
+     "likes": 10,
+     "replies": 1
+    },
+    {
+     "t": "“Save 20+ hours a week” and “build $10k websites” in the same episode is exactly how you get me opening Claude Code at 11pm and accidentally founding another company 😂 tiny concern... I already have enough stupid ideas with normal software.",
+     "likes": 9,
+     "replies": 0
+    },
+    {
+     "t": "\"As a clipper from Indonesia, using Claude AI to spot viral trends and structure my content changed everything. Just applied this formula on my channel and the retention spike is crazy!\"",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "The heardest part is actually getting the client. You can learn all this AI thing , 1st step. will take at least 30 to 60 days. Then the hard part is getting the client. GO high Level uses all the same methods but much less complicated in 1 platform. After you learn all this you either have to cold call business to get business or do pay adds on Meta to TRY to get business. Thats the heardest part. Thats the part they never mention.",
+     "likes": 39,
+     "replies": 7
+    },
+    {
+     "t": "Really appreciate the breakdown of Hermes Agent vs. Claude Code! It finally clarifies when to use each for my own projects.",
+     "likes": 7,
+     "replies": 0
+    },
+    {
+     "t": "\"Your day job keeps the lights on, but your future if built in the evenings and weekends.\" I love this quote!! This is soo me right now. I have been grinding away on my evenings and weekends for the last year. The reward is coming soon!!!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Jack your site builder skill is superb, well worth the sub. I wangled it into grok build and adapted it to use playwright mcp and grok for t2i and i2v, and I'm truly impressed by the ingenuity behind the skill. Thanks for sharing such a powerful tool, it's been a real learning experience putting it into action, and the results I'm getting are stellar. Also appreciate the story behind the vid today, very inspirational. Callum, LOVE what you do bro, keep bringing it, you are awesome.",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "Lots of great information in this one… little disappointed that we didn’t get to see the website though",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Man, when you started talking about how you would feel Sunday night I can tell you for the last 15 years. I get headaches on Sundays because I’m just thinking about having to go to work and it’s not that I work at a terrible place. It’s just a mix of people and there’s so much corporate Rules & procedures and things to keep. I don’t have the freedom in a job. I’m an entrepreneurial. and generally, a positive upbeat person in spite of my gut feeling about working at a job .",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Gracias, personalmente sigo a Jack hace tiempo, y los que no lo conocen hablan, pero realmente lo que enseña es genial, pero como el dice, si lo aplicas, y si por ser programador de profesión te crees un erudito, pues hay genios que ya fueron reemplazados dentro de las grandes compañías, y creo que la IA llegó para eso, para desmoronar el \"ego\" en cualquier profesión...y como en todo, no es quien tiene más conocimiento el que sobrevive, es quien sabe adaptarse mejor a lo que le llega en su momen…",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "Jack. Suoer inspirational. Thanks for the value. Fyi ... I dont think you can use hermes with a claude code $20 sub. You should also warn people that they can really run up a big bill with an agent like Hermès. Privacy should also be a big consideration. People put all sorts of stuff in emails.",
+     "likes": 0,
+     "replies": 1
+    },
+    {
+     "t": "Sounds exciting!! lets go",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "What if I could only afford one 20 dollar subscription? Do I get Claude Pro for the Claude code, or do I get GPT Plus to integrate with Hermes? Would appreciate the advice. Great video with lots of value BTW!",
+     "likes": 1,
+     "replies": 2
+    },
+    {
+     "t": "I cannot believe i was standing waiting for the train with a coworker and said very similar words about Sunday!!!!😮",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This was great. Never thought about giving websites away.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Where are the links to the skills mentioned and the rest of the stuff that was supposed to be in the chat ??",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "Excellent value, thank you. I have learned so much.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "First... Let's go",
+     "likes": 3,
+     "replies": 2
+    },
+    {
+     "t": "But Hermes can create too ? Or Is it just an Assistance?",
+     "likes": 0,
+     "replies": 1
+    },
+    {
+     "t": "The \"new era\"link for Jack's skill is not working. I subscribed but got nothing in my inbox",
+     "likes": 0,
+     "replies": 1
+    },
+    {
+     "t": "You can always say it's a $1,000 or $10,000 website, no one knows if that's true. It's hard to trust people these days. Most of businesses don't require beatiful layouts. If you own a business, what do you think you would like spend over a grand for, a website?",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "One Shot Designs are easy, what I would like to know what platform you use to make subtle changes and edits. Also what if you want to make sure the design aligned well with a particular Brand design, and still be able to make small important changes for a client, without having to start from scratch every time.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "What Calum?? You got the legendary Jack Roberts on the show?!?! 🤟",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Wow, it's amazing 👏",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "How do I get the prompts? Jack says they will be downloadable at 34.40",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "All of his videos be sooooo detailed! Grab yo ✍️📝‼️",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "What was the website called where it showed different types of websites to model yours after?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Hello watching from BULACAN Philippines",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This is the best podcast make me watch whole till finish i want to learn it but idk where to start please jack help me. Im interested in this so badly hope someone can teach me a to z till i know. Thanks let me know.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Creating my reality ❤",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "SOME ONE LOVES STEPHEN BARTLETT,,,, DONT COPY HIM BRUV do your own thing, u cool",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "What is the weblink for hermes agent please ?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "where did jacks mom bought these cute teddy hoodie and baseball cap?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "So what’s the skill ?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "🔥🔥🔥🔥🔥",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "*I’m a retired Canadian teacher who live in Chicago. I started investing and trading a week ago. I started with 3k, now I’m over $14,780 It's a great start for me with crypto and stocks market investment. Thank you for your great video.*",
+     "likes": 17,
+     "replies": 19
+    },
+    {
+     "t": "Why is he buying all those models he doesn’t own",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "What's up with Jack's microphone? Is that a fake microphone in his video or did he forget to plug it in or switch it on? Because it sounds like the audio is being recorded from his built-in computer mic? Not sure I would trust this guy to build a website, when he can't even figure out how to use a microphone. He should have asked Claude to help him.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Cashflow quadrant isnt in think and grow rich. Confused about why he says this.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "now hermes is the new higsfield? will youtubers post everytime",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This was basically an infomercial and nothing more. It definitely wasn’t a video about making awesome websites.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Too much F in advertisements, I had to stop watching 14 minutes in 😢",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "I love this so much you asking questions with the vulnerability perspective knowing their questions we would wanna ask. And the fact that Jack is so down to earth and basically says anyone can learn it. We’re all a student just keep going for it start somewhere this is just great.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I don’t really understand how you’re supposed to make money or why he would give away $10,000 websites for free? I could see building it for free and showing it to them and offering them a great price but it sounds like what he said is to build it and give it away for free? From my experience giving anyone something for free, they usually don’t value it, so I don’t really see how this works.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Has anyone made a program that will sort my 14,000 emails for me so I don’t see the red notifications? Yeah, make that shit",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "PPL exaggerate lot , calude code is good but its full of gaps and risks , plus fixing an issue can cause another issue , so these guys promising you being millionaire and can build anything you want is either repeating what they heard somewhere , or promoting themselves",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Not trie u dont get the credit bonus to sign up",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Türkçe altyazılı ekler misiniz",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I can’t find the Skill",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This guy's income comes from selling courses 😏 …and 90% of the AI gurus online right now Think about it. Business owners don’t have time to make videos and reply to comments",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "reported",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "so tired of people telling us ai checks their email and calendar lmfao",
+     "likes": 17,
+     "replies": 5
+    },
+    {
+     "t": "Honest feedback your coming across a bit like a wannabe Steve barlett vs your own style And plugging the sponsor thanking them feels a little forced in the clip Otherwise great video just work on smoothing stuff out a bit more and I can see you having a promising future",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "No one really cares about a fancy website in 2026 lol why? Because the websites lag, I hate the motion graphic parallax sites because you don’t get to the actual content you just watch a random motion happen 🤦‍♂️",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Calum I respect your channel but a lot of the vibe coding bros, barely disclose one important piece of information. Deployment and scaling…. Ok you made your pretty website, but what do you do when your client calls you and tells you the site broke under load????? most developers detest the code that AI ‘s made and would rather make something from scratch rather than fix the sea of mess that these LLM’s make ….So vibe coding is nothing but a prototyping tool and that’s IF you can still find some…",
+     "likes": 12,
+     "replies": 3
+    },
+    {
+     "t": "1hr 27min... i don’t have time..😢",
+     "likes": 0,
+     "replies": 1
+    },
+    {
+     "t": "1,5 hours… pffff",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Omg too much filler talk just go straight to the point",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Can we have the real personality and not the Steve Bartlett version … please",
+     "likes": 3,
+     "replies": 1
+    },
+    {
+     "t": "Ok. I guess if no one else is going to say it. I will. I’m calling BS on this and all these AI fairytale stories.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Brudda, move away from the Stephen Bartlett style intros",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Im at minute 25, the value of this video is close to 0, a lot of jibber jabber. ‘Ability to build apps’, ‘ability to build businesses’.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "The whole podcast is one salespitch from a paid influencer",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "💨💨💨💨🤢🤮 Business owners don’t buy $10,000 websites We invest in assets that generate returns, not in pretty sites I feel like this guy is all talk",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Oh Christ he’s begging for likes, like Bartlett.. 🤦‍♂️",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "nice more generated documents",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "The bullshit everywhere. Ai website bulider millionars😂😂😂. Shaaame",
+     "likes": 2,
+     "replies": 0
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zUyVxZFSiLc",
+   "title": "How to Build a 6-Figure Creator Business with AI (FREE 2 Hour Course)",
+   "channel": "Adam Enfroy",
+   "published": "2026-09-07",
+   "comment_total": 9,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "ai-local-marketing-agency-start-local",
+     "title": "AI Local Marketing Agency",
+     "name": "AI-assisted local marketing agency (start with two clients)"
+    }
+   ],
+   "comments": [
+    {
+     "t": "🔥 Get a 30-day free trial of Thinkific with my link ➜ https://www.adamenfroy.com/recommends/thinkific-youtube",
+     "likes": 3,
+     "replies": 0,
+     "creator": true
+    },
+    {
+     "t": "2 hours ,that's more like it.",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "Are blogs and Google search rankings still relevant? I use AI for all my searches now and haven't used a traditional search engine in ages",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "2 hours 🔥🔥🔥🔥",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "the creator income ladder going affiliate marketing, then digital products, then high ticket coaching is a clear order to follow. do most people in your community actually climb it in that order, or do a lot of them try to jump straight to coaching?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "These types of videos gives nothing. Let's see if it's different",
+     "likes": 0,
+     "replies": 2
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zXysLUTLjw4",
+   "title": "FDE: The $1M/Year AI Job Explained",
+   "channel": "Greg Isenberg",
+   "published": "2026-07-20",
+   "comment_total": 490,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "fde-freelance-ai-implementation-consulting",
+     "title": "Forward Deployed Engineer",
+     "name": "Forward Deployed Engineer (FDE): freelance AI implementation consulting"
+    }
+   ],
+   "comments": [
+    {
+     "t": "I LOVE YOU ALL. YOU CAN SUB/LIKE/COMMENT FOR MORE OF THIS IN YOUR FEED. I HOPE THIS GOT YOUR CREATIVE JUICES FLOWING. LMK. THE FDE STARTER GUIDE - https://www.gregisenberg.com/fde-starter",
+     "likes": 97,
+     "replies": 39,
+     "creator": true
+    },
+    {
+     "t": "As someone doing FDE work, you don't know how often the puzzled look comes up on everyone's face whenever they hear the term \"forward deployed engineer\". So much so, that I've just started calling my role an \"ai solutions architect\" instead. Thanks so much for making this video! I'll be sending potential clients to this video.",
+     "likes": 223,
+     "replies": 21,
+     "creator_reply": "❤"
+    },
+    {
+     "t": "Thanks for having me on!",
+     "likes": 124,
+     "replies": 13,
+     "creator_reply": "legend!!"
+    },
+    {
+     "t": "I am over here laughing. Those of us who have been doing this a long time remember when we were called systems analysts - that person who understood the business, the processes, and the people - and could code and deploy, or implement and integrate, what was needed. Full circle, people, full circle.",
+     "likes": 149,
+     "replies": 6
+    },
+    {
+     "t": "Vas was one of the best guests I've heard on this pod",
+     "likes": 8,
+     "replies": 1
+    },
+    {
+     "t": "I’d say the FDE you’re discussing is actually a “Solutions Architect” with AI expertise.",
+     "likes": 8,
+     "replies": 1
+    },
+    {
+     "t": "Forward Deployed Engineer is a Military term - that's why Palantir used it. That's been my job for 15 years, contractor deployed to remote overseas military bases.",
+     "likes": 30,
+     "replies": 4
+    },
+    {
+     "t": "This has just given me career strategy - I am doing this internally for a solid size company who has just been bought out (outside of job description) and I have the chance to ‘pitch’ what I really see myself contributing - and I couldn’t give it a name! Now I can - please run some more deeper work on this - it’s so interesting and as a marketer who is moving towards an uncovered love of engineering - this is my sweet spot. I am bursting with opportunities to test case in my current role so that…",
+     "likes": 3,
+     "replies": 2
+    },
+    {
+     "t": "I am a construction manager and there is a big need for this in our industry. Where small changes can result in millions of dollars in savings for clients and additional revenue for contractors. I am part of teams that manage projects where the project costs run over one or two billion dollars and they aren't Data Centers. To be able to develop a team of Project Controls Agents that monitor schedules, emails, contracts, quality costs, project financials and project specifications..",
+     "likes": 6,
+     "replies": 2
+    },
+    {
+     "t": "He basically prompted Val at 1:46 :D",
+     "likes": 3,
+     "replies": 1
+    },
+    {
+     "t": "This is a just a mix of a business analyst and a solution engineer",
+     "likes": 53,
+     "replies": 6
+    },
+    {
+     "t": "Thank you Greg and Vas! I am excited for the advent of the FDE! This was the most enjoyable interview I have seen for quite some time!",
+     "likes": 3,
+     "replies": 1,
+     "creator_reply": "Appreciated!"
+    },
+    {
+     "t": "As someone trying to start an AI consulting business this is literally a golden playbook. I would pay for an in depth breakdown of this 30 day course!",
+     "likes": 12,
+     "replies": 3
+    },
+    {
+     "t": "The deployment edge is real. But that 95% pilot failure rate mostly comes from teams skipping the audit and building agents for workflows they never actually observed on-site.",
+     "likes": 8,
+     "replies": 0
+    },
+    {
+     "t": "Can`t thank you enough Greg and Vas, you guys are amazing and you are on the top of the game. Just two days ago Dario from Anthropic announced a new company \"Ode\" dedicated for FDEs and you are already here sharing the sauce. I have over 20+ years of consulting experience and In my last two projects I was exactly playing the FDE role but being called as Product Manger or a Consultant. My recent one is 3 month gig at 40 year old $15b financial company where phase 1 is Discovery & Assessment, then…",
+     "likes": 0,
+     "replies": 1
+    },
+    {
+     "t": "This was absolutely an inspirational presentation, Thank you both! I subscribed to the 30 day training course :). By the way, could you share what presentation tool Vas used? It was the best, clean, and polished presentation I have ever seen!",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "The part about building for the unhappy paths hit different. \"There's only one way something can go right but 1000 ways it can go wrong\" is the most honest thing said in this entire video. That alone separates real engineering from demo-ware. I just wish the 30-day plan spent more time on that and less time on the pitch rehearsal stuff because honestly getting a working agent past the happy path is a 30-day project by itself.",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "Before I understood how power and wealth actually work, I was stuck chasing motivation, quick wins, and external validation. Reading Power Behind Locked Door by Jacob Rockefeller shifted my focus toward structure, discipline, and long-term positioning. I realized it’s not about hustling harder or waiting for a breakthrough moment, it’s about building systems that work quietly in the background. Once I adopted that mindset, I felt calmer, more deliberate, and far less controlled by distractions,…",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "I am a FDE and just found out I had a real title. I have been doing this job for the last 3 years and it is an amazing career. I would totally take your course to see how you run your business as a FDE.",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "I love the clarity of your videos, and the fact that you always deliver. Thanks homie!",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "always thinking about the person consuming the content! want the most for you all."
+    },
+    {
+     "t": "I am a CEO of a midsized business. I plan to spin up this capability in my org. You asked at the end of the video if people were inserted in more content on this subject ; I am a STRONG YES. There is not enough good content on this subject matter. Thanks",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "Suggestion for calling it “Current State Analysis” vs Audit. Aka current state vs future state",
+     "likes": 4,
+     "replies": 3,
+     "creator_reply": ":)"
+    },
+    {
+     "t": "FDE and the Agentic Pods concept from Uber is what people need to wrap their mind around on how to deploy Agentic solutions into Orgs",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "This is one of my favorite episodes of the year so far. Crazy valuable. Also reframes how I'm positioning my AI consulting work here in Tokyo. Well done!",
+     "likes": 5,
+     "replies": 0
+    },
+    {
+     "t": "Awesome 2nd episode in a row. You're on fire 🔥",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "🙏🙏"
+    },
+    {
+     "t": "My favorite part was explaining the importance of onsite presence, it's so great to see that component of relationship building and confidence / comfort inspiring that can't be accomplished remotely.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "One of the best presentations from a private company I've seen in my life",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "One of the best if not the best video I have seen on not only how to build an agent but how to understand workflows, understand edge cases, and get buy-in and ultimately prove ROI. Thank you.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This is sick. I'm struggling through this stuff with the company I work at so it's nice to see what I'm doing right and what I could do better. So kool.",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "Sounds like an FDE is what we termed a business analyst in the pre-AI era",
+     "likes": 13,
+     "replies": 1
+    },
+    {
+     "t": "Very well done. Vas just summarized in 45 minutes how to combine the \"old-school\" consulting mindset of BCG, McKinsey, KPMG, Deloitte, or Booz Allen (e.g. onsite, talking with a human client one-on-one, learning how to LISTEN). Then Vas updates that model with the tools and AI-first skills that would absolutely help someone future-proof their 2026+ consulting career with this roadmap. Concisely stated and clear, the bottom line is companies still do need consultants to help them get more Lean (6…",
+     "likes": 40,
+     "replies": 0
+    },
+    {
+     "t": "One of the best episodes. Thank you Greg and Vas",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "The million a year headline does the clicks, but the part that actually stuck with me is the shape of the role: someone who sits between the messy real problem and the tech and translates. That skill was valuable long before AI, it just pays more now because fewer people can do it well. The number will vary wildly, the ability to bridge those two worlds is the real thing. Solid explainer.",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "This is well made and informative. However, coming from a Technical Product Manager background couldn't resist saying this: It's better to start with business case first i.e. Day 1 than to do on Day 30 because it is only worth building when the case matters even though i get the intention here is to get hands-on and start by doing!",
+     "likes": 1,
+     "replies": 2
+    },
+    {
+     "t": "Thank you Greg and Vas. I watch often, but rarely comment. This AI FDE discussion connected many positions and years of my experience from System Analyst...to Systems Engineer...Sr Systems Architect...and a brief time as an Information Solutions Architect with Business Processes, Decision Matrix Management, Workstations, Servers, Migration, Tech Modernization and Data Centers Management and Support. I have recently been building and supporting AI Environments and Network Infrastructures. I like…",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Just started an LLC to do EXACTLY this.",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "Incredible episode. It has taken me months to realise that this is the role that I've been trying to build. I'm super interested in seeing more on this.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I am FDE ready and didn't know it!!! Thanks so much for this. What a clear path to follow 🙌💪🙏",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "People focus too much on tactics and not enough on positioning. Making your first $5k online is as much psychological as it is technical. That realization hit me after reading Power Behind Locked Door by Jacob Rockefeller",
+     "likes": 95,
+     "replies": 0
+    },
+    {
+     "t": "Great and clear presentation from Vas...FDE is a new marketing terms of a consultant in consulting company losing so much steam on the ground as knowledge is \"free\" but the difference is that we ask much more \"experience\" and productivity. At the moment a FDE can do it very well he just need marketing to run his own business. We could see the consulting guys leaving once they a real \"marketing\" agent is online to find them business.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "This is incredible. It's actually pure logical aspects that should be applied to projects involving and not involving AI. Very valuable! Thanks for sharing the knowledge and most importantly reinforcing it for us folks who've been in the industry for over 2 decades.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Super helpful! After watching this podcast, I finally know what I need to do to become an FDE. A million thanks!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This is a fantastic video. I don’t usually comment nor like YouTube videos, but this was different because of all the great info. Thank you Greg!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I’ve deployed about 5 agents to production and the ability to Audit log alone and handle exceptions will get you so many opportunities. One other important aspect of agents that companies care about is identity, the ability to clearly identify an agent and the access it has is critical.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Great Episode i watch regularly and would love more detail and be part of the group to go along the 30 days if you do set it up! I say this as an ex-consultant going to school for computer science with AI and learning nothing at all like this they are literally teaching me 5-10 year old things some foundations and not this sauce which i actually chose to go to school for.",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "so funny, I was just telling my husband that I don't think there is a title for it yet, but there is going to be a job where someone gets paid alot of money to identify, validate and present, and then code apply 'edge cases'. Why Ai fails most of the time. This job title fully encompases that with the consulting part and maps the job in 3 parts the same way. Super cool!",
+     "likes": 16,
+     "replies": 0
+    },
+    {
+     "t": "Without FDE or FDEs in-house, AI projects were like a free-for-all at my last job. And people were either hoarding it or trying to get attention or be the SME. It was unpleasant.",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "Probably your most useful episode to date. Thank you",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Cool episode, basically explaining what I'm doing as CDTO as a service with my clients, but what I found is that if this is only a job as a hired contractor/consultant or even part of a team member, it works sometimes not efficiently when it comes to the stage of implementing AI & automations - because of a lack of authority. That's why I found that this \"chief\" part in chief digital transformation officer is important when you are implementing some changes in a work process for a team. If you h…",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "I'm interested with your guidance for the full month. Thanks to both of you. Great content",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I'm a FDE for United Healthcare - the concern with \"auditing\" is easily addressed by flexing towards the consulting world and adopting their terminology and process flow for this. Call it \"Value Stream Mapping\" - and the value you are trying to identify is which step in the process will derive value from injecting intelligence. This is a common term that started in the materials handling world over 100y ago and is first referenced in a 1918 book called Installing Efficiency Methods by Charles E.…",
+     "likes": 6,
+     "replies": 2
+    },
+    {
+     "t": "most valuable episode yet. no lie.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "HI Greg and Varick, Thank you for this podcast. it was very informative and explained in story telling mode, which help me to understand where FDE role fit in today IT industry.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I’m in; I’m going to follow this 30‑day FDE plan all the way through. I’ve got a strong infra + AI background, and this is the first roadmap that actually feels executable. You two should turn this into a small live bootcamp; you’re already doing this in the real world, and you could build a whole FDE “farm” of people who actually ship results, not theory.",
+     "likes": 17,
+     "replies": 1
+    },
+    {
+     "t": "Great video, question for Vas/Greg. Since FDE work is so outcome/value focused, are clients asking companies like Varick to guarantee ROI in $$ before signing a statement of work? or a 'potential' promise of value is good enough to close deals?",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "This was VERY enlightening! Damn good conversation!!",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Great PODcast",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "@Greg It took you mentioning \"FDE\" 5 times as an abbreviation until your guest finally explains what it does stand for @1:23",
+     "likes": 0,
+     "replies": 2
+    },
+    {
+     "t": "You Never cease to amaze me, Greg! thank you boss! Essentially this is what I’m doing. I call myself an AI consultant lol. I have a bid out there for something I did just in this exact realm and I’m holding my breath waiting for them to respond because of the amount I’m charging. But it’s going to save this company so much time and avoid some big math errors. Thanks again for dropping the sauce.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "It was honestly great and I’ll be applying it to my startup. Thanks a ton!!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Well, yeah, I’ll continue to say it. I love you, Greg! You always bring the sauce! Interesting That I am calling myself an AI consultant essentially it’s a mini FDE lol. But seriously I have a quote out right now with a company that I just did a mini version of this for and I’m waiting for them to decide to take me on and I’m shaking in my boots while waiting. I under priced it based on all the LLM s options since it’s my first bigger job. but thanks for explaining this in detail, G & V!",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "I had read Power Behind Locked Door by Jacob Rockefeller a couple of years back and I agree with all your points! I think the book deserves more attention, personally, since it highlights exactly what you talk about. The stories are wild and it is hard to put down once you start reading.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I once met someone at a gold storage facility in the UK. We talked about privacy, decentralization, and off-grid movement. When I asked what influenced him most, he didn’t say a course or a mentor- just quietly said, “Power Behind Locked Door by Jacob Rockefeller” No context. No explanation. Just a book that opened a door I didn’t know existed.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Great interview. Very informative.",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "very good podcast on FDE role roadmap",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This was extremely valuable. Thank you!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "always appreciate what you do. that was excellent and i for one not as on the level as you and he but learning and developing skills to move forward in the AI space appreciate the information and the \"how to\" not to be told how to think but to think on an established path for growth. Thank you. Shane.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "So much been discussed and the path looks super nice and interesting.. wow loved this podcast ..!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This was brilliant. Thank you.",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "I would love a course like this!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Thanks Guys! This has made my day!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I feel like this roadmap is geared towards medium to large scale firms with major switching costs. Doing this in a small business can be condensed to less than a week in my first-hand experience.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Super Awesome, Greg and Voss you are legends",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Great episode!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This is an awesome video, lots of sauce and it has helped me clarify what I wanna do. 👍 Thank you!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I am old but this looks just like what I have been doing for the past 10 years as an MLE. The job was get the model into production no matter what, even if the data engineer did not know what they are doing make it work; and the buck stopped with me when things went down. Working with other departments was a must. Also I did not go for weak ML Ops solutions where the business had to bolt on extra infrastructure just for a stinking model - models got implemented in their infrastructure as part of…",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "Brilliant, gentlemen. Thank you for sharing.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Thank you so much for this episode. Very inspiring",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "This was incredibly informative. Thank you for this video",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Yes, interested in the training!",
+     "likes": 0,
+     "replies": 0
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "z_P3AwFPf2M",
+   "title": "This $39 Hat Sold 21,000 Times (Here’s How to Make Your Own)",
+   "channel": "Printify",
+   "published": "2026-12-05",
+   "comment_total": 27,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "print-on-demand-embroidered-hats-etsy-tiktok-printify",
+     "title": "Print-on-Demand Hats",
+     "name": "Print-on-demand embroidered hats with short witty designs, sold on Etsy and TikTok Shop"
+    }
+   ],
+   "comments": [
+    {
+     "t": "Add PUFF Print to the caps",
+     "likes": 4,
+     "replies": 2,
+     "creator_reply": "*aggressively takes notes 📝📝📝"
+    },
+    {
+     "t": "The color ways point is what I had not thought about before. I liked seeing the same hat listed in different colors on the phone screen, because it turns one design into a whole shop row. That is the kind of simple win a beginner can copy.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Unstructured Snapback Trucker Cap, with 'Take The Leap' Dtf",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Do I understand that Printify connects directly to Etsy or TikTok so that the sale is seamless from the perspective of the buyer?",
+     "likes": 1,
+     "replies": 3,
+     "creator_reply": "Yes! Direct integrations with both platforms, so when your buyer places an order, it automatically goes into Printify and to production."
+    },
+    {
+     "t": "Quick question! You mentioned that the Yupoong Classic Dad Cap is embroidery only for TikTok Shop, but available with a printed decoration method for Etsy. I currently sell embroidered versions of this cap on Etsy through Printify and have ordered a sample that arrived beautifully embroidered. Is embroidery still available for Etsy sellers, or has something recently changed? I'd love some clarification. Thank you! 😊",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Hey! Yes, embroidery is absolutely still available for Etsy! Apologies for the confusion."
+    },
+    {
+     "t": "Are there any candles or mugs that are tik tok approved as far as timing?",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Yes! We've got quite a few options for both candles and mugs for TikTok Shop. Just make sure you're browsing the TikTok approved catalog or enable the TikTok eligible filter. :)"
+    },
+    {
+     "t": "Great thanks ❤",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I am going with the dad hat and I will go with hunting or fishing.",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "fantastic niche!"
+    },
+    {
+     "t": "My niche is not so great at being text only based. Maybe I could have something funny on the back. But it really needs a graphic on the front, with a few words. So how to translate my T-shirt graphics into simpler ones for embroidery on a hat, it’s not a project I’m ready to tackle just yet. I tried taking two of my simplest designs, and doing a DTF print on the cheapest, made in-house hat, that Printful offers. I thought the hat was great and it’s super affordable! Almost half the price of what…",
+     "likes": 1,
+     "replies": 3,
+     "creator_reply": "Sounds like you're on to something and it's definitely worth trying more with hats! This could be a great thing to brainstorm with AI–not to create your designs, but give you ideas on how you could simplify them for embr…"
+    },
+    {
+     "t": "❤",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "💚"
+    },
+    {
+     "t": "I started focusing on better product research and marketing. Last month, my store generated $8,400 in revenue. Don't let early failures weigh you down. Wu need Guide?.",
+     "likes": 0,
+     "replies": 0
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zmq12ZQSGzA",
+   "title": "Stop Selling “AI Websites”, Sell THIS Instead (With PROOF)",
+   "channel": "Angelo Turri",
+   "published": "2026-08-16",
+   "comment_total": 24,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "high-ticket-ai-agency-local-service-bundle",
+     "title": "AI Agency Bundle for One Niche",
+     "name": "High-ticket recurring AI agency bundle for one local-service niche, instead of one-off AI websites"
+    }
+   ],
+   "comments": [
+    {
+     "t": "everytime i see these videos im never told how to find these clients that will actually listen and not hang up",
+     "likes": 11,
+     "replies": 4
+    },
+    {
+     "t": "Excellent Material. What system do you use for this setup. Is it your own CRM or an off the shelf system?",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "Hey Angelo, I was just wondering if you already work with a video editor. If not, I’d be stoked to collab and cook up something cool with you.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "how could i get that MIRO board?",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "How do I dm you?!",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Fill out the application in the description!"
+    },
+    {
+     "t": "Angelo, can i fo it from india? Plz reply❤",
+     "likes": 0,
+     "replies": 2
+    },
+    {
+     "t": "That’s really a great piece of content 🙌",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Can I do it Kenya (Africa) plzz also answer",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "Subscribedd!!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "High niche business",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "1:54 bro are u mad like clients pay u every month to maintain the website",
+     "likes": 1,
+     "replies": 1
+    },
+    {
+     "t": "What you're promoting is way too complicated for a beginner, too many different systems/aspects involved Just stick to one thing and get good at it. Nothing wrong with selling AI websites because it's very easy and beginner friendly",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Hey Angelo thank you for your videos just wanted to know if we can collaborate together and make some stuffs",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I have seen this Youtube Channel,and looked for the videos : I'm really amazed by the content bro! And tried to look for any email to contact you but didn't find it So , we conduct a Full Youtube Packaging done especially for you:I run the whole thing except the camera: ideation, scripting, titles and thumbnails, editing, uploading, distribution. You block a filming day, I handle the rest. I do this full-time as production lead for a founder channel shipping ~10 videos a month plus daily short-f…",
+     "likes": 0,
+     "replies": 0
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zoM_g0Ng7qc",
+   "title": "No One Teaches This, So I'm Leaking the AI Affiliate Strategy ($10,500/month)",
+   "channel": "Moe Alamawi",
+   "published": "2026-11-26",
+   "comment_total": 6,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "ai-avatar-tiktok-shop-videos-tribe-brand-ads-moealamawi",
+     "title": "AI Avatar TikTok Shop Affiliate",
+     "name": "TikTok Shop affiliate videos made from product listing images with an AI avatar, with the same videos also sold to brands as ad creatives on Tribe"
+    }
+   ],
+   "comments": [
+    {
+     "t": "Moe, brother, we only use TikTok, not Instagram or Meta. Would these products not work there either?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Hi bro, I don't know if you'll even read this, but I'm writing with a lot of hope. 🙏 I'm from Pakistan and all I have is one PC. No UK bank, no address, no one there. Things are so hard that I can't even buy your $30 paid plan. I really want to change my situation, I just don't know where to start. You've helped so many people. Can you please show me the first step? Even one reply from you would mean the world to me. ❤️",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Do you need an US TT account?",
+     "likes": 0,
+     "replies": 3,
+     "creator_reply": "You do"
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zvfY67bdms0",
+   "title": "I FINALLY Hit $15,000 per month in Reselling and This Is How I Did it",
+   "channel": "Arejay136",
+   "published": "2026-11-10",
+   "comment_total": 75,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "goodwill-bins-clothing-crosslisting-42-a-day",
+     "title": "Goodwill Bins Clothing Reselling",
+     "name": "Reselling Goodwill Bins clothing across eBay, Poshmark and Depop with a daily listing quota"
+    }
+   ],
+   "comments": [
+    {
+     "t": "\"I feel off\" after spending the day inside a warehouse with a gas leak 🤣🤣🤣🤣🤣🤣",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "thinking about it... You might be onto something there lol"
+    },
+    {
+     "t": "14:10 fr 😂 I came for the reseller content, but I stay for the editing 🤌 and humor. 😂",
+     "likes": 3,
+     "replies": 1,
+     "creator_reply": "Lets goooo!"
+    },
+    {
+     "t": "hey, brother. a good reminder to have as well is the reminder that you have friends and family that genuinely love and support you. to me at the very least, it has given me plenty of hope and relief ---- even through my most negative times. take care, God bless, and \"where the Lord guides, He provides\" indeed.",
+     "likes": 3,
+     "replies": 2,
+     "creator_reply": "Glory to the most high! Shout out my twin brother man your so right its always great to know that!"
+    },
+    {
+     "t": "The law of duality helps me put things in perspective. Yes, you can be grateful and yet dislike the process. Both things can be true. 😊 Enjoy your vlogs, thank you for sharing!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Shout out to Surf Up Finds!",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "Right!!!"
+    },
+    {
+     "t": "15k sales or profit? Some numbers would be cool along with this. Total listings, ASP, COG? Thanks for the content, appreciate the motivation it gives!",
+     "likes": 3,
+     "replies": 3,
+     "creator_reply": "Cogs are hard as most of everything I source is priced per pound or when I go online it can take some time to get to me. Average sale price is $27 bucks before fees and that can be different because shipping is added tha…"
+    },
+    {
+     "t": "AYO that trick with the polymailer is gold!! Thanks haha",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Such an uplifting video! Been watching you for a few weeks love your advice and just bringing us along is teaching me so much! Keep it up! Praying for you on your journey!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Hey bro! Love the Content I just got into reselling not to long ago and Have been loving it so much and im blessed to be able to do something like it. Its motivating to see another person who is in the position where I want to be. I pray you keep going man!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Never thought Arejay would mention Sam Sulek haha",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "First time for everything!!"
+    },
+    {
+     "t": "Dope old school Rockies jacket",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Thank you! Its my favorite in my collection!"
+    },
+    {
+     "t": "Amen and Amen👏🏿👏🏿 Many of us needed to hear this❤",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Malinois for Stella, love that name😃",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "RJ. I enjoy watching your videos. IMO it's easy to source product that will sell. There are hundreds of videos about sourcing. . . I am a \"part time\" 77 year old: I'm NOT an Old decriped 77 year old. I am currently doing $14k - $15k a year. How do I get to 10K - 15k still part time????? I am begining to feel that more money means more listing. . . it's all about taking enough picures & Listing enough items! It's all about QUANTITPY!!! CORRECT ME IF I Am WRONG?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I love seeing Stella!! Is her other part Australian Shepherd? (My other thought was Belgian Malinois, but she seems way too calm for that!). She reminds me of my grand-pup (my profile pic).",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "aww very cute! Nope its shes mixed with husky!"
+    },
+    {
+     "t": "I joined Carrie’s group!! You spoke highly of her so See ya on the inside! lol",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Lets gooo!"
+    },
+    {
+     "t": "dude! munbyn thermal printer works great!",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Sounds like you might have GAD - generalized anxiety disorder. I have it as do millions of others. Here's what I learned and what helped me immensely: don't fight anxiety. You'll be surprised how quickly it dissipates when you acknowledge it, name it, and accept the feeling.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "501XX is \"bread and butter\" at the bins?! Lol. I'm clearly at the wrong bins.",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "haha! I 100% meant the regular 501s as bread and butter!!"
+    },
+    {
+     "t": "Jadens thermal printer is really good thats what I use its on amazon",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "My Labelrange LP620 has been solid for me for 5 years straight. I believe its pretty cheap as well. Just takes generic thermal 6x4 labels",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "my wife and I had covid for 2 weeks beginning on November 2nd. I didn't have the strength to do ANYTHING!!! I also Sold Very Little while sick.",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "uhhhg hopefully yall are on the up! :("
+    },
+    {
+     "t": "Congrats on the success! Love your videos. Working hard here in Northern Colorado.",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Whoop whoop! We love noco!"
+    },
+    {
+     "t": "Do you boost your stores/items on every platform? I noticed that eBay really pushes people to boost their listings, but I'm not sure if it's actually worth me doing it",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Hi! I use a prafia printer and it always works so far (ive had it for a year ). Im from belgium so I dont know if u have access to it :)",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "What’s your nifty mark down strategy I’m trying 30% off every 30 days to clean out inventory but people tell me it should be every 60 days I’m just not sure",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I'm actually in the process of building a tool that connects to nifty and sends a pull list to apple reminders/google tasks. I ran into a similar issue when pulling orders from different platforms. I'd love to send you the beta for free if you would be down to test it. Look forward to hearing back!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Congratulations on your amazing sales. You should reduce the amount and plastic you. Thanks",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Good video!!!",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Thank you for sharing your love and trust in the Lord so honestly and openly!!!",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "glory to God! Thanks for watching!"
+    },
+    {
+     "t": "I don't understand why you guys use two AI listers. you know Nifty does listings right? is it some sort of technsports loyalty? wasn't spade berry his old company?",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Hello, after making 15k a month is there a reason why u dont do flat rate shipping with ebay policies? Like 9.99$ lighter items and 13.99$ heavier items?",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "My light items go for $6.99 and heavy items go for $9.99."
+    },
+    {
+     "t": "that happen to me , someone sprayed bear spray in the building and we had to evauate",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Random question, can you link the shelves you use in the garage? The last ones I ordered are wayyyy tinier than advertised. P.S. I hope you’re ok!",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "They are the shelving from Costco!"
+    },
+    {
+     "t": "What shelves do you use?",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "42 listings per day? Nice! What software are you using for that?",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "I list with SpadeBerry and manage with nifty!"
+    },
+    {
+     "t": "Do you boost everything on all platforms?",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "just ebay and depop"
+    },
+    {
+     "t": "❤❤❤❤",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "❤",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Poshmark sales have been increasing bc of their $0.99 shipping!!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "WiFi Rolo 👌",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "What is Spadberry?",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Its what I use to list my items onto eBay!"
+    },
+    {
+     "t": "What is your sourcing budget???",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "tbh I dont have one. I dont want my budget to hold me back on a good opportunity. But I want to make sure everything I get still has enough room for profit still!"
+    },
+    {
+     "t": "$15K huh",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "do you boost your listing on all platforms?",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Good question! I boost 8% on eBay and depop not on poshmark."
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zxvh1ZW00Y8",
+   "title": "How To Make Money On Amazon (For Beginners)",
+   "channel": "Greg Gottfried",
+   "published": "2026-08-02",
+   "comment_total": 340,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "amazon-influencer-program-product-videos",
+     "title": "Amazon Influencer Video Reviews",
+     "name": "Amazon Influencer Program: short product review videos on Amazon listings"
+    },
+    {
+     "id": "amazon-associates-youtube-review-videos",
+     "title": "YouTube Amazon Affiliate Reviews",
+     "name": "Amazon Associates affiliate income via YouTube review videos"
+    },
+    {
+     "id": "amazon-kdp-low-content-books",
+     "title": "Low-Content KDP Books",
+     "name": "Amazon KDP low and medium-content books (word searches, log books, planners)"
+    },
+    {
+     "id": "amazon-merch-on-demand",
+     "title": "Amazon Merch on Demand",
+     "name": "Amazon Merch on Demand (passive t-shirt design uploads)"
+    }
+   ],
+   "comments": [
+    {
+     "t": "I hope this video is helpful! Below are the tutorials mentioned & Table of Contents: Full Amazon Merch On Demand Tutorial: https://youtu.be/tkzTJUgqMI0 Full Amazon KDP Tutorial: https://youtu.be/dopQWKDB0lU Full Amazon Associates Tutorial: https://youtu.be/1mgoWw35_8U Full Amazon Influencer Tutorial: https://youtu.be/HRCVuVkAs48 Table of Contents: 0:00 Introduction 0:50 FREE Step-By-Step Tutorials 1:17 Why I Don't Sell Physical Products 1:38 How I Chose The Best Businesses 2:45 Amazon Merch On D…",
+     "likes": 50,
+     "replies": 7,
+     "creator": true,
+     "creator_reply": "@MyGrasslands Thank you! Always here if you have any questions I can help with"
+    },
+    {
+     "t": "There is a scripture in the Bible that says “Remember the Lord your God for He gives you the power to get wealth”. So I prayed, okay Lord show me what you mean. This video came from nowhere, hmmm, the video may be a part of answering a prayer! Thanks for making this video, thumbs up 👍",
+     "likes": 213,
+     "replies": 12,
+     "creator_reply": "Love this.. Just before recording it I asked him to help me make this video as helpful as possible to genuinely help people who need it. I appreciate your comment and it’s just made my day reading it!"
+    },
+    {
+     "t": "I wasn't planning to create anything today… then I saw this. Now I have an idea 👀",
+     "likes": 22,
+     "replies": 1,
+     "creator_reply": "That’s awesome! Those light bulb moments keep me up all night lol"
+    },
+    {
+     "t": "This channel deserves more recognition.",
+     "likes": 7,
+     "replies": 2,
+     "creator_reply": "🙌🙌"
+    },
+    {
+     "t": "thanks bro , may GOD BLESS YOU",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Thanks Greg! 😊 I spotted the UK marketplace while watching your video and realised Merch on Demand was finally open to UK creators. I’d honestly thought it was US-only. I’ve published books on KDP for the last three years, so I’ve just applied and I’m really excited to give it a go. Your video gave me the push I needed!",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "So awesome to hear that! Thank you for the comment too, and if you run into any questions just let me know!"
+    },
+    {
+     "t": "this was the first recommendation vid this morning. i never knew about all these ways to make money with amazon. thanks for the info...its a gold mine.",
+     "likes": 5,
+     "replies": 1,
+     "creator_reply": "Glad it was helpful! Thank you and if you run into any questions just let me know"
+    },
+    {
+     "t": "Hi Greg - Unless I'm misunderstanding what you're saying, I don't think it's correct that you have to be living in an English-speaking country to be able to register for an Amazon KDP account. Authors worldwide can sign up, provided they have a valid email, physical address, tax identification number (or equivalent), and a bank account that can receive payments from Amazon. The main requirement is that your country must be supported for payment and tax processing.",
+     "likes": 9,
+     "replies": 3,
+     "creator_reply": "You are absolutely correct. That was an oversight on my part!"
+    },
+    {
+     "t": "Really great Greg! Thank you!! You always bring such value 😊",
+     "likes": 8,
+     "replies": 2,
+     "creator_reply": "Thanks! Hope you've been doing well!"
+    },
+    {
+     "t": "This is so helpful! Thank you so much!",
+     "likes": 4,
+     "replies": 2,
+     "creator_reply": "Welcome! Thanks for the comment, and if you run into any questions just let me know"
+    },
+    {
+     "t": "Good job🎉🎉❤❤ hats off....",
+     "likes": 7,
+     "replies": 1,
+     "creator_reply": "Thanks!"
+    },
+    {
+     "t": "You have a pleasant delivery of the business information you are sharing. Hoping you’re capitalizing on your natural gift for teaching.",
+     "likes": 3,
+     "replies": 2,
+     "creator_reply": "Thank you! I appreciate that and as always if you run into any questions I can help with please just let me know!"
+    },
+    {
+     "t": "Brilliantly explained. Thanks",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "Much appreciated, thank you and if you run into any questions just let me know!"
+    },
+    {
+     "t": "You earned a new Sub",
+     "likes": 5,
+     "replies": 1,
+     "creator_reply": "Thank you!"
+    },
+    {
+     "t": "This deserves an Oscar... or at least a million likes.",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "🙌🙌"
+    },
+    {
+     "t": "Even though I knew a little about these, you explained them well. I understand better. 😊 I’ll check out your other videos because I need to figure out the how to get approved. 😅",
+     "likes": 7,
+     "replies": 1,
+     "creator_reply": "Thanks for the comment, and glad I could help clarify. If you run into any questions just let me know!"
+    },
+    {
+     "t": "Thank you, Greg. You've opened up a whole new box of ideas for so many beginners like me. Many of us are in urgent need of a source of income, and this is a Godsend. I have chosen the business I would like to try out and will definitely be watching the relevant video.",
+     "likes": 2,
+     "replies": 1
+    },
+    {
+     "t": "I'm new here, and your video is so clear and helpful that I would like to try it out.",
+     "likes": 8,
+     "replies": 1
+    },
+    {
+     "t": "Always enjoy it",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "Thank you, I appreciate the comment. If you ever run into any questions just let me know"
+    },
+    {
+     "t": "I want to sell on Amazon but have no idea should I start with Apparel or home decor? \\",
+     "likes": 10,
+     "replies": 1
+    },
+    {
+     "t": "This video is great! I feel like im well informed! I really want to make some extra money and for the last three days I've been searching. I just got done with a webinar for Amazon Arbitrage. I almost signed up.. im so glad i didn't. Thank you for your teaching 🙏 This might be the knowledge that i need.",
+     "likes": 2,
+     "replies": 3,
+     "creator_reply": "Perfect timing! Arbitrage did not work well for me...Too much hands-on work compared to these passive methods. Thank you for the comment, and if you run into any questions just let me know!"
+    },
+    {
+     "t": "Incredible video man, inspiring younger generation thank you 🙏",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thank you and if you run into any questions just let me know!"
+    },
+    {
+     "t": "I just watched this first video. I’m looking forward to viewing more of your videos as I am a retired, senior citizen on a fixed income. I’m looking to supplement my income and this looks great.",
+     "likes": 4,
+     "replies": 0
+    },
+    {
+     "t": "Greetings from South Africa🇿🇦. Thank you for sharing",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "Thank you!"
+    },
+    {
+     "t": "More helpful idea 💎💛. Tnq.",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "Thank you!"
+    },
+    {
+     "t": "Fantastic content as always.",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thank you! If you run into any questions just let me know"
+    },
+    {
+     "t": "This deserves way more views.",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "Seriously this was one of the best videos I’ve seen yet. I’ve taken a lot away from this and very helpful information, thank you.",
+     "likes": 5,
+     "replies": 0
+    },
+    {
+     "t": "Amazing bro",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "🙌"
+    },
+    {
+     "t": "Thx for all of the info and hard work!!👍🙏",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thank you and if you run into any questions just let me know!"
+    },
+    {
+     "t": "This guy is good !",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "Thanks for the comment! Love your channel by the way. Never been to Jackson Hole...yet. I did walking tour videos on another channel and they performed well. Your pub video made me think of that. Awesome stuff!"
+    },
+    {
+     "t": "GREAT content for the price! So nice to see good content and you are not trying to get me to sign up for your course or buy your e-book. Thank you.",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "I appreciate that! I’ve always hated the pitch to buy the $997 course to get the actual info!"
+    },
+    {
+     "t": "I watched your video. This is Gold! Thank you so much for all the info and tips you are giving us!",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Welcome! And thank you, if you run into any questions just let me know"
+    },
+    {
+     "t": "Hi there! I'm from Canada and was just wondering if all the information you provide in your YouTube videos apply to Canadians as well. I really appreciate the information you provide in your videos!!",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "Yes it does 👍👍"
+    },
+    {
+     "t": "Thank you for this video🙏❤️ I will follow and use it for books",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thank you and if you run into any questions just let me know!"
+    },
+    {
+     "t": "I just start Amazon influence and i love how you explained everything , i will try to do all 4 to see if i can make some money since i am stay home mom 😊",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Great opportunities for SAHM's! As always, if you run into any questions just let me know"
+    },
+    {
+     "t": "Thanks for the video, really helpfull... couple of questions should I create differen emails if I want to sign up for each one> would Amazon place any ban? I have an FBA account. thanks",
+     "likes": 2,
+     "replies": 2,
+     "creator_reply": "Great question. You can use the same email address for all of them. Personal preference if you’d like to use separate emails 👍👍"
+    },
+    {
+     "t": "I have an e-book design program and my intention was to do KDP. I will watch your video on that business model",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "Brilliant, yes that sounds like the right fit 👍👍"
+    },
+    {
+     "t": "you are opening doors for many people great stuff!!",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "This is great Greg. I am starting this week and will let you know how it goes. I know you said you have to live in an English-speaking country. If we live in Thailand part time throughout the year, can we still run our business on the months we are there even if it is not an English-speaking country?",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "Absolutely! I don’t forsee any issue with that. I think it’s just for tax purposes but I imagine you’re paying US taxes on the whole year income anyways 👍👍"
+    },
+    {
+     "t": "Thank God i found you❤",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thank you and if you run into any questions just let me know!"
+    },
+    {
+     "t": "Thank you so much sir.",
+     "likes": 3,
+     "replies": 1,
+     "creator_reply": "Glad to help If you run into any questions just let me know 👍"
+    },
+    {
+     "t": "Thanks so much for your videos! They’re incredibly helpful! How long does Amazon keep your listings up (I.e. for pod shirts)? If it doesn’t sell well, is it taken down? And when you get a sale on a product, do you get notified? Thanks!!",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Great question! Shirts stay up forever, unless there is an 18 month period of no sales, then that listing is removed. Books stay up forever no matter of sales activity 👍👍"
+    },
+    {
+     "t": "I have to now post my 3 videos to get approved on onsite. Any videos on getting approved and picking my 3 products.",
+     "likes": 4,
+     "replies": 2,
+     "creator_reply": "I’ll make a video for you, but essentially pick ‘easy’ products you know well and use often so it’s natural to talk about why you like them. Avoid any safety or medical claims like ‘non-toxic’ or ‘dishwasher safe’. Also…"
+    },
+    {
+     "t": "Greg, I truly enjoy all you shared and you are a kind person. I also subscribe and will share your video. I look forward to earn more from you😊💯👏🏾God richly bless you.",
+     "likes": 3,
+     "replies": 1,
+     "creator_reply": "Thank you and if you run into any questions just let me know!"
+    },
+    {
+     "t": "Hi! 👋🏼 I love your Amazon Influencer videos, the info is super clear and precise, thank you. I have a question about my situation: I'd really love to get started, but I live in France and speak French. Is there any way for me to join the program to do ON-SITE content (since I'm not really interested in the Storefront part)? Thanks in advance!",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Hey thanks and great question! Yes, you can join the Amazon Influencer France program instead of the United States program, and then you can follow the same strategy but with French speaking videos. This video will help…"
+    },
+    {
+     "t": "This was exactly what I was looking for.",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "Another reason to stay up past bedtime.",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "😂"
+    },
+    {
+     "t": "Useful information 🎉🎉 thanks Greg",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Greg can you give me a one to one class on how to actually implement what you shared? Tell me how much it will cost.",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Hey thanks for asking. I’ve actually started creating the full lessons that I’d share with you one-on-one here in the YouTube tutorials. If you check the links in the video description, they will be everything we’d discu…"
+    },
+    {
+     "t": "In your full videos for these business models do you cover how you get paid how you get money in your account are you considered an independent contractor what about the taxes.",
+     "likes": 3,
+     "replies": 1,
+     "creator_reply": "Great question! Yes, I do briefly, but I have a couple specific videos on the channel that go over just this part. In short, we are paid as an independent contractor, and we can receive our payments in the form of Amazon…"
+    },
+    {
+     "t": "Hi Greg! It is so uplifting to see a person who can create a truly helpful, quick and to the point guidance. Seriously, I think it might the first time ever ,among all the videos, I see someone who really explains methods/how to's clearly without too much talking and not saying anything... Your style and approach is absolutely awesome and super motivating as well. Thank you. I really appreciate your efforts to help others. Love and peace to your way.",
+     "likes": 4,
+     "replies": 2,
+     "creator_reply": "Thank you 🙏 It means a lot to hear that, so I appreciate you taking the time to write it. As always, if you run into any questions just let me know!"
+    },
+    {
+     "t": "great info",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "Thanks! If you run into any questions just let me know 👍"
+    },
+    {
+     "t": "Enjoyed the video and plan to follow up on these recommendations. I will, however, enlist help from a relative and friend with better computer skills than me. Am I to understand that I am required to sign up as an Amazon seller to be able to use these? Thanks",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Excellent! Yes we sign up to Amazon for each of these, but be sure you sign up to the correct Amazon account type. Not to be confused with the Amazon seller central account for $39/mo. All of these are free and require s…"
+    },
+    {
+     "t": "Thank for the training it is very clear how to move forward",
+     "likes": 4,
+     "replies": 0
+    },
+    {
+     "t": "Your explanation is well made I learned a lot from it.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Don’t you think you’d run out of things to review if you focus on ones with low influencer videos? Do you think you need to have a lot of review videos on your storefront to get free things sent to you from creator connections so you should just make any review videos to start to get a lot on your page?",
+     "likes": 3,
+     "replies": 1,
+     "creator_reply": "I personally don’t think you need a ton of videos to make good income. I personally had only 25-30 videos uploaded total when hitting the $1400 month. I think making few videos for good products is far better than making…"
+    },
+    {
+     "t": "Brilliant thank you sir.! In a extremely difficult time in my life , BELIVE from this point forward you changed my LIFE. this is the first video that I've watched by you. So completely foreign intro into this, all just based upon me. Having an idea? Hey, what do these people do for Amazon to create stuff? Wow halfway through the video only halfway 🎉😮😊😊😊😊😊😊😊",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Thank you!!",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Welcome! If you run into any questions just let me know"
+    },
+    {
+     "t": "Thanks for sharing",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thank you for the comment"
+    },
+    {
+     "t": "Certified masterpiece.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "How much of the profits do we the creator get to keep from selling tees can we also sell journals and planners and other items? If we do the Merch on Demand with Amazon do we have to get a business license, permit, file and register? Same questions for Amazon KDP",
+     "likes": 1,
+     "replies": 3,
+     "creator_reply": "Great questions. It’s generally a couple dollars per sale that we get as profit. Given Amazon is doing everything for us, that’s fair in my opinion. Merch on Demand will be just for apparel, and you’ll have to join KDP a…"
+    },
+    {
+     "t": "Is it worth publishing puzzle books on kindle or on any of the other options available other than paper?",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "For puzzle books, I haven’t had much success other than paperback books 👍👍"
+    },
+    {
+     "t": "You are the goat 🐐 🙌sir!!! Thank you!!!",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "Are you using specific programs that cost something or just internet searches to create the consumable books? I’m sure if I missed it somewhere.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "thank you for this. It is super helpful",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Can t stop recommending this.",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "What program do you use for designing your t shirts?",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "I personally use Placeit because their designs are copyright-free so we can sell them on Amazon. More on that here: https://youtu.be/tkzTJUgqMI0"
+    },
+    {
+     "t": "Greg, i just have a question. If my real name is Nicole Cabillo but I used Nicole Suela for signing up in kdp and other amazon business, is it okay? I mean, as long as for kdp legal/payment info I would use my real name, Nicole Cabillo? And can that be changed later because I'm wanting to change my surname later and use my mother's?",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "Hey Nicole, that's actually a great question but I don't have personal experience with this so I don't want to give you my word on it without being sure. I don't think it will be an issue, but I'd still do some research…"
+    },
+    {
+     "t": "May Allah accept your good needs Its helpful ❤",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Nice one",
+     "likes": 4,
+     "replies": 0
+    },
+    {
+     "t": "If I want to build my own brand, shoild I start with amazon or shopify?",
+     "likes": 0,
+     "replies": 1
+    },
+    {
+     "t": "Very good",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Thanks!"
+    },
+    {
+     "t": "Just listened to the whole video and created everything(Subscribed too❤) , waiting for approvals for the virtual account as I am not US person. But for the influencer one, active in the sense we need to have posts and followers? because my other account was rejected may be because it doesn't have any posts and followers😆. Is that it? Can I try with my other public account which is active , have posts and have followers? Is there a limit?",
+     "likes": 1,
+     "replies": 2,
+     "creator_reply": "Nice! I’m working on a video to clear this up a bit more actually, but for the social media account for influencer they are looking for you to be actively posting on it and the posts get engagement (that can be views, li…"
+    },
+    {
+     "t": "We really appreciate this video",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Amazing",
+     "likes": 7,
+     "replies": 0
+    },
+    {
+     "t": "thank you..",
+     "likes": 4,
+     "replies": 1,
+     "creator_reply": "Welcome! If you run into any questions just let me know"
+    },
+    {
+     "t": "Instant like from me.",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Can I use those Amazon videos place them in YouTube to earn commissions",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Yes you can 👍👍"
+    },
+    {
+     "t": "Is KDP selling for e books or physical books?",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Great question. You can do both with KDP 👍👍"
+    }
+   ],
+   "comments_off": false
+  },
+  {
+   "video": "zzq28-h0AP4",
+   "title": "I Copied This Affiliate Marketing Setup and Got My First Sale",
+   "channel": "London Leffler",
+   "published": "2026-07-10",
+   "comment_total": 60,
+   "recheck": false,
+   "gigs": [
+    {
+     "id": "affiliate-first-commission-setup-london",
+     "title": "Affiliate Marketing Setup",
+     "name": "An affiliate marketing setup that promotes someone else's product, from first commission upward"
+    }
+   ],
+   "comments": [
+    {
+     "t": "London, I am genuinely so grateful for the content you put out. Every video is so filled with 100% achievable, tangible, realistic steps and comprehensive advice. I normally never comment on videos, but this kind of content heralds the appreciation. Thank you so much for these valuable gems!",
+     "likes": 12,
+     "replies": 1,
+     "creator_reply": "Thank you! Means a lot hearing that."
+    },
+    {
+     "t": "Awesome video…crushed it, again!",
+     "likes": 2,
+     "replies": 1,
+     "creator_reply": "🙌"
+    },
+    {
+     "t": "The King is back",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "The old videos were good. I miss those live results with practical, hands-on explanations for everything.",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "I have a couple of those in the works"
+    },
+    {
+     "t": "Thanks!",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "Guys working as a appointment setter or Sales Development is actually not a bad idea. I know we see these guys starting businesses from 0 but they have money and time to follow through",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "A banger every fucking time",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "I personally do want to see your meta campaigns structure in the next video, keep up💪🏻",
+     "likes": 1,
+     "replies": 1,
+     "creator_reply": "Noted!"
+    },
+    {
+     "t": "Yooo !! Now I think I can make some huge amount of Money ❤",
+     "likes": 3,
+     "replies": 0
+    },
+    {
+     "t": "Bro, please do another series on hitting $1k in e-commerce sales using only Meta ads, free ad creation, and Gumroad instead of a landing page. That would be legendary and Helpful! Love from India! ❤❤",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "very helpful tutorial",
+     "likes": 2,
+     "replies": 0
+    },
+    {
+     "t": "wow thanks London. The word \"bridge page\" made me curious, I made a question in my mind, for a IG page that I have should I sell directly on it or create a bridge page. then I told AI my theory and after some talk, I got the idea that it depends both on tracking also how much info needed to buy. Then I asled AI has any books, etc talked about it , and it said yes. Eugene Schwartz. Thank you so much London. Wish all the best",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "I like the video first and watched it later. Thanks a lot champ.",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Glad you liked it!"
+    },
+    {
+     "t": "Nice video",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Love it. Keep doing more of these!",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Great breakdown",
+     "likes": 0,
+     "replies": 2,
+     "creator_reply": "Thanks!"
+    },
+    {
+     "t": "Excellent content and information. Learned a lot.",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Glad to hear it!"
+    },
+    {
+     "t": "Affiliate marketing saves the hassle of product selection and supply chain management, but commission transparency is crucial.",
+     "likes": 0,
+     "replies": 2,
+     "creator_reply": "100%"
+    },
+    {
+     "t": "Please make video on them how to sell ebook in usa full course without investment 😊",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "what percent commision you get on avarage?",
+     "likes": 0,
+     "replies": 2,
+     "creator_reply": "Depends on the product. Normally 60-80%"
+    },
+    {
+     "t": "Great videos man. Please, Is your gift card still available? How do I go about getting it.",
+     "likes": 0,
+     "replies": 3,
+     "creator_reply": "The codes are in the video somewhere"
+    },
+    {
+     "t": "London! The Meta Ad Campaign was of sales or Traffic because we cant Put a pixel please reply this to me?",
+     "likes": 0,
+     "replies": 2,
+     "creator_reply": "I use both. But sales is most optimal for long run"
+    },
+    {
+     "t": "Ayyy",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "So londo, you’re not optimizing per purchase 😮? Can you please explain why, I’m very impressed and curious about it",
+     "likes": 0,
+     "replies": 3,
+     "creator_reply": "I optimize for purchase once I have enough data"
+    },
+    {
+     "t": "Please make a daily video please",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Bro can we use pinterest ad for same this product ❤🤔🤔",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Of course"
+    },
+    {
+     "t": "If you sell women's products you will always make money. How much depends on your effort",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Can you work on glitchy",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "toyota civic",
+     "likes": 1,
+     "replies": 0
+    },
+    {
+     "t": "Facebook ads pls 22:57",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Two weeks later, this buyer applied for a refund.",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Maybe, but probably not."
+    },
+    {
+     "t": "NO Way Bro your content is so realistic filled with so much knowledge its a gem bro and apart from that i am sending you an email make sure to check it out!",
+     "likes": 0,
+     "replies": 0
+    },
+    {
+     "t": "Thanks!",
+     "likes": 0,
+     "replies": 1,
+     "creator_reply": "Wow, thank you!"
+    }
+   ],
+   "comments_off": false
+  }
+ ],
+ "backlog_left": 0,
+ "unavailable": [
+  {
+   "video": "1CJ2s80xr1w",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "high-ticket-niche-micro-directory-jesse",
+     "title": "High-Ticket Niche Directory"
+    }
+   ]
+  },
+  {
+   "video": "7ON5PlQg3Vs",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-50-second-cities-microsite-rollout-cloudflare-api",
+     "title": "Trade Microsites in 50 Cities"
+    }
+   ]
+  },
+  {
+   "video": "7V6CHxpRG-M",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-organic-only-rank-rent-microsites-no-map-pack",
+     "title": "Organic Rank-and-Rent Microsites"
+    }
+   ]
+  },
+  {
+   "video": "9c-ny1DayPk",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jcb-rank-and-rent-microsite-lead-rental-to-hungry-contractors",
+     "title": "Renting Lead-Gen Microsites"
+    }
+   ]
+  },
+  {
+   "video": "9l1NyuZjl4w",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "microsites-citation-stacking-jesse",
+     "title": "Microsites With Citation Stacking"
+    }
+   ]
+  },
+  {
+   "video": "AEMcS82vjJs",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "rank-and-rent-local-microsites-light-serp-profile-stacking",
+     "title": "Rank-and-Rent Service Microsites"
+    }
+   ]
+  },
+  {
+   "video": "DpvPBB0As6k",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "town-data-guide-microsites-jesse",
+     "title": "Town-Data Guide Microsites"
+    }
+   ]
+  },
+  {
+   "video": "DzphMeAUJuo",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "google-maps-scraped-lead-gen-directory-featured-listings",
+     "title": "Local Lead-Gen Directory"
+    }
+   ]
+  },
+  {
+   "video": "FRqsgHoTLx4",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-upwork-ai-seo-small-gigs-to-whale-clients",
+     "title": "Upwork AI and SEO Freelancing"
+    },
+    {
+     "id": "jc-49-month-ai-website-subscription-no-upfront",
+     "title": "$49/Month Contractor Websites"
+    }
+   ]
+  },
+  {
+   "video": "KaJnoYdJo7U",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "local-seo-microsite-rank-rent-ai-blueprint",
+     "title": "Local SEO Rank-and-Rent Sites"
+    }
+   ]
+  },
+  {
+   "video": "LcG0cmoaNWc",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-sub-niche-microsite-live-build-claude-chatgpt",
+     "title": "Sub-Niche Lead Microsite"
+    }
+   ]
+  },
+  {
+   "video": "Ps6oidygAGU",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "ai-built-flat-html-contractor-websites-from-top-company-designs",
+     "title": "AI-Built Contractor Websites"
+    }
+   ]
+  },
+  {
+   "video": "RoJqgIAPBJQ",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "claude-code-local-business-website-agency",
+     "title": "Free Websites With Maintenance Fees"
+    }
+   ]
+  },
+  {
+   "video": "TS8ReRdSkAo",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-statewide-micro-directory-featured-slots-outreach",
+     "title": "Statewide AI Micro Directory"
+    }
+   ]
+  },
+  {
+   "video": "XGVGsqpF11U",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-10-dollar-microsite-stack-page-one-free-leads",
+     "title": "$10 Microsite Stacks"
+    }
+   ]
+  },
+  {
+   "video": "XvCvKawtJAk",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jcb-wordpress-microsite-claude-code-competitor-recon-build",
+     "title": "WordPress Lead Microsite With Claude Code"
+    }
+   ]
+  },
+  {
+   "video": "Y6fpMvp11rs",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-three-layer-microsite-claude-vision-lead-pricing",
+     "title": "Lead-Gen Microsite With Claude Code"
+    }
+   ]
+  },
+  {
+   "video": "YbSIMRQRwmw",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "ai-website-rebuild-local-seo-retainer-contractors",
+     "title": "Contractor Websites and Local SEO"
+    },
+    {
+     "id": "best-of-state-directory-badge-backlink-outreach",
+     "title": "\"Best Of\" State Trade Directory"
+    },
+    {
+     "id": "ai-microsites-ai-phone-answering-high-ticket-home-services",
+     "title": "AI Microsites for High-Ticket Home Services"
+    }
+   ]
+  },
+  {
+   "video": "ZlKkgqW7J1o",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-spam-update-resistant-rank-rent-microsites",
+     "title": "Durable Rank-and-Rent Microsites"
+    }
+   ]
+  },
+  {
+   "video": "ZoflelACG4Q",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jc-seven-leased-microsites-site-bundles-contractors",
+     "title": "Leasing Microsite Bundles"
+    }
+   ]
+  },
+  {
+   "video": "cMiwKRt4yDY",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jcb-layered-cake-subniche-suburb-microsite-grid",
+     "title": "Suburb-by-Suburb Microsite Grid"
+    }
+   ]
+  },
+  {
+   "video": "hjeX4RCC7iM",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "single-service-city-microsite-lead-sales-four-payment-models",
+     "title": "Lead-Gen Microsites, Four Ways to Earn"
+    }
+   ]
+  },
+  {
+   "video": "lufC3QVDy-g",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "lead-microsites-to-contractor-agency-jesse",
+     "title": "Lead Microsites Plus Agency Work"
+    }
+   ]
+  },
+  {
+   "video": "mTjJuw5fcOo",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "jcb-claude-code-sftp-local-business-websites-and-gbp",
+     "title": "Local Websites With Claude Code"
+    }
+   ]
+  },
+  {
+   "video": "mliyNXNFwpk",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "standalone-service-city-lead-microsites-at-99-month",
+     "title": "Lead Microsites Rented to Contractors"
+    }
+   ]
+  },
+  {
+   "video": "moS5SjJFkt4",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "ai-microsite-empire-industry-domination",
+     "title": "Hundreds of Rank-and-Rent Microsites"
+    }
+   ]
+  },
+  {
+   "video": "n0MPc1M7cpU",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "local-seo-micro-sites-ai",
+     "title": "Tiny Local SEO Websites"
+    }
+   ]
+  },
+  {
+   "video": "yXCuhlWvJfY",
+   "reason": "private or deleted",
+   "gigs": [
+    {
+     "id": "local-seo-fix-up-service-jesse",
+     "title": "Local SEO Fix-Up Service"
+    }
+   ]
+  }
+ ],
+ "title_changes": [
+  {
+   "video": "2JWdtiWgvbI",
+   "gig": "etsy-print-on-demand-trending-categories-live-research",
+   "old": "What's ACTUALLY Selling on Etsy Right Now? (I Did the Research)",
+   "new": "What’s ACTUALLY Selling on Etsy Right Now? (I Did the Research)"
+  },
+  {
+   "video": "5bs2VGWeA-4",
+   "gig": "solo-dev-micro-saas-while-employed",
+   "old": "The SOLO Dev's Guide to Building a Profitable SaaS While Working 9-5",
+   "new": "The SOLO Dev’s Guide to Building a Profitable SaaS While Working 9-5"
+  },
+  {
+   "video": "5oqiL7qJn7c",
+   "gig": "faceless-bible-story-youtube-automation",
+   "old": "How to Make Money Online Using The Bible - Without Guilt",
+   "new": "How to Make Money Online Using The Bible — Without Guilt"
+  },
+  {
+   "video": "6Ter9q3NsfE",
+   "gig": "low-ticket-pdf-trend-research-solo-ads",
+   "old": "I Made $700,000 Selling Simple PDFs (Seriously, It's Not Hard)",
+   "new": "I Made $700,000 Selling Simple PDFs (Seriously, It’s Not Hard)"
+  },
+  {
+   "video": "7vBeRqLSdgE",
+   "gig": "expertise-courses-sold-through-jv-partners-espino-koerner",
+   "old": "He Makes $63K/Month With a Team of AI Bots",
+   "new": "28 Years Making Money Online. Nothing Beats Grokbot."
+  },
+  {
+   "video": "83ldaKrJGZg",
+   "gig": "pay-per-lead-agency-five-ones-roadmap",
+   "old": "Everything I'd Do to Build a $350K/Month Agency Again",
+   "new": "Everything I’d Do to Build a $350K/Month Agency Again"
+  },
+  {
+   "video": "8PbATTKpbBw",
+   "gig": "amazon-fba-wholesale-cold-outreach-30-day-challenge",
+   "old": "I Tried Amazon FBA For 30 Days to Prove It's Not Dead",
+   "new": "I Tried Amazon FBA For 30 Days to Prove It’s Not Dead"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "claude-drafted-romance-novels-kdp-pen-names",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "teach-people-to-get-into-your-job-coaching-course",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "printable-paper-escape-room-pdfs-etsy",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "personalized-childrens-storybook-kid-is-hero",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "niche-notion-templates-for-one-type-of-person",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "teachers-pay-teachers-worksheet-packs-claude",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "9ps341A2QAg",
+   "gig": "claude-code-local-websites-49-monthly",
+   "old": "9 High Paying Claude AI Side Hustles You Can Start At Night",
+   "new": "9 HIGH PAYING Claude AI Side Hustles You Can Start At Night"
+  },
+  {
+   "video": "DlouOR3iwLE",
+   "gig": "ten-remote-jobs-for-over-50",
+   "old": "Work From Home Jobs for 50+ - No Age Limits, Real Money",
+   "new": "Work From Home Jobs for 50+ – No Age Limits, Real Money"
+  },
+  {
+   "video": "IlAbicMXo1I",
+   "gig": "shopify-ai-automated-dropshipping-mcp-adlibrary",
+   "old": "$4.1M Shopify AI Dropshipping Automation With Claude & ChatGPT (Just Copy Me)",
+   "new": "$4.1M Shopify Ai Dropshipping Automation With Claude & Chatgpt (Just Copy Me)"
+  },
+  {
+   "video": "LzITZpSG54k",
+   "gig": "gohighlevel-lead-system-not-website-positioning",
+   "old": "How to Make $300-$500/Month Selling AI Websites to Local Businesses (GoHighLevel 2026)",
+   "new": "How to Make $300–$500/Month Selling AI Websites to Local Businesses (GoHighLevel 2026)"
+  },
+  {
+   "video": "NeWeUJ87s9E",
+   "gig": "gohighlevel-bundled-content-voice-offer",
+   "old": "GoHighLevel WIPED OUT $497/Month Voice AI Tools (Agencies Didn't See This Coming)",
+   "new": "GoHighLevel WIPED OUT $497/Month Voice AI Tools (Agencies Didn’t See This Coming)"
+  },
+  {
+   "video": "PBS73aETisw",
+   "gig": "gohighlevel-ai-upgrade-local-business-maps",
+   "old": "build Once, Sell Forever → Charge $299/mo Per Client",
+   "new": "Build Once, Sell Forever → Charge $299/mo Per Client"
+  },
+  {
+   "video": "Rl3fOs63qRk",
+   "gig": "youtube-offer-first-lead-generation-coaching",
+   "old": "If I Had 0 Subscribers, Here's How I'd Make $1M in 12 Months",
+   "new": "If I Had 0 Subscribers, Here’s How I’d Make $1M in 12 Months"
+  },
+  {
+   "video": "Vzj1JbG4_D0",
+   "gig": "ai-voice-assistant-real-estate-zillow-loom-pitch",
+   "old": "If I Had to Start Over in 2026, This Is the AI Side Hustle I'd Choose",
+   "new": "If I Had to Start Over in 2026, This Is the AI Side Hustle I’d Choose"
+  },
+  {
+   "video": "bW8K4G1uvnA",
+   "gig": "claude-design-print-on-demand-storefront",
+   "old": "The NEW Claude AI Side Hustle Nobody's Talking About",
+   "new": "The NEW Claude AI Side Hustle Nobody’s Talking About"
+  },
+  {
+   "video": "beBRtz_VSGU",
+   "gig": "claude-higgsfield-ebook-facebook-ads-library-research",
+   "old": "How I'd Make Money with Claude AI in 2026 (If I Had to Start Over)",
+   "new": "How I’d Make Money with Claude AI in 2026 (If I Had to Start Over)"
+  },
+  {
+   "video": "btaHofImbYU",
+   "gig": "bootstrapped-feminine-hygiene-soap-brand",
+   "old": "She Started With $67... Now Her Soap Company Makes $20 Million/Year | Jhalesa Seymour",
+   "new": "She Started With $67… Now Her Soap Company Makes $20 Million/Year | Jhalesa Seymour"
+  },
+  {
+   "video": "d5xEGLrf3IM",
+   "gig": "ai-model-training-data-labeling-platforms",
+   "old": "I Tested Handshake AI's $75/hr Remote Job For a Week — Here's How Much I Actually Made",
+   "new": "I Tested Handshake AI’s $75/hr Remote Job For a Week — Here’s How Much I Actually Made"
+  },
+  {
+   "video": "eVldld15cXo",
+   "gig": "niche-software-tool-build-and-exit",
+   "old": "I Just Sold a Niche Software Tool for $2.7 Million...Here's How",
+   "new": "I Just Sold a Niche Software Tool for $2.7 Million…Here’s How"
+  },
+  {
+   "video": "hUTkB6UQRLQ",
+   "gig": "kdp-micro-niche-coloring-book-blending",
+   "old": "5 TINY but Profitable KDP Niches I'd Start Selling Right Now",
+   "new": "5 TINY but Profitable KDP Niches I’d Start Selling Right Now"
+  },
+  {
+   "video": "j4w_vSv7cmA",
+   "gig": "kdp-book-launch-outside-traffic-no-amazon-ads",
+   "old": "How I'd Launch a KDP Book in 2026 (Without Amazon Ads)",
+   "new": "How I’d Launch a KDP Book in 2026 (Without Amazon Ads)"
+  },
+  {
+   "video": "lBbNm9BqpC4",
+   "gig": "native-ads-specialist-coaches",
+   "old": "this stupid simple way of running ads made us $50,144 in 7 days",
+   "new": "This Stupid Simple Way Of Running Ads Made Us $50,144 In 7 Days"
+  },
+  {
+   "video": "nglqTHwuZ-8",
+   "gig": "ai-marketplace-arbitrage-flip-bot",
+   "old": "GPT-6 Astra: How I'd Make Money With It",
+   "new": "GPT-6 Astra: How I’d Make Money With It"
+  },
+  {
+   "video": "o-dR95FNbLM",
+   "gig": "print-on-demand-decode-flip-design-method",
+   "old": "I've Designed 10,000+ T-Shirts, Here's What Actually Sells",
+   "new": "I’ve Designed 10,000+ T-Shirts, Here’s What Actually Sells"
+  },
+  {
+   "video": "qcPYkXt9cyg",
+   "gig": "ai-agent-background-music-youtube-looping-scenes-wholesaleted",
+   "old": "The Lazy AI Videos Making People RICH",
+   "new": "Lazy AI Videos Making People RICH"
+  },
+  {
+   "video": "r47Q4Cfit5s",
+   "gig": "saas-zero-to-1000-users-discovery-first",
+   "old": "If I Started a SaaS in 2026, I'd Do This (0 to 1,000+ Users)",
+   "new": "If I Started a SaaS in 2026, I’d Do This (0 to 1,000+ Users)"
+  },
+  {
+   "video": "ufNh8TaxqnE",
+   "gig": "one-person-kdp-ebook-business-claude-portfolio",
+   "old": "How I’d Start a Six Figure One-Person Business With Claude AI In 2026",
+   "new": "How I’d Start A Six Figure One-Person Business With Claude AI In 2026"
+  },
+  {
+   "video": "wnzBbsmsQNk",
+   "gig": "custom-ai-pet-portraits-etsy",
+   "old": "I Asked Claude to Make me As Much Money as Possible",
+   "new": "I Asked Claude to Make me As Much Money As Possible"
+  },
+  {
+   "video": "xDXVozOg-Kk",
+   "gig": "productized-ai-agent-agency-linkedin-content",
+   "old": "She Made $1.2M Selling AI Agents (EXACT 4-Step Framework)",
+   "new": "She Made $1.2M Selling AI Agents  (EXACT 4-Step Framework)"
+  },
+  {
+   "video": "zmq12ZQSGzA",
+   "gig": "high-ticket-ai-agency-local-service-bundle",
+   "old": "Stop Selling \"AI Websites\", Sell THIS Instead (With PROOF)",
+   "new": "Stop Selling “AI Websites”, Sell THIS Instead (With PROOF)"
+  }
+ ]
+}
