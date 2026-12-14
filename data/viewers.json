@@ -1,5 +1,5 @@
 {
- "about": "What Viewers Say: our summaries of the YouTube comments under each source video, keyed by video ID. status: summarized | few | off. date: year-month the comments were read. gigs: optional gig-specific lines (list videos) that replace text for that gig. Written by the weekly 'Viewer comments' run; see Production Process doc. No usernames, quotes or counts (YouTube API rules).",
+ "about": "What Viewers Say: our summaries of the YouTube comments under each source video, keyed by video ID. status: summarized | few | off. date: year-month the comments were read. gigs: optional gig-specific lines (list videos) that replace text for that gig. Written by the weekly 'Viewer comments' run; see Production Process doc. No usernames, quotes or counts (YouTube API rules). callout (Dec 14, 2026): optional list of what viewers call out, for Side Hustle Truth story-finding (not shown on the site): sales_pitch (the video is an ad or pitch for the creator's course, app, software or community), numbers (viewers doubt the income claims), scam (viewers call it a scam), misleading (clickbait or the title doesn't match the video). Our judgment from reading the comments; no counts.",
  "videos": {
   "-8BmzwwZhUk": {
    "status": "summarized",
@@ -9,7 +9,10 @@
   "-94x6DCNgjg": {
    "status": "summarized",
    "date": "2026-12",
-   "text": "Viewers ask what the video leaves out: whether the figures are revenue or profit, what marketing cost, and how big the audience was before launch; the creator's replies say her figures are revenue and her sales come from YouTube. Several who made ebooks or templates report no sales for months or years, one says it only works once you already have an audience, and another wants sales tax explained. Some call it a course-selling channel."
+   "text": "Viewers ask what the video leaves out: whether the figures are revenue or profit, what marketing cost, and how big the audience was before launch; the creator's replies say her figures are revenue and her sales come from YouTube. Several who made ebooks or templates report no sales for months or years, one says it only works once you already have an audience, and another wants sales tax explained. Some call it a course-selling channel.",
+   "callout": [
+    "sales_pitch"
+   ]
   },
   "-pp851qDmOY": {
    "status": "summarized",
@@ -62,7 +65,10 @@
    "text": "The most-liked comment says these tutorials spend most of the time making the work and only a moment on finding someone to pay for it, and jokes that the best-paying side hustle might be teaching AI side hustles. Viewers also ask how many paid credits the results really took, point out that you need a paid plan to start, and wonder why a business wouldn't just use the same tools itself. The video comes from the AI tool company it promotes, and some viewers call it an ad.",
    "gigs": {
     "ai-ugc-and-product-ads-for-online-sellers": "A well-liked comment doubts that online stores will pay outsiders for AI UGC, since their marketers already know how to use these tools, and others say good AI UGC burns through a lot of paid credits. Viewers also ask what one finished 30-second ad actually costs to make."
-   }
+   },
+   "callout": [
+    "sales_pitch"
+   ]
   },
   "21flGkcZO3A": {
    "status": "summarized",
@@ -102,7 +108,10 @@
   "3iU4a1yWGn0": {
    "status": "summarized",
    "date": "2026-11",
-   "text": "The common reply is that writing the ebook is the easy part and selling it with no audience is the hard part; viewers say the ad advice is thin, paid traffic burns money while you test, and free traffic takes a long time. One asks to see a real example of a cheap AI ebook selling steadily, and the creator himself replies that people don't get rich on low-priced ebooks alone, since the ebook is meant as the front end of a bigger business. A few viewers call the video a pitch for the sales platform in the pinned link, and some comments are bot plugs for other tools and books."
+   "text": "The common reply is that writing the ebook is the easy part and selling it with no audience is the hard part; viewers say the ad advice is thin, paid traffic burns money while you test, and free traffic takes a long time. One asks to see a real example of a cheap AI ebook selling steadily, and the creator himself replies that people don't get rich on low-priced ebooks alone, since the ebook is meant as the front end of a bigger business. A few viewers call the video a pitch for the sales platform in the pinned link, and some comments are bot plugs for other tools and books.",
+   "callout": [
+    "sales_pitch"
+   ]
   },
   "3sdInHT5ZAY": {
    "status": "summarized",
@@ -206,7 +215,10 @@
   "8Oi5CWTfQFs": {
    "status": "summarized",
    "date": "2026-12",
-   "text": "Viewers' main questions are the ones the video skips: how much was spent on ads and AI tools, what the actual profit was, and how refunds, slow shipping and missing orders get handled. A few ask about LLCs, sales tax and insurance before launching, and some call the video a long ad for the AI video tool it features. One viewer reports three weeks of AI dropshipping with only losses; the creator says a follow-up will show the store's numbers."
+   "text": "Viewers' main questions are the ones the video skips: how much was spent on ads and AI tools, what the actual profit was, and how refunds, slow shipping and missing orders get handled. A few ask about LLCs, sales tax and insurance before launching, and some call the video a long ad for the AI video tool it features. One viewer reports three weeks of AI dropshipping with only losses; the creator says a follow-up will show the store's numbers.",
+   "callout": [
+    "sales_pitch"
+   ]
   },
   "8QkMRe_-Q6U": {
    "status": "summarized",
@@ -616,7 +628,10 @@
   "WVT2FCjhDDY": {
    "status": "summarized",
    "date": "2026-11",
-   "text": "Mostly thanks and encouragement among small creators. The useful warnings: a well-liked comment calls any title promising a set monthly income clickbait, and one viewer says YouTube has stopped monetizing stick-figure images stitched together with voiceover and music."
+   "text": "Mostly thanks and encouragement among small creators. The useful warnings: a well-liked comment calls any title promising a set monthly income clickbait, and one viewer says YouTube has stopped monetizing stick-figure images stitched together with voiceover and music.",
+   "callout": [
+    "misleading"
+   ]
   },
   "WvsWbgE_kWg": {
    "status": "summarized",
@@ -681,7 +696,10 @@
   "Z0YOWKKNSU0": {
    "status": "summarized",
    "date": "2026-11",
-   "text": "The most-liked comment lists what the video skips: designing, prototyping, certifying, making and shipping a product all cost thousands before the first sale. Viewers add returns, scam orders and chargebacks, shipping that can cost more than the product, copycats undercutting you, and the risk of your only supplier closing, which happened to one viewer. Others want profit rather than revenue, ask whether search traffic still works now that Google shows AI answers, and one says the \"free\" product-idea list in the pinned link turned out to be mostly locked behind a paid upgrade."
+   "text": "The most-liked comment lists what the video skips: designing, prototyping, certifying, making and shipping a product all cost thousands before the first sale. Viewers add returns, scam orders and chargebacks, shipping that can cost more than the product, copycats undercutting you, and the risk of your only supplier closing, which happened to one viewer. Others want profit rather than revenue, ask whether search traffic still works now that Google shows AI answers, and one says the \"free\" product-idea list in the pinned link turned out to be mostly locked behind a paid upgrade.",
+   "callout": [
+    "scam"
+   ]
   },
   "ZIUYmkpHgP8": {
    "status": "summarized",
@@ -872,7 +890,10 @@
   "ga_B6CjrZTI": {
    "status": "summarized",
    "date": "2026-11",
-   "text": "Viewers' main point is that mass-production factories were the wrong first stop for one-off designs, and that sample studios, fashion students or independent makers could likely have built them. Several ask for the cost of the AI tools, which the video leaves out, and a few call it a long advertisement for the sourcing tool it features. The overall tone is positive, with many viewers offering ideas to make the designs work."
+   "text": "Viewers' main point is that mass-production factories were the wrong first stop for one-off designs, and that sample studios, fashion students or independent makers could likely have built them. Several ask for the cost of the AI tools, which the video leaves out, and a few call it a long advertisement for the sourcing tool it features. The overall tone is positive, with many viewers offering ideas to make the designs work.",
+   "callout": [
+    "sales_pitch"
+   ]
   },
   "h2MjhbwVKLk": {
    "status": "summarized",
@@ -905,7 +926,10 @@
   "iYdwnIak7Sg": {
    "status": "summarized",
    "date": "2026-12",
-   "text": "Older first-time authors credit the channel for getting their books published, but viewers who've published report mixed or zero sales and say getting a book discovered is the real problem. Others point out what the video leaves out: rising ad costs, tool and ad spending before any profit, and that the earnings screenshot shows Kindle Unlimited reads rather than purchases. A well-liked comment says the sure money is in selling the dream, and the pinned comment pitches the creator's paid mentorship."
+   "text": "Older first-time authors credit the channel for getting their books published, but viewers who've published report mixed or zero sales and say getting a book discovered is the real problem. Others point out what the video leaves out: rising ad costs, tool and ad spending before any profit, and that the earnings screenshot shows Kindle Unlimited reads rather than purchases. A well-liked comment says the sure money is in selling the dream, and the pinned comment pitches the creator's paid mentorship.",
+   "callout": [
+    "numbers"
+   ]
   },
   "i_36dg1t0e4": {
    "status": "summarized",
@@ -930,7 +954,10 @@
   "jMJbbu3RE_E": {
    "status": "summarized",
    "date": "2026-12",
-   "text": "This comment section has a lot of scam-style posts (book plugs and fake store-income stories), so read it with care. Real viewers' main criticism is that $102K is sales, not profit, and the video never says what was kept after ad spend; others ask how ads were funded on a tiny budget and warn that AI-made ads and reviews draw platform and FTC scrutiny. Several see the video as a funnel into a course and coaching upsell, and one who signed up says the course matched the free long video he had already watched."
+   "text": "This comment section has a lot of scam-style posts (book plugs and fake store-income stories), so read it with care. Real viewers' main criticism is that $102K is sales, not profit, and the video never says what was kept after ad spend; others ask how ads were funded on a tiny budget and warn that AI-made ads and reviews draw platform and FTC scrutiny. Several see the video as a funnel into a course and coaching upsell, and one who signed up says the course matched the free long video he had already watched.",
+   "callout": [
+    "scam"
+   ]
   },
   "jVOk8oc-a70": {
    "status": "summarized",
@@ -1014,7 +1041,10 @@
   "nQOGK72IHx8": {
    "status": "summarized",
    "date": "2026-11",
-   "text": "The most-liked comment says building the site is now the easy part; getting it to rank in search and draw traffic is the hard part. A viewer who runs ad-supported sites says the video skips recent Google ad-program changes and quality requirements, others call it a long ad for the site builder it promotes, and several warn that a video like this spawns a flood of copycat sites."
+   "text": "The most-liked comment says building the site is now the easy part; getting it to rank in search and draw traffic is the hard part. A viewer who runs ad-supported sites says the video skips recent Google ad-program changes and quality requirements, others call it a long ad for the site builder it promotes, and several warn that a video like this spawns a flood of copycat sites.",
+   "callout": [
+    "sales_pitch"
+   ]
   },
   "nVgFbclwmSA": {
    "status": "summarized",
@@ -1151,7 +1181,10 @@
     "public-domain-character-pod-tees-gelato-etsy-tilbury": "Viewers say print-on-demand is crowded, with hundreds of sellers fighting for the same buyers on Etsy.",
     "personal-brand-youtube-stacked-income-tilbury": "One viewer who has posted weekly videos since spring reports only about 200 subscribers, and another notes the creator's own audience growth depends heavily on topic and isn't typical.",
     "niche-b2b-subscription-app-base44-driving-instructors-tilbury": "The narrow-niche approach (one tool for driving instructors) gets praise, but viewers flag ongoing maintenance and churn, and one warns that a quickly built app with weak security could leave its maker liable if it gets hacked."
-   }
+   },
+   "callout": [
+    "scam"
+   ]
   },
   "vOBKA8n15vg": {
    "status": "summarized",
@@ -1196,7 +1229,10 @@
   "xTigixXmBMQ": {
    "status": "summarized",
    "date": "2026-11",
-   "text": "Experienced resellers push back hard on the numbers: the most-liked comments call the monthly figures misleading and point out that the video's own math implies an unrealistic price per item. Sellers say eBay fees can take a big cut before promotions and shipping, margins have shrunk, and bulk \"mystery\" lots are usually other sellers' leftovers. Smaller sellers report steady but modest weekly earnings from Marketplace and eBay."
+   "text": "Experienced resellers push back hard on the numbers: the most-liked comments call the monthly figures misleading and point out that the video's own math implies an unrealistic price per item. Sellers say eBay fees can take a big cut before promotions and shipping, margins have shrunk, and bulk \"mystery\" lots are usually other sellers' leftovers. Smaller sellers report steady but modest weekly earnings from Marketplace and eBay.",
+   "callout": [
+    "misleading"
+   ]
   },
   "xUZYy3hCRUM": {
    "status": "summarized",

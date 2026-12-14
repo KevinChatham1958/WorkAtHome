@@ -17,6 +17,9 @@ on:
       videos:
         description: 'Optional: exact video IDs, comma-separated (overrides limit)'
         default: ''
+      refresh:
+        description: 'Also re-read up to N older summaries (60+ days old)'
+        default: '15'
 
 permissions:
   contents: write
@@ -38,7 +41,8 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           LIMIT: ${{ github.event.inputs.limit }}
           VIDEOS: ${{ github.event.inputs.videos }}
-        run: python3 tools/fetch_comments.py --limit "${LIMIT:-40}" --videos "${VIDEOS}" --out /tmp/comments-batch.json
+          REFRESH: ${{ github.event.inputs.refresh }}
+        run: python3 tools/fetch_comments.py --limit "${LIMIT:-40}" --refresh "${REFRESH:-15}" --videos "${VIDEOS}" --out /tmp/comments-batch.json
 
       - name: Put the batch on the comments-work branch
         run: |

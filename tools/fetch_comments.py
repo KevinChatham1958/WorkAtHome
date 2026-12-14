@@ -11,6 +11,8 @@ What it does:
  2. Picks videos that need a summary: no entry in data/viewers.json yet and at least
     21 days old (gigs with no date count as old), most-viewed first, up to --limit.
     Videos marked "few" more than 90 days ago get one re-check (marked recheck: true).
+    Also re-reads up to --refresh summarized videos whose summary is 60+ days old,
+    most-viewed first (Dec 14, 2026), also marked recheck: true.
     --videos id1,id2 picks exactly those instead.
  3. For each pick, reads the top comments (commentThreads.list, order=relevance, one
     page of up to 100, with a few replies each). Comment authors are reduced to a
@@ -40,6 +42,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = 'https://www.googleapis.com/youtube/v3/'
 WAIT_DAYS = 21
 RECHECK_DAYS = 90
+RESUMMARIZE_DAYS = 60  # Kevin, Dec 14, 2026: re-read summarized videos after 60 days; comments keep coming
 MAX_COMMENTS = 80
 
 
@@ -71,6 +74,8 @@ def main():
     ap.add_argument('--limit', type=int, default=40)
     ap.add_argument('--videos', default='')
     ap.add_argument('--out', default='/tmp/comments-batch.json')
+    ap.add_argument('--refresh', type=int, default=15,
+                    help='also re-read up to N summarized videos whose summary is 60+ days old (most-viewed first)')
     a = ap.parse_args()
     key = os.environ.get('YOUTUBE_API_KEY') or sys.exit('YOUTUBE_API_KEY is not set')
 
@@ -131,6 +136,20 @@ def main():
         pool = sorted(set(fresh) | recheck, key=lambda v: -views.get(v, -1))
         picks = pool[:a.limit]
         backlog_left = len(pool) - len(picks)
+        # Refresh older summaries (Dec 14, 2026): the comment section keeps growing, and
+        # Side Hustle Truth uses viewers' call-outs to find stories, so re-read the
+        # most-viewed summaries that are 60+ days old.
+        old = []
+        for v, e in done.items():
+            if v in gigs and v not in gone and e.get('status') == 'summarized':
+                try:
+                    if (today - datetime.date.fromisoformat(e.get('date', '')[:7] + '-01')).days >= RESUMMARIZE_DAYS:
+                        old.append(v)
+                except ValueError:
+                    pass
+        old = sorted(old, key=lambda v: -views.get(v, -1))[:a.refresh]
+        recheck |= set(old)
+        picks += [v for v in old if v not in picks]
 
     # 3. Read comments.
     out_videos = []
