@@ -650,6 +650,12 @@ def idea_page(idea, site, ctx):
     n_in_video = site.video_count(idea)
     source_note = (f'<p class="note">One of {n_in_video} gigs covered in this video</p>'
                    if n_in_video > 1 else '')
+    # Second title (Kevin, Dec 14, 2026): some creators test two titles on YouTube, or rename
+    # a video. Any other title we have seen is listed so the gig can be found under either.
+    alts = [t for t in (idea.get('other_titles') or []) if t and t != idea.get('video_title')]
+    if alts:
+        source_note += ('<p class="note">Also listed on YouTube as: '
+                        + '; '.join(f'&ldquo;{esc(t)}&rdquo;' for t in alts) + '</p>')
 
     vw = site.viewers_section(idea)
     viewers_html = (f'\n    <section class="gig-sec" id="what-viewers-say"><h2>What Viewers Say</h2><p>{esc(vw[0])}</p>'
