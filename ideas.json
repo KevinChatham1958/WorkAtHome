@@ -5406,6 +5406,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "large-print-caregiver-senior-printables-muse-incometestinglab",
+    "name": "Large-print planners, caregiver trackers and life binders for older buyers, built with Meta's Muse AI and sold on Etsy",
+    "title": "Large-Print Printables for Seniors",
+    "category": "Digital & subscription products",
+    "tags": [
+      "large print planner",
+      "caregiver printables",
+      "medication tracker",
+      "life binder",
+      "etsy printables"
+    ],
+    "cost": "Near-zero cost (Etsy listing fees)",
+    "found": "Income Testing Lab",
+    "what": "You design printable and fillable PDFs for older adults and family caregivers and sell them as digital downloads on Etsy or Payhip. The video suggests five products: a large-print 2027 planner, a caregiver bundle (medication list, symptom log, appointment log, emergency contacts), a just-in-case life binder, large-print activity packs such as word searches, and large-print trip planners for cruises or solo flights. You check demand first with Etsy and Pinterest search suggestions, Pinterest Trends and competing listings, then describe the buyer and pages to Meta's Muse AI, which lays out the matching pages in US letter and A4. Suggested prices are around $9 for a bundle and $10 to $25 for a full binder; the creator's own made-up example is five products selling 20 copies a month at $9, about $150 after fees.",
+    "pitch": "The creator says most people, and especially most older adults, do not use AI chatbots and would rather pay a few dollars for a finished, easy-to-read page. He cites keyword estimates such as about 1,600 monthly Etsy searches for medication tracker and about 720 for life binder, and says winter is the busy season for planners. He argues that targeting one specific buyer, like a daughter sharing her dad's care with siblings, beats generic listings.",
+    "best": "Patient, detail-minded people who are happy to proofread every page and grow a small Etsy shop slowly for one audience.",
+    "truth": "This is a realistic, modest idea and the creator is careful: his income example is explicitly made up, and he cites a guide saying first sales often take three to eight weeks or longer. The cheap end of the market is crowded, with medication logs selling for $1 or $2, so bundling and a clear audience matter. He warns that Etsy restricts AI-made how-to guides while still allowing AI-assisted trackers and planners with disclosure, that you must avoid medical or legal advice and health claims, and that Muse can make factual errors (a 2027 calendar with a February 29th means refunds) and is not available in every country. No paid product or sponsor of his own is pitched in this video.",
+    "url": "https://www.youtube.com/watch?v=S1b1f6BY-a4",
+    "video_title": "Make Money with Muse AI: 5 Digital Products to Sell",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-14",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "wholesale-waffle-cone-supply-business",
     "name": "Wholesale waffle cone supply business for ice cream shops",
     "title": "Waffle Cone Supply",
@@ -7500,6 +7537,44 @@
     "published": "2026-10-05",
     "filters": [
       "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ugc-videos-fiverr-billo-over-60-midlifeleeann",
+    "name": "UGC videos for brands as an over-60 creator through Fiverr, Billo and the Amazon Influencer Program",
+    "title": "UGC Creator Over 60",
+    "category": "Content & personal brand",
+    "tags": [
+      "ugc creator",
+      "fiverr ugc",
+      "billo",
+      "older creators",
+      "amazon influencer program",
+      "brand videos"
+    ],
+    "cost": "Low startup cost (guest says under $400 for a course and a tripod)",
+    "found": "Midlife Reinvention with LeeAnn",
+    "what": "You film short, simple product videos on your phone for brands to use in their own ads and social posts, without needing a following. The guest, a 60-year-old former teacher, gets most of her work through a Fiverr gig, plus jobs on the Billo app (about $40 per video at first, later $90-$130, with extra pay if you also post it), inbound brand emails, one brand that pays her for daily short clips on an account she set up for it, and Amazon storefront videos. She says November earned just over $13,000: $10,205 from Fiverr after its 20% fee, $1,200 from the Amazon Influencer Program, $865 from Billo, $760 from the single-brand work, $450 from an inbound deal, plus small amounts from Amazon brand deals and affiliate links. Editing is mostly trimming takes and adding simple B-roll.",
+    "pitch": "The creator and guest say brands now want older faces to sell to older buyers, and that you can get paid without being an influencer. The guest says it's the cheapest business she could have started, and that she works about 30 hours a week for more than she earned teaching and doing delivery gigs. Buyers come to her on Fiverr rather than her chasing them.",
+    "best": "Midlife and older adults willing to get comfortable on camera, follow scripts and keep at it through a slow first few months.",
+    "truth": "The guest is candid that her first Fiverr job paid $40, that most of her earnings came in the last six months, and that anyone promising $5,000 in the first month is wrong; her numbers are her own and unaudited. Results on Fiverr depend heavily on reviews, response rate and ranking, which take time to build. This is a camera job by definition, and posting on social media is increasingly part of the work. The guest credits a paid course (UGC Fiverr Academy) and earns affiliate commissions on tools and courses she recommends; the host links that course and other resources in the description, which may be affiliate links, and the video works partly as a testimonial for it.",
+    "url": "https://www.youtube.com/watch?v=YuvmTTZL1m0",
+    "video_title": "How a 60-Year-Old Former Teacher Built a $13K/Month UGC Business",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-14",
+    "filters": [
+      "older",
+      "parent",
       "health",
       "outside",
       "lowcost",
@@ -16037,6 +16112,41 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "local-business-monthly-content-sample-pitch-smartmoneytactics",
+    "name": "Monthly social media content for a local business, pitched with a ready-made sample post",
+    "title": "Monthly Content for Local Businesses",
+    "category": "Marketing & content",
+    "tags": [
+      "local business content",
+      "social media manager",
+      "instagram carousels",
+      "content retainer",
+      "claude content"
+    ],
+    "cost": "Near-zero cost",
+    "found": "Smart Money Tactics",
+    "what": "You produce a monthly batch of social media content for one type of local business and charge a monthly fee. In the video the creator uses Claude to build a sample month for a made-up physiotherapy clinic: eight Instagram carousels, 20 Threads posts, four short video scripts and a posting calendar. Instead of sending all of it, he pulls out one idea, a 'your first visit' guide, shown as a carousel, a Threads question and a short walk-through video script, and offers to send it to the owner. If they like the sample, you agree a monthly fee, a delivery date and who signs off on each post.",
+    "pitch": "The creator says this is where he would start if he wanted a paying customer quickly, because it does not need any followers. He says opening with a specific sample that answers a question the receptionist hears every day gets far more replies than 'I create AI content.' He suggests pairing it with a carousel page of your own and giving the combination 90 days.",
+    "best": "People who write clearly, can handle a few client conversations, and want recurring monthly income from a handful of local businesses.",
+    "truth": "Done-for-you content for local businesses is a real, common service, but the video gives no prices, client results or retention numbers, and the clinic is fictional. You still have to find and pitch owners, and many will expect you to post and reply to comments too, not just hand over files. He rightly notes that health businesses must check every detail before anything goes out. The creator sells a paid community, Smart AI Studio on Skool, with Claude 'skills' for carousels and other content, and pitches it in this video.",
+    "url": "https://www.youtube.com/watch?v=xvYvZKbOLeM",
+    "video_title": "7 Easy Claude Side Hustles That Can Pay a Full-Time Income in 2027",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-14",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "faceless-ai-avatar-social-account-own-offer",
     "name": "Faceless AI avatar social media account that drives followers to your own offer",
     "title": "Faceless AI Avatar Account",
@@ -16103,6 +16213,44 @@
       "nocamera",
       "novisits",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-one-pen-color-by-number-puzzle-books-kdp-aiprofitx",
+    "name": "AI-built one-pen color-by-number puzzle books on Amazon KDP",
+    "title": "Color-by-Number Puzzle Books",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "color by number books",
+      "puzzle books",
+      "low content books",
+      "print on demand"
+    ],
+    "cost": "Near-zero cost (an AI subscription you may already have)",
+    "found": "AI ProfitX",
+    "what": "You make 'monochrome mystery' puzzle books where readers fill a grid of small numbered cells with one pen and a hidden picture appears, then publish them as print-on-demand paperbacks on Amazon KDP. The creator screenshotted a bestselling competitor's Look Inside pages and asked an AI agent app (Google's Antigravity with Claude and Gemini models) to work out the format and generate a 214-page, 8.5 x 11 book with 100 puzzles, warm-up pages, a progress tracker and solutions. Puzzle images came partly from AI and partly from Microsoft's free Fluent emoji set, and Claude designed an original wraparound cover. He suggests pricing around $9.99 against competitors at $6.50 to $13 and making seasonal versions (Christmas, Valentine's, Halloween) with the same system.",
+    "pitch": "The creator says the niche has proven demand, with the top book ranked around 3,000 in all of Amazon books with over 600 reviews. He says the puzzle format never changes, so one system can produce endless themed books, and that the whole book took about an hour without drawing anything. He reports over $31,000 in total KDP royalties.",
+    "best": "People comfortable with AI tools who like publishing and want a hands-off print-on-demand product with no inventory.",
+    "truth": "Print-on-demand puzzle books are a real KDP category and the method of studying a bestseller and making an original version is common practice. His royalty figures are his own, unaudited, and come from his whole catalog, not this new niche, which other publishers are already moving into. You must disclose AI-generated content to KDP, check that every puzzle actually renders well in print, and confirm image licenses yourself; AI usage limits interrupted his own build. The video promotes a Canva Pro account giveaway that collects viewers' email addresses through a form in the description.",
+    "url": "https://www.youtube.com/watch?v=AKtUlh5C088",
+    "video_title": "How to Make a Color by Number Book for Amazon KDP with AI (214 Pages, No Drawing)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-13",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
@@ -19557,6 +19705,42 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "local-seo-website-reviews-service-claylawrence",
+    "name": "Selling AI-built local SEO websites and Google review campaigns to local service businesses on a monthly plan",
+    "title": "Local Website and Reviews Service",
+    "category": "Local & professional services",
+    "tags": [
+      "local seo websites",
+      "google reviews service",
+      "cold outreach",
+      "ai website builder",
+      "recurring retainer"
+    ],
+    "cost": "Very low startup cost (under $50 in the challenge; site hosting about $7 a month per live client)",
+    "found": "Clay Lawrence",
+    "what": "You find local service businesses on Google Maps whose websites are broken, outdated or missing basic SEO and who have roughly 30 to 60 reviews, then contact them by hand through text, email, Facebook or Instagram DMs and cold calls, plus posts in local Facebook groups offering one free website. When someone agrees to a call, you have an AI coding agent (Claude Code or Codex connected to a website tool) build a demo site in the business's style and show it over a screen share. The creator quotes $3,500 for a website, or $179 a month over two years, and a package of website, Google review requests and local SEO for $389 a month plus a $1,000 setup fee. In his timed challenge he sent about 20 texts, made about 25 calls, booked three calls and closed one client at $389 a month in a little over seven hours of work.",
+    "pitch": "The creator says reviews and a well-built site are two of the biggest factors in whether a local business shows up in Google's map results and gets calls without paying for ads. He says AI now lets you build and deliver the work in under an hour per client, and that being able to say you are local makes cold messages stand out. He adds that the first client is the hardest and that recurring clients can stay for years.",
+    "best": "People comfortable with cold calls and sales conversations who want to build a recurring local marketing service and can handle ongoing client requests.",
+    "truth": "Selling websites and review campaigns to local trades is a long-established service, and the video shows real outreach, mostly rejections, and one payment in Stripe rather than just claims. It is a sales job first: most of his time went to calls and texts, and success depends on handling objections and following up. The creator's agency, Review Harvest, says it makes $60,000 to $90,000 a month, and his client lifetime values are his own unaudited figures; his years of sales experience likely helped more than a beginner can expect. The website tool he walks through is featured at length with a discounted trial offer, so treat it as a likely sponsor or affiliate and check the video description. Calls and screen-share meetings run on the client's schedule.",
+    "url": "https://www.youtube.com/watch?v=Q5t4wFt06ks",
+    "video_title": "Watch me start & sell an AI marketing service in 8 hours",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-10",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "boutique-agency-contractor-arbitrage-500-per-client",
@@ -46397,6 +46581,41 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "high-ticket-ai-operating-system-installs-chriswest",
+    "name": "High-ticket AI operating system installs for well-funded businesses",
+    "title": "High-Ticket AI Agency",
+    "category": "AI & automation",
+    "tags": [
+      "ai agency",
+      "ai agents for businesses",
+      "high-ticket consulting",
+      "cold email outreach",
+      "business automation"
+    ],
+    "cost": "Low startup cost (about $1,000/month in AI and cold email tools at his scale)",
+    "found": "Chris West",
+    "what": "You pick one niche of businesses that already have money (he names VC-backed startups, multi-location med spas, clinics, oil and gas, large e-commerce brands) and sell a result, such as hours saved or payroll replaced, rather than 'AI'. His delivered package is a custom set of AI agents connected to the client's tools through Composio, a staff audit of what each team member struggles with, an executive assistant agent for leaders, a company numbers dashboard and four onboarding calls over 60 days. He prices these at $7,000 to $25,000 per client and finds buyers through cold email (about 300 emails a day using ListKit leads), Instagram, YouTube and posting in Skool communities. He also suggests smaller result-guaranteed offers, such as AI video walkthroughs for multi-property Airbnb owners at about $5,000 per property.",
+    "pitch": "The creator says rich clients with expensive problems are far easier to scale with than many cheap ones, and that he reached about $100,000 a month at age 19 with no team and roughly 98% margins. He says cheap offers like AI voice receptionists for local businesses are a trap. He also says you do not need to know how to fulfill before you sell, because the AI agents do most of the work.",
+    "best": "People with real sales confidence and some automation or AI-agent skill who can hold discovery and closing calls with business owners and executives.",
+    "truth": "The core idea of selling well-priced AI workflow projects to companies that can afford them is sound, and his advice to avoid low-priced offers to cash-strapped small businesses is reasonable. The income figures ($53,000 in a few days, $99,000 profit in one month) are his own screenshots and claims, not audited, and closing $25,000 deals as a beginner is far harder than the course suggests. His advice to sell before you know how to deliver is risky for clients and for you. Some of his early deliveries involved flying out to clients for in-person installs, although the model can run remotely. The 3-hour video is a free course that promotes his paid program (AIOB) and his agency Raw Growth, and it links lead magnets and resources in the description.",
+    "url": "https://www.youtube.com/watch?v=4-DRt3xZ9b4",
+    "video_title": "Start a 1-Person AI Business In 30 Days (3 HOUR COURSE 2027)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-10",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Over $2,000"
+  },
+  {
     "id": "claude-team-workspace-setup-for-businesses-automateai",
     "name": "Setting up Claude for a business's team (brand voice, processes, templates) with upkeep fee",
     "title": "Business AI Workspace Setup",
@@ -59208,6 +59427,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ugc-creator-ad-library-study-agency-pitching-nickcastle",
+    "name": "UGC video creator for brands, built from Meta Ad Library study, a five-video portfolio and daily pitching to brands and agencies",
+    "title": "UGC Creator for Brands",
+    "category": "Marketing & content",
+    "tags": [
+      "ugc creator",
+      "user generated content",
+      "brand video ads",
+      "ugc portfolio",
+      "pitching brands and agencies"
+    ],
+    "cost": "Very low startup cost (a phone, cheap softbox lights, and a free portfolio site)",
+    "found": "Nick Castle",
+    "what": "You film short, natural-looking video ads that brands pay to run as their own advertising; you do not need followers. The creator's plan starts with studying ads brands are already paying for in the free Meta Ad Library, then making five practice videos with products you already own: problem-solution, testimonial, product demonstration, lifestyle voiceover, and green-screen (for apps). Those videos go on a simple portfolio (a free Wix site or a free Breakaway.co profile rather than a Canva deck). Clients come from UGC marketplaces such as Collabstr, Insense, Tribe and Fiverr, from cold email pitches to brands (he found contacts with Hunter.io and at one point sent about 50 a day), and from building relationships with UGC agencies that pass work along.",
+    "pitch": "The creator says he has made over $700,000 in three years doing this part-time alongside a full-time project manager job, starting with no followers, experience or equipment. He says brands pay for authentic stories, not polish, so a phone and a window or cheap light are enough. He credits pitching for his growth, saying his first $24,000 month came two months after he started pitching seriously, and recommends one to two hours of client-finding every day.",
+    "best": "Comfortable-on-camera people who can write a short script, take direction from brands and keep up a steady habit of sending pitches.",
+    "truth": "The steps are concrete and the advice to spend more time finding clients than polishing a portfolio is sound; UGC is a real, paid freelance service. The $700,000 and $24,000-month figures are the creator's own and unaudited, and he now also owns a UGC agency, so his results are not those of a typical beginner. The field is crowded and AI-generated ad video is putting pressure on prices, so expect many unanswered pitches early on. Disclosure: he promotes his paid community, Creator Homebase (run with a partner), mentions his agency Council Creative, and links softbox lights and a 30-day plan in the description, which may include affiliate links.",
+    "url": "https://www.youtube.com/watch?v=cQESIJHULyw",
+    "video_title": "how i'd start ugc in 2027 (after making $700k)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-10",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "five-step-first-digital-product-sales-framework",
     "name": "A five-step framework for making your first five digital product sales: an urgent specific problem, a results-focused sales page, single-platform content, automatic delivery, and early feedback/testimonials",
     "title": "Your First Five Digital Sales",
@@ -60941,6 +61196,42 @@
       "nocamera",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-paperwork-automation-midsize-manufacturers-stevenlaw",
+    "name": "AI paperwork automation retainers for mid-size manufacturers and distributors",
+    "title": "AI Back-Office Paperwork Automation",
+    "category": "AI & automation",
+    "tags": [
+      "ai automation agency",
+      "purchase order automation",
+      "manual data entry",
+      "manufacturing clients",
+      "monthly retainer"
+    ],
+    "cost": "Low startup cost (AI tool subscriptions; insurance and an LLC recommended once clients sign)",
+    "found": "Steven Law",
+    "what": "You find companies doing roughly $10 million to $150 million a year, mostly family-owned manufacturers and distributors, and look for staff retyping the same data into several systems: purchase order PDFs into the ERP, invoices matched against POs, freight emails, quote PDFs. The creator offers a free 20-minute visit to sit beside an employee, asks for sample documents, builds a working demo with Claude over a weekend, and shows it in about 90 seconds. Pricing is 20-30% of the yearly labor cost the workflow saves, divided into a monthly fee; his first deal was $13,000 upfront plus $3,200 a month, and that client grew to $141,000 in contract value after five more projects. The monthly fee covers AI usage, maintenance and system migrations, with extra requests billed as change orders.",
+    "pitch": "The creator says boring paperwork automation sells where chatbots and lead generation don't, because owners can see the hours saved and the work has one right answer. He says you don't need to be technical, since you sell first and figure out the build with Claude, and that margins run 80-90% once the workflow is running. He says he makes over $22,000 a month as a 20-year-old student.",
+    "best": "Someone comfortable with in-person sales and cold outreach to business owners, ideally with a software, operations or manufacturing background, who can learn a company's systems quickly.",
+    "truth": "The approach of pricing on measurable time saved for unglamorous back-office tasks is more grounded than most AI agency pitches, and the worked pricing math is useful. The income and deal figures are the creator's own and unaudited, and the 'passive income' framing glosses over what he admits elsewhere: weeks lost waiting on client IT access, sleepless deadlines, underpricing, and the need for contracts, cyber liability and errors-and-omissions insurance. His main channel is walking into businesses and cold calling from 9 to 5, so this is a sales job with occasional on-site visits, not quiet work-at-home building. Selling something you don't yet know how to build into a company's ERP carries real risk if it breaks. The creator sells one-on-one coaching with a done-for-you setup and a '$10,000 a month or we place you in a deal' guarantee, linked in the description.",
+    "url": "https://www.youtube.com/watch?v=Vv6YJENti2I",
+    "video_title": "How I'd Start a 1-Person AI Business with Claude AI in 30 Days (Complete Guide)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Local travel required",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-08",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory"
     ],
     "cost_level": "Under $100"
   },
@@ -65326,6 +65617,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-holiday-product-ads-commission-only-georgemcconnell",
+    "name": "AI-generated holiday product video ads made for small brands on a commission-only offer",
+    "title": "AI Holiday Product Video Ads",
+    "category": "AI & automation",
+    "tags": [
+      "ai video ads",
+      "ugc style ads",
+      "holiday ads",
+      "commission-only marketing",
+      "ecommerce brands"
+    ],
+    "cost": "Low startup cost (AI image and video credits)",
+    "found": "George McConnell",
+    "what": "You make short vertical video ads for a physical product using AI image and video tools, then either run them for your own product or pitch them to a small brand. In the video the creator connects Higgsfield to Claude, uploads a product photo and a reference sheet, generates first and last frames of a person opening the product as a gift, and turns them into a 15-second, five-shot video with hard cuts and a spoken line. He tests each clip at 480p (about 15 credits) before re-rendering the keeper at 1080p (about 60 credits); three finished ads with fixes cost him 246 credits. To get paid, he sends the finished ads to a brand owner with a short message and offers to run them on the owner's ad account for 10% of the sales they bring in, nothing up front.",
+    "pitch": "The creator says most AI ads are boring single shots, and that adding emotion, quick cuts and a real-looking home setting is what makes them sell. He says leading with finished ads instead of a pitch gets replies, and that a pay-on-results offer is an easy yes for owners. He adds that the same play works for birthdays, Valentine's Day and Mother's Day, not only Christmas.",
+    "best": "People comfortable with AI video tools and basic ad testing who are willing to approach product brands and wait to be paid on results.",
+    "truth": "The workflow shown is concrete and the credit costs are specific, but the $9,000 example assumes 1,000 sales of an $89 product, which is a hypothetical, not a result he reports. Commission-only deals depend on the brand reporting sales honestly and on its ad budget, so you need a written agreement and a way to track sales from your ads. AI ads can misrepresent a product, which he partly addresses by checking the product against a reference sheet; platforms may also require AI disclosure. He promotes Higgsfield with a discount code and an affiliate link, and keeps his prompts in his own AI community, linked in the description.",
+    "url": "https://www.youtube.com/watch?v=u4lV32cOfZI",
+    "video_title": "I Found the Easiest Way to Make Money With AI Ads (Just Copy Me)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Strictly in-home"
+    ],
+    "published": "2026-12-13",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "remote-high-ticket-closer-coaching-offers-brad-lea",
     "name": "Remote high-ticket closer on commission for coaching and education offers",
     "title": "Remote High-Ticket Closer",
@@ -69207,6 +69534,42 @@
       "noinventory",
       "novisits",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "niche-expertise-playbook-whop-blakebasuel",
+    "name": "Low-priced niche playbook built from your own work experience with AI and sold through a Whop storefront",
+    "title": "Niche Expertise Playbook",
+    "category": "Digital & subscription products",
+    "tags": [
+      "digital product",
+      "expertise playbook",
+      "whop store",
+      "ai prompts",
+      "niche guide"
+    ],
+    "cost": "Near-zero cost (platform takes about 2.7% plus 30 cents per sale)",
+    "found": "Blake Basuel",
+    "what": "You turn something you already know well, and that people keep asking you about, into a short self-serve product such as a PDF playbook with scripts, templates and checklists. The creator uses a chain of AI prompts in Claude or ChatGPT to interview himself, pick the narrowest buyer and problem, write the offer and draft the product, then builds a product page on Whop and sets a one-time price. His example is a $27 guide that helps independent tattoo artists turn Instagram inquiries into paid deposits. Sales come from people who already know you, short videos built on a hook-story-offer pattern around your buyer's problems, and searchable YouTube videos that answer their common questions.",
+    "pitch": "The creator says the best product ideas hide in questions you have already answered many times, and that AI should package your real knowledge rather than invent an ebook on a topic you don't know. He says a small audience of people who have the exact problem is worth more than a big general following. He also says Whop has no monthly fee, so you pay nothing until you make a sale.",
+    "best": "People with years of hands-on experience in a specific trade or niche who can reach the people in it and are willing to make content aimed at them.",
+    "truth": "The method is sound and cheap to test: pick a narrow buyer, solve one concrete problem and price it low. The video ends with the product live but shows no sales, so there is no evidence yet that it sells. The creator's own advantage is large, as he has run a tattoo-industry agency for years, co-founds a tattoo booking platform the guide steers buyers toward, and already has a $29-a-month paid community and $997-an-hour consulting to sell to. Someone without real expertise or an audience in their niche will find sales much harder. Disclosure: the video is a paid partnership with Whop, the sign-up link in the description is an affiliate link, and the free prompt pack he offers leads into his own ecosystem.",
+    "url": "https://www.youtube.com/watch?v=bgtJUSAoPLI",
+    "video_title": "How to Sell Digital Products on Whop With AI (FULL COURSE)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-12",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
