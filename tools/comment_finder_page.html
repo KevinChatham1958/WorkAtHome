@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comment Finder</title>
-<meta name="claude:search" content="A private search tool over the gigs in a work-at-home database, showing YouTube viewer comments that call out the presenter: sales pitches, doubtful numbers, scam claims and clickbait titles. Type a creator, title or word, filter by call-out type, and copy quotes along with the video title and link. Dark plum page with a search bar and a list of video cards.">
+<meta name="claude:search" content="A private search tool over the gigs in a work-at-home database, showing YouTube viewer comments that call out the presenter: sales pitches, doubtful numbers, scam claims and clickbait titles. Type a creator, title or word, filter by call-out type, copy quotes along with the video title and link, and remove videos from the list. Dark plum page with a search bar and a list of video cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -36,6 +36,7 @@ button[aria-pressed=true]{background:var(--rose);color:#1a0f1f;border-color:var(
 <input id="q" type="search" placeholder="Search creator, title, gig or comment" aria-label="Search">
 <button id="only" aria-pressed="true">Call-outs only</button>
 <span id="chips"></span>
+<button id="showhid" aria-pressed="false" hidden>Removed (0)</button>
 <select id="sort" aria-label="Sort"><option value="c">Most call-outs</option><option value="v">Most viewed</option><option value="d">Newest</option><option value="o">Oldest</option></select>
 <div id="count">Loading the comments…</div>
 </div></div>
@@ -65,7 +66,7 @@ footer{max-width:1240px;margin:auto;padding:0 16px 40px;color:var(--mute);font-s
 const T={sales_pitch:'Sales pitch',numbers:'Numbers',scam:'Scam',misleading:'Misleading'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-let all=[],shown=50,tag='',only=true;
+let all=[],shown=50,tag='',only=true,hid=new Set(),showHid=false,db=null;
 const fmt=n=>n==null?'':n>=1e6?(n/1e6).toFixed(1)+'M views':n>=1e3?Math.round(n/1e3)+'K views':n+' views';
 $('chips').innerHTML=Object.entries(T).map(([k,v])=>`<button data-t="${k}" aria-pressed="false">${v}</button>`).join(' ');
 function card(x){
@@ -77,14 +78,16 @@ function card(x){
   <div class="gigs">Our gigs: ${x.gigs.map(g=>`<a href="https://sidehustleintel.org/ideas/${esc(g.id)}/" target="_blank" rel="noopener">${esc(g.t)}</a>`).join(' · ')}</div>
   ${x.tags.map(t=>`<span class="tag">${T[t]}</span>`).join('')}
   ${cs||`<p class="none">${x.off?'Comments are turned off.':x.read?'No call-outs found in the top comments.':'Comments not read yet.'}</p>`}
-  ${x.sum?`<details><summary>Our "What Viewers Say" summary</summary>${esc(x.sum)}</details>`:''}</article>`;
+  ${x.sum?`<details><summary>Our "What Viewers Say" summary</summary>${esc(x.sum)}</details>`:''}
+  ${db?`<p><button data-hide="${esc(x.v)}">${hid.has(x.v)?'Put back on the list':'Remove from this list'}</button></p>`:''}</article>`;
 }
 function view(){
   const q=$('q').value.trim().toLowerCase();
-  let r=all.filter(x=>(!only||x.c.length)&&(!tag||x.tags.includes(tag))&&(!q||x.hay.includes(q)));
+  let r=all.filter(x=>(showHid?hid.has(x.v):!hid.has(x.v))&&(showHid||!only||x.c.length)&&(!tag||x.tags.includes(tag))&&(!q||x.hay.includes(q)));
   const s=$('sort').value;
   r.sort(s==='v'?(a,b)=>(b.views||0)-(a.views||0):s==='d'?(a,b)=>b.date.localeCompare(a.date):s==='o'?(a,b)=>a.date.localeCompare(b.date):(a,b)=>b.c.length-a.c.length||(b.views||0)-(a.views||0));
-  $('count').textContent=`${r.length} of ${all.length} videos`;
+  $('count').textContent=showHid?`${r.length} removed videos (click Removed again to go back)`:`${r.length} of ${all.length} videos`;
+  const sh=$('showhid');sh.hidden=!db||!hid.size&&!showHid;sh.textContent=`Removed (${hid.size})`;sh.setAttribute('aria-pressed',showHid);
   $('list').innerHTML=r.slice(0,shown).map(card).join('');
   $('more').hidden=r.length<=shown;
 }
@@ -93,6 +96,9 @@ $('sort').addEventListener('change',view);
 $('only').addEventListener('click',e=>{only=!only;e.currentTarget.setAttribute('aria-pressed',only);shown=50;view()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tag=tag===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tag));shown=50;view()});
 $('more').addEventListener('click',()=>{shown+=50;view()});
+$('showhid').addEventListener('click',()=>{showHid=!showHid;shown=50;view()});
+$('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-hide]');if(!b||!db)return;const v=b.dataset.hide;b.disabled=true;try{if(hid.has(v)){await db.doc('hidden/'+v).delete();hid.delete(v)}else{await db.doc('hidden/'+v).set({v,at:new Date().toLocaleDateString('en-CA')});hid.add(v)}view()}catch(err){b.disabled=false;b.textContent='Could not save; try again'}});
+claude.use('db').then(async d=>{if(!d)return;try{const snap=await d.collection('hidden').get();snap.docs.forEach(x=>{const v=(x.data&&x.data().v)||x.id;if(v)hid.add(v)});db=d;view()}catch(err){}}).catch(()=>{});
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const [v,i]=b.dataset.copy.split(':');const x=all.find(y=>y.v===v);const txt=`"${x.c[+i].t}"\n\nVideo: ${x.title}${x.alt.length?'\nAlso titled: '+x.alt.join('; '):''}\n${x.ch} · https://www.youtube.com/watch?v=${x.v}`;try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(err){b.textContent='Select and copy'}});
 fetch('data.json').then(r=>r.json()).then(d=>{
   all=d.videos.map(x=>Object.assign(x,{hay:[x.ch,x.title,...x.alt,...x.gigs.map(g=>g.t),x.sum,...x.c.map(c=>c.t)].join(' ').toLowerCase()}));
