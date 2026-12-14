@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comment Finder</title>
-<meta name="claude:search" content="A private search tool over the gigs in a work-at-home database, showing YouTube viewer comments that call out the presenter: sales pitches, doubtful numbers, scam claims and clickbait titles. Type a creator, title or word, filter by call-out type, and copy quotes. Dark plum page with a search bar and a list of video cards.">
+<meta name="claude:search" content="A private search tool over the gigs in a work-at-home database, showing YouTube viewer comments that call out the presenter: sales pitches, doubtful numbers, scam claims and clickbait titles. Type a creator, title or word, filter by call-out type, and copy quotes along with the video title and link. Dark plum page with a search bar and a list of video cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -73,6 +73,7 @@ function card(x){
   return `<article class="card"><div class="meta">${esc(x.ch)} · ${esc(x.date)} ${x.views!=null?'· '+fmt(x.views):''}</div>
   <h2><a href="https://www.youtube.com/watch?v=${esc(x.v)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h2>
   ${x.alt.length?`<p class="alt">Also titled: ${x.alt.map(esc).join('; ')}</p>`:''}
+  <p class="alt">https://www.youtube.com/watch?v=${esc(x.v)}</p>
   <div class="gigs">Our gigs: ${x.gigs.map(g=>`<a href="https://sidehustleintel.org/ideas/${esc(g.id)}/" target="_blank" rel="noopener">${esc(g.t)}</a>`).join(' · ')}</div>
   ${x.tags.map(t=>`<span class="tag">${T[t]}</span>`).join('')}
   ${cs||`<p class="none">${x.off?'Comments are turned off.':x.read?'No call-outs found in the top comments.':'Comments not read yet.'}</p>`}
@@ -92,7 +93,7 @@ $('sort').addEventListener('change',view);
 $('only').addEventListener('click',e=>{only=!only;e.currentTarget.setAttribute('aria-pressed',only);shown=50;view()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tag=tag===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tag));shown=50;view()});
 $('more').addEventListener('click',()=>{shown+=50;view()});
-$('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const [v,i]=b.dataset.copy.split(':');const x=all.find(y=>y.v===v);try{await navigator.clipboard.writeText(`"${x.c[+i].t}"`);b.textContent='Copied'}catch(err){b.textContent='Select and copy'}});
+$('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const [v,i]=b.dataset.copy.split(':');const x=all.find(y=>y.v===v);const txt=`"${x.c[+i].t}"\n\nVideo: ${x.title}${x.alt.length?'\nAlso titled: '+x.alt.join('; '):''}\n${x.ch} · https://www.youtube.com/watch?v=${x.v}`;try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(err){b.textContent='Select and copy'}});
 fetch('data.json').then(r=>r.json()).then(d=>{
   all=d.videos.map(x=>Object.assign(x,{hay:[x.ch,x.title,...x.alt,...x.gigs.map(g=>g.t),x.sum,...x.c.map(c=>c.t)].join(' ').toLowerCase()}));
   const dt=new Date(d.fetched+'T12:00:00');const due=new Date(dt.getTime()+30*864e5);
