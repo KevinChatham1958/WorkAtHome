@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comment Finder</title>
-<meta name="claude:search" content="A private search tool over the gigs in a work-at-home database, showing YouTube viewer comments that call out the presenter: sales pitches, doubtful numbers, scam claims and clickbait titles. Type a creator, title or word, filter by call-out type, copy quotes along with the video title and link, and remove videos from the list. Dark plum page with a search bar and a list of video cards.">
+<meta name="claude:search" content="A private search tool over the gigs in a work-at-home database, showing YouTube viewer comments that call out the presenter: sales pitches, doubtful numbers, scam claims and clickbait titles. Type a creator, title or word, filter by call-out type, copy quotes along with the video title and link, save videos for later, and remove videos from the list. Dark plum page with a search bar and a list of video cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -36,6 +36,7 @@ button[aria-pressed=true]{background:var(--rose);color:#1a0f1f;border-color:var(
 <input id="q" type="search" placeholder="Search creator, title, gig or comment" aria-label="Search">
 <button id="only" aria-pressed="true">Call-outs only</button>
 <span id="chips"></span>
+<button id="showsav" aria-pressed="false" hidden>Saved (0)</button>
 <button id="showhid" aria-pressed="false" hidden>Removed (0)</button>
 <select id="sort" aria-label="Sort"><option value="c">Most call-outs</option><option value="v">Most viewed</option><option value="d">Newest</option><option value="o">Oldest</option></select>
 <div id="count">Loading the comments…</div>
@@ -44,6 +45,10 @@ button[aria-pressed=true]{background:var(--rose);color:#1a0f1f;border-color:var(
 main{max-width:1240px;margin:auto;padding:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}
 .meta{color:var(--mute);font-size:14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.sav{display:inline-flex;align-items:center;gap:8px;font:600 14px Inter,sans-serif;color:var(--ink);cursor:pointer;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px}
+.sav input{width:18px;height:18px;accent-color:var(--rose);margin:0;cursor:pointer}
+.sav.on{border-color:var(--rose);color:var(--rose)}
 .card h2{font:600 19px/1.3 'Inter Tight',sans-serif;margin:4px 0}
 .card h2 a{color:var(--ink);text-decoration:none}.card h2 a:hover{text-decoration:underline}
 .alt{color:var(--mute);font-size:14px;margin:0 0 4px}
@@ -66,12 +71,12 @@ footer{max-width:1240px;margin:auto;padding:0 16px 40px;color:var(--mute);font-s
 const T={sales_pitch:'Sales pitch',numbers:'Numbers',scam:'Scam',misleading:'Misleading'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-let all=[],shown=50,tag='',only=true,hid=new Set(),showHid=false,db=null;
+let all=[],shown=50,tag='',only=true,hid=new Set(),showHid=false,sav=new Set(),showSav=false,db=null;
 const fmt=n=>n==null?'':n>=1e6?(n/1e6).toFixed(1)+'M views':n>=1e3?Math.round(n/1e3)+'K views':n+' views';
 $('chips').innerHTML=Object.entries(T).map(([k,v])=>`<button data-t="${k}" aria-pressed="false">${v}</button>`).join(' ');
 function card(x){
   const cs=x.c.map((c,i)=>`<div class="c"><p>${esc(c.t)}<small>${c.l} likes · ${c.g.map(g=>T[g]).join(', ')}</small></p><button data-copy="${esc(x.v)}:${i}">Copy</button></div>`).join('');
-  return `<article class="card"><div class="meta">${esc(x.ch)} · ${esc(x.date)} ${x.views!=null?'· '+fmt(x.views):''}</div>
+  return `<article class="card"><div class="top"><div class="meta">${esc(x.ch)} · ${esc(x.date)} ${x.views!=null?'· '+fmt(x.views):''}</div>${db?`<label class="sav${sav.has(x.v)?' on':''}"><input type="checkbox" data-save="${esc(x.v)}"${sav.has(x.v)?' checked':''}> Save for later</label>`:''}</div>
   <h2><a href="https://www.youtube.com/watch?v=${esc(x.v)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></h2>
   ${x.alt.length?`<p class="alt">Also titled: ${x.alt.map(esc).join('; ')}</p>`:''}
   <p class="alt">https://www.youtube.com/watch?v=${esc(x.v)}</p>
@@ -83,10 +88,11 @@ function card(x){
 }
 function view(){
   const q=$('q').value.trim().toLowerCase();
-  let r=all.filter(x=>(showHid?hid.has(x.v):!hid.has(x.v))&&(showHid||!only||x.c.length)&&(!tag||x.tags.includes(tag))&&(!q||x.hay.includes(q)));
+  let r=all.filter(x=>(showSav?sav.has(x.v):showHid?hid.has(x.v):!hid.has(x.v))&&(showHid||showSav||!only||x.c.length)&&(!tag||x.tags.includes(tag))&&(!q||x.hay.includes(q)));
   const s=$('sort').value;
   r.sort(s==='v'?(a,b)=>(b.views||0)-(a.views||0):s==='d'?(a,b)=>b.date.localeCompare(a.date):s==='o'?(a,b)=>a.date.localeCompare(b.date):(a,b)=>b.c.length-a.c.length||(b.views||0)-(a.views||0));
-  $('count').textContent=showHid?`${r.length} removed videos (click Removed again to go back)`:`${r.length} of ${all.length} videos`;
+  $('count').textContent=showSav?`${r.length} saved videos (click Saved again to go back)`:showHid?`${r.length} removed videos (click Removed again to go back)`:`${r.length} of ${all.length} videos`;
+  const sv=$('showsav');sv.hidden=!db||!sav.size&&!showSav;sv.textContent=`Saved (${sav.size})`;sv.setAttribute('aria-pressed',showSav);
   const sh=$('showhid');sh.hidden=!db||!hid.size&&!showHid;sh.textContent=`Removed (${hid.size})`;sh.setAttribute('aria-pressed',showHid);
   $('list').innerHTML=r.slice(0,shown).map(card).join('');
   $('more').hidden=r.length<=shown;
@@ -96,9 +102,11 @@ $('sort').addEventListener('change',view);
 $('only').addEventListener('click',e=>{only=!only;e.currentTarget.setAttribute('aria-pressed',only);shown=50;view()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tag=tag===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tag));shown=50;view()});
 $('more').addEventListener('click',()=>{shown+=50;view()});
-$('showhid').addEventListener('click',()=>{showHid=!showHid;shown=50;view()});
+$('showhid').addEventListener('click',()=>{showHid=!showHid;showSav=false;shown=50;view()});
+$('showsav').addEventListener('click',()=>{showSav=!showSav;showHid=false;shown=50;view()});
+$('list').addEventListener('change',async e=>{const c=e.target.closest('input[data-save]');if(!c||!db)return;const v=c.dataset.save,on=c.checked;c.disabled=true;try{if(on){await db.doc('saved/'+v).set({v,at:new Date().toLocaleDateString('en-CA')});sav.add(v)}else{await db.doc('saved/'+v).delete();sav.delete(v)}c.disabled=false;c.closest('label').classList.toggle('on',on);const sv=$('showsav');sv.hidden=!sav.size&&!showSav;sv.textContent=`Saved (${sav.size})`}catch(err){c.checked=!on;c.disabled=false;c.closest('label').lastChild.textContent=' Could not save; try again'}});
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-hide]');if(!b||!db)return;const v=b.dataset.hide;b.disabled=true;try{if(hid.has(v)){await db.doc('hidden/'+v).delete();hid.delete(v)}else{await db.doc('hidden/'+v).set({v,at:new Date().toLocaleDateString('en-CA')});hid.add(v)}view()}catch(err){b.disabled=false;b.textContent='Could not save; try again'}});
-claude.use('db').then(async d=>{if(!d)return;try{const snap=await d.collection('hidden').get();snap.docs.forEach(x=>{const v=(x.data&&x.data().v)||x.id;if(v)hid.add(v)});db=d;view()}catch(err){}}).catch(()=>{});
+claude.use('db').then(async d=>{if(!d)return;try{const snap=await d.collection('hidden').get();snap.docs.forEach(x=>{const v=(x.data&&x.data().v)||x.id;if(v)hid.add(v)});db=d;try{const s2=await d.collection('saved').get();s2.docs.forEach(x=>{const v=(x.data&&x.data().v)||x.id;if(v)sav.add(v)})}catch(err){}view()}catch(err){}}).catch(()=>{});
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const [v,i]=b.dataset.copy.split(':');const x=all.find(y=>y.v===v);const txt=`"${x.c[+i].t}"\n\nVideo: ${x.title}${x.alt.length?'\nAlso titled: '+x.alt.join('; '):''}\n${x.ch} · https://www.youtube.com/watch?v=${x.v}`;try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(err){b.textContent='Select and copy'}});
 fetch('data.json').then(r=>r.json()).then(d=>{
   all=d.videos.map(x=>Object.assign(x,{hay:[x.ch,x.title,...x.alt,...x.gigs.map(g=>g.t),x.sum,...x.c.map(c=>c.t)].join(' ').toLowerCase()}));
