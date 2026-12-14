@@ -488,6 +488,14 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCtZBV-AptH_1ijpuuU76z5w | Ubiquitous | Ubiquitous (found name; added from video queue 2026-12-13) | iy6_LxRSaig |
 | UC6Y3Cp9bfGz1dMxO6FyADxA | DannyOnDemand | DannyOnDemand (found name; added from video queue 2026-12-13) | rD1DYZCX3jU |
 | UC1rlTlS2m68HZcfsUzQwi4g | Charlie Newnham | Charlie Newnham (found name; added from video queue 2026-12-13) | 9DJU--2QI5c |
+| UC2o-zbQpQwCOLVWOonUc4WA | Chris West | Chris West (found name; added from video queue 2026-12-14) | 4-DRt3xZ9b4 |
+| UCsMh2lZgRSe0WhSocYonhsg | AI ProfitX | AI ProfitX (found name; added from video queue 2026-12-14) | AKtUlh5C088 |
+| UCwIeIaUn3JtFaxB4vFDJS4A | Blake Basuel | Blake Basuel (found name; added from video queue 2026-12-14) | bgtJUSAoPLI |
+| UCEzU7p3e3gZbBCPP20KLkLQ | Clay Lawrence | Clay Lawrence (found name; added from video queue 2026-12-14) | Q5t4wFt06ks |
+| UC5tRM6xqefWz4zF2o1Xr7mw | Steven Law | Steven Law (found name; added from video queue 2026-12-14) | Vv6YJENti2I |
+| UCTv1voaI7LuEDeCbDMkCwiA | Midlife Reinvention with LeeAnn | Midlife Reinvention with LeeAnn (found name; added from video queue 2026-12-14) | YuvmTTZL1m0 |
+| UCQoXiGeYF606vG8zcrWvsnA | Nick Castle | Nick Castle (found name; added from video queue 2026-12-14) | cQESIJHULyw |
+| UCukxylq4xJppUDMW-gi-9jQ | George McConnell | George McConnell (found name; added from video queue 2026-12-14) | u4lV32cOfZI |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
