@@ -37,6 +37,7 @@ button[aria-pressed=true]{background:var(--rose);color:#1a0f1f;border-color:var(
 <button id="only" aria-pressed="true">Call-outs only</button>
 <span id="chips"></span>
 <button id="showsav" aria-pressed="false" hidden>Saved (0)</button>
+<button id="clrsav" hidden>Deselect Saved</button>
 <button id="showhid" aria-pressed="false" hidden>Removed (0)</button>
 <select id="sort" aria-label="Sort"><option value="c">Most call-outs</option><option value="v">Most viewed</option><option value="d">Newest</option><option value="o">Oldest</option></select>
 <div id="count">Loading the comments…</div>
@@ -71,7 +72,7 @@ footer{max-width:1240px;margin:auto;padding:0 16px 40px;color:var(--mute);font-s
 const T={sales_pitch:'Sales pitch',numbers:'Numbers',scam:'Scam',misleading:'Misleading'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-let all=[],shown=50,tag='',only=true,hid=new Set(),showHid=false,sav=new Set(),showSav=false,db=null;
+let armed=false,all=[],shown=50,tag='',only=true,hid=new Set(),showHid=false,sav=new Set(),showSav=false,db=null;
 const fmt=n=>n==null?'':n>=1e6?(n/1e6).toFixed(1)+'M views':n>=1e3?Math.round(n/1e3)+'K views':n+' views';
 $('chips').innerHTML=Object.entries(T).map(([k,v])=>`<button data-t="${k}" aria-pressed="false">${v}</button>`).join(' ');
 function card(x){
@@ -93,6 +94,7 @@ function view(){
   r.sort(s==='v'?(a,b)=>(b.views||0)-(a.views||0):s==='d'?(a,b)=>b.date.localeCompare(a.date):s==='o'?(a,b)=>a.date.localeCompare(b.date):(a,b)=>b.c.length-a.c.length||(b.views||0)-(a.views||0));
   $('count').textContent=showSav?`${r.length} saved videos (click Saved again to go back)`:showHid?`${r.length} removed videos (click Removed again to go back)`:`${r.length} of ${all.length} videos`;
   const sv=$('showsav');sv.hidden=!db||!sav.size&&!showSav;sv.textContent=`Saved (${sav.size})`;sv.setAttribute('aria-pressed',showSav);
+  const cb=$('clrsav');cb.hidden=!db||!sav.size;cb.textContent='Deselect Saved';armed=false;
   const sh=$('showhid');sh.hidden=!db||!hid.size&&!showHid;sh.textContent=`Removed (${hid.size})`;sh.setAttribute('aria-pressed',showHid);
   $('list').innerHTML=r.slice(0,shown).map(card).join('');
   $('more').hidden=r.length<=shown;
@@ -103,8 +105,9 @@ $('only').addEventListener('click',e=>{only=!only;e.currentTarget.setAttribute('
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tag=tag===b.dataset.t?'':b.dataset.t;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===tag));shown=50;view()});
 $('more').addEventListener('click',()=>{shown+=50;view()});
 $('showhid').addEventListener('click',()=>{showHid=!showHid;showSav=false;shown=50;view()});
+$('clrsav').addEventListener('click',async e=>{const b=e.currentTarget;if(!db||!sav.size)return;if(!armed){armed=true;b.textContent=`Click again to clear all ${sav.size} saved`;setTimeout(()=>{if(armed){armed=false;b.textContent='Deselect Saved'}},5000);return}armed=false;b.disabled=true;b.textContent='Clearing…';const left=new Set();for(const v of [...sav]){try{await db.doc('saved/'+v).delete()}catch(err){left.add(v)}}sav=left;showSav=false;b.disabled=false;view();if(left.size)b.textContent=`${left.size} could not be cleared; try again`});
 $('showsav').addEventListener('click',()=>{showSav=!showSav;showHid=false;shown=50;view()});
-$('list').addEventListener('change',async e=>{const c=e.target.closest('input[data-save]');if(!c||!db)return;const v=c.dataset.save,on=c.checked;c.disabled=true;try{if(on){await db.doc('saved/'+v).set({v,at:new Date().toLocaleDateString('en-CA')});sav.add(v)}else{await db.doc('saved/'+v).delete();sav.delete(v)}c.disabled=false;c.closest('label').classList.toggle('on',on);const sv=$('showsav');sv.hidden=!sav.size&&!showSav;sv.textContent=`Saved (${sav.size})`}catch(err){c.checked=!on;c.disabled=false;c.closest('label').lastChild.textContent=' Could not save; try again'}});
+$('list').addEventListener('change',async e=>{const c=e.target.closest('input[data-save]');if(!c||!db)return;const v=c.dataset.save,on=c.checked;c.disabled=true;try{if(on){await db.doc('saved/'+v).set({v,at:new Date().toLocaleDateString('en-CA')});sav.add(v)}else{await db.doc('saved/'+v).delete();sav.delete(v)}c.disabled=false;c.closest('label').classList.toggle('on',on);const sv=$('showsav');sv.hidden=!sav.size&&!showSav;sv.textContent=`Saved (${sav.size})`;$('clrsav').hidden=!sav.size}catch(err){c.checked=!on;c.disabled=false;c.closest('label').lastChild.textContent=' Could not save; try again'}});
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-hide]');if(!b||!db)return;const v=b.dataset.hide;b.disabled=true;try{if(hid.has(v)){await db.doc('hidden/'+v).delete();hid.delete(v)}else{await db.doc('hidden/'+v).set({v,at:new Date().toLocaleDateString('en-CA')});hid.add(v)}view()}catch(err){b.disabled=false;b.textContent='Could not save; try again'}});
 claude.use('db').then(async d=>{if(!d)return;try{const snap=await d.collection('hidden').get();snap.docs.forEach(x=>{const v=(x.data&&x.data().v)||x.id;if(v)hid.add(v)});db=d;try{const s2=await d.collection('saved').get();s2.docs.forEach(x=>{const v=(x.data&&x.data().v)||x.id;if(v)sav.add(v)})}catch(err){}view()}catch(err){}}).catch(()=>{});
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const [v,i]=b.dataset.copy.split(':');const x=all.find(y=>y.v===v);const txt=`"${x.c[+i].t}"\n\nVideo: ${x.title}${x.alt.length?'\nAlso titled: '+x.alt.join('; '):''}\n${x.ch} · https://www.youtube.com/watch?v=${x.v}`;try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(err){b.textContent='Select and copy'}});
