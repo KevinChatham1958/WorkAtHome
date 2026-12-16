@@ -451,21 +451,13 @@ class Ctx:
 
 
 # Bottom of every built page (idea, category and creator pages): the two paths (Gig Finder,
-# quiz) and the weekly email signup (Kit form 10117206, Production Process §17). Matches the
-# homepage since Nov 5, 2026.
+# quiz). The weekly email signup box was removed Dec 16, 2026 (Kevin dropped the newsletter
+# for the Side Hustle Truth videos).
 def bottom_html(ctx):
     return f"""<section class="signup-wrap">
     <div class="cta-pair cta-one">
       <a class="cta-card" href="{ctx.base}/" data-cta="page-browse"><b>Browse the Database</b><span>Search by keyword, filter by gig type, or search by creator.</span><em>Explore the Gig Database</em></a>
     </div>
-  </section>
-  <section class="signup-wrap">
-    <form class="signup shi-signup" action="https://app.kit.com/forms/10117206/subscriptions" method="post" data-src="gig-page">
-      <p class="signup-kicker">Free Newsletter</p>
-      <h2 class="signup-head">New gigs in your inbox every week</h2>
-      <p>One email a week: the Gig of the Week, with our honest take, plus 7 more of the newest work-at-home gigs. Unsubscribe anytime. <a href="{ctx.base}/privacy/">Privacy</a></p>
-      <div class="signup-row"><label class="sr" for="shi-email">Your email address</label><input id="shi-email" type="email" name="email_address" placeholder="Your email address" autocomplete="email" required><button type="submit">Subscribe Free</button></div>
-    </form>
   </section>"""
 
 
@@ -483,7 +475,6 @@ def footer_html(ctx):
   <div class="wrap">
     <nav class="h-foot-links" aria-label="Footer">
       <a href="{ctx.base}/">Browse Database</a>
-      <a href="{ctx.base}/subscribe/">Subscribe</a>
       <a href="{ctx.base}/about.html">About</a>
       <a href="mailto:website@sidehustleintel.org">Contact</a>
       <a href="{ctx.base}/privacy/">Privacy</a>
@@ -545,7 +536,6 @@ def shell(ctx, site, *, title, desc, canonical, og_type, schema, main, extra_scr
     </button>
     <nav class="nav home-nav" id="home-nav" aria-label="Main">
       <a href="{b}/" data-cta="page-header">Browse Database</a>
-      <a href="{b}/subscribe/" data-cta="page-header-subscribe">Subscribe</a>
       <a href="{b}/about.html">About</a>
       <a href="{b}/comments/" data-cta="page-header-comments">Comments/Suggestions</a>
     </nav>
