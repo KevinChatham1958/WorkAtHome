@@ -497,6 +497,14 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCQoXiGeYF606vG8zcrWvsnA | Nick Castle | Nick Castle (found name; added from video queue 2026-12-14) | cQESIJHULyw |
 | UCukxylq4xJppUDMW-gi-9jQ | George McConnell | George McConnell (found name; added from video queue 2026-12-14) | u4lV32cOfZI |
 | UCVJCncxDMhQNmDCV63jpPyw | Rankable Studio | Rankable Studio (found name; added from video queue 2026-12-14) | 0PrJrWOOI3k |
+| UCu7qJDjzLmY7Xpnu0CtVmMw | ArbitrageAiden | ArbitrageAiden (found name; added from video queue 2026-12-18) | gwqqe39XfTE |
+| UC5fXIRj6DUaIErf_auKtTUA | Drew Builds Pages | Drew Builds Pages (found name; added from video queue 2026-12-18) | eh2UDGR4adI |
+| UCwxnz4IInLlgmIKR9zJxjSw | GillyVans | GillyVans (found name; added from video queue 2026-12-18) | VhAoWpqyuq4 |
+| UCahr-e7ri0wYs7D0xzZmoIg | GigReviewer | GigReviewer (found name; added from video queue 2026-12-18) | n0NWen_l06w |
+| UCvY-utXG5TfGRF5xWd4zDSg | Shaz Mathew | Shaz Mathew (found name; added from video queue 2026-12-18) | qBltxiKXDmU |
+| UCCaU5ZvjU81mmsh15-tI3gw | AI With Zygis | AI With Zygis (found name; added from video queue 2026-12-18) | YDLojoq3t0s |
+| UCcvk5yOdyUnYjayt1-MOFXg | Anthony Fernandez | Anthony Fernandez (found name; added from video queue 2026-12-18) | JAvFy2SlkRw |
+| UCgrFi_2L8JXtB_m5V59H7cQ | Ippei - Rank and Rent SEO | Ippei (found name; added from video queue 2026-12-18) | YP4ZFGxjcJk |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
