@@ -505,6 +505,19 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCCaU5ZvjU81mmsh15-tI3gw | AI With Zygis | AI With Zygis (found name; added from video queue 2026-12-18) | YDLojoq3t0s |
 | UCcvk5yOdyUnYjayt1-MOFXg | Anthony Fernandez | Anthony Fernandez (found name; added from video queue 2026-12-18) | JAvFy2SlkRw |
 | UCgrFi_2L8JXtB_m5V59H7cQ | Ippei - Rank and Rent SEO | Ippei (found name; added from video queue 2026-12-18) | YP4ZFGxjcJk |
+| UCPZGxXJn3ur6dqnYael24Cw | Lauren & Connor | Lauren & Connor (found name; added from video queue 2026-12-20) | V5o8GAh7KsQ |
+| UCTV62GKvsJcxzjHLhReYklg | Bootstrapped Secrets | Bootstrapped Secrets (found name; added from video queue 2026-12-20) | w24E1rHPinY |
+| UCwjDLq70gf6j9B5ykweXJRg | Samazonkdp | Samazonkdp (found name; added from video queue 2026-12-20) | 5JKaGfQD8nQ |
+| UCzyyzSCzgJc7jjELGklMNUA | Elevate Publishers | Elevate Publishers (found name; added from video queue 2026-12-20) | h1dAXu_G_fc |
+| UCX_QAfWDjx45p3H2srYAEqg | Wealth Wisdom | Wealth Wisdom (found name; added from video queue 2026-12-20) | Hxv3hzgvBDc |
+| UCo-EfxOtOKueakTKRbWPPhg | Matt Lauritano | Matt Lauritano (found name; added from video queue 2026-12-20) | r9YMK-bnYtY |
+| UCiJR-JGFWRcwZU07qkeNCdg | Nadorb | Nadorb (found name; added from video queue 2026-12-20) | d-D_Ph5RkzM |
+| UCL97pf1uPEHhwsbHk4geABw | CreatorMoneyAcademy | CreatorMoneyAcademy (found name; added from video queue 2026-12-20) | yZ5O0rPJgo8 |
+| UCkEj6ePNBpVtBz3-uNh54yg | Steffen Miro | Steffen Miro (found name; added from video queue 2026-12-20) | PbacJ6KzKh0 |
+| UCGnqwVR7TJEdIC-BOUo1WPw | Kazi Shad Ahmed | Kazi Shad Ahmed (found name; added from video queue 2026-12-20) | 91tiWF5tBFM |
+| UCC5QqJYcJ1BGXx6j4Y9dJ-A | Lauren Keys | Lauren Keys (found name; added from video queue 2026-12-20) | Dlg13ny4Ysc |
+| UCYdY1Lv99ctnHHWys2TB7Ug | Szymon Wiktor | Szymon Wiktor (found name; added from video queue 2026-12-20) | mhrNCxdsGgE |
+| UCKJn8oR4qN_0lDw8dKZ6wlg | Adam Lyttle | Adam Lyttle (found name; added from video queue 2026-12-20) | 97nJhSJankI |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
