@@ -518,6 +518,20 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCC5QqJYcJ1BGXx6j4Y9dJ-A | Lauren Keys | Lauren Keys (found name; added from video queue 2026-12-20) | Dlg13ny4Ysc |
 | UCYdY1Lv99ctnHHWys2TB7Ug | Szymon Wiktor | Szymon Wiktor (found name; added from video queue 2026-12-20) | mhrNCxdsGgE |
 | UCKJn8oR4qN_0lDw8dKZ6wlg | Adam Lyttle | Adam Lyttle (found name; added from video queue 2026-12-20) | 97nJhSJankI |
+| UCdKcqXvD-Hb7P3ZbKLSta3Q | Andrew | Andrew (found name; added from video queue 2026-12-22) | 2rWd4RLMBdU |
+| UCtkVaATavOiyeG5nx2ZCH8w | Awa K. Penn | Awa K. Penn (found name; added from video queue 2026-12-22) | QttiR38Qfig |
+| UCpniMERiOfJymQ-MsdW8B_A | Beverly Dines | Beverly Dines (found name; added from video queue 2026-12-22) | PE6wGx8bzMI |
+| UCs5wAPodliO0oVxiTD8ruvg | Biaheza | Biaheza (found name; added from video queue 2026-12-22) | 0F9j2pGBNGg |
+| UC5lAdzdRAiktBcmVG2WwaVw | Callum Carver | Callum Carver (found name; added from video queue 2026-12-22) | EAGy5WDjZD8 |
+| UCbejLOW4R9zUo1JWgqFE6RA | E1Farhan | E1Farhan (found name; added from video queue 2026-12-22) | IpREF5mdP3c |
+| UCcAA2NK0cS2mldLQS2cjzuw | Everygen AI | Everygen AI (found name; added from video queue 2026-12-22) | 6MnEdqYANaI |
+| UCmMM03CkbXnu6TuDeTIvc0w | Franklin Hatchett | Franklin Hatchett (found name; added from video queue 2026-12-22) | drJTYrJY4Es |
+| UCgASt13C8mLCUF9xAjF-E8A | Justin Bryant | Justin Bryant (found name; added from video queue 2026-12-22) | Uf1WuEA2Obg |
+| UCRQfGDQkcYf7UnzjZiTcfpg | Luigi Fiano | Luigi Fiano (found name; added from video queue 2026-12-22) | DRQVy0gXpdQ |
+| UCI2HSs9-slUtQIVzb-LsUvg | Marshall Malaba | Marshall Malaba (found name; added from video queue 2026-12-22) | ATgp1dhqt2I |
+| UCxTuSRzCrESkv7R81GglJeQ | Patryk Marketer | Patryk Marketer (found name; added from video queue 2026-12-22) | pX8chkakW8Y |
+| UCKvg_pzwZLGvVbOCH5o4yXQ | Warren Pink | Warren Pink (found name; added from video queue 2026-12-22) | 7dl3eFAH4V0 |
+| UCZLFu8bHbwtnIgWLg5UtINw | vidIQ | vidIQ (found name; added from video queue 2026-12-22) | CbRPwiFHEQE |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
