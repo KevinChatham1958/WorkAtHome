@@ -160,6 +160,10 @@ def main():
             'video': v, 'title': it['snippet'].get('title'), 'channel': it['snippet'].get('channelTitle'),
             'published': it['snippet'].get('publishedAt', '')[:10],
             'comment_total': int(it.get('statistics', {}).get('commentCount', 0) or 0),
+            # Description and views (Dec 25, 2026): Side Hustle Truth research reads the
+            # description's links and fine print. Only on the short-lived comments-work branch.
+            'description': (it['snippet'].get('description') or '')[:6000],
+            'views': int(it.get('statistics', {}).get('viewCount', 0) or 0),
             'recheck': v in recheck,
             'gigs': [{'id': g['id'], 'title': g.get('title'), 'name': g['name']} for g in gigs[v]],
             'comments': [], 'comments_off': False,
