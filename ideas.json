@@ -39,6 +39,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-ugc-videos-local-business-free-sample-moneyguy",
+    "name": "AI-made UGC-style promo videos for local businesses, sold by cold email with a watermarked free sample",
+    "title": "AI UGC Videos for Local Businesses",
+    "category": "Marketing & content",
+    "tags": [
+      "ugc videos",
+      "ai video",
+      "local businesses",
+      "cold email",
+      "claude code"
+    ],
+    "cost": "Low startup cost (Claude subscription, AI video credits, separate business email)",
+    "found": "Money Guy",
+    "what": "You have Claude research local businesses in your city (restaurants, gyms, salons, small shops) and write a personalized cold email to each, saved as Gmail drafts you check before sending in small batches. Interested owners get a free watermarked sample video made from their own product photos. If they like it, they buy a package of short UGC-style promo videos, which the creator generated through the Topview plugin inside Claude Code, and receive the files without the watermark. His packages were 5 videos for $50, 10 for $100 and 15 for $150.",
+    "pitch": "The creator says many local businesses have good products but weak online content, and AI lets you make promo videos without filming anything. He sees repeat work as the upside: once a business is happy, it will need videos for new products.",
+    "best": "People comfortable sending cold email in volume and judging video quality, who can accept a slow, low-paying start.",
+    "truth": "This is an unusually honest result: the title promises $1,000 in 7 days, but the video shows about 300 emails, five replies and one $50 order, and he says so. At $10 a video you would need many clients to earn real money, and he admits his pricing was too low. Cold email to businesses must follow anti-spam rules (CAN-SPAM in the US, stricter consent rules in the EU and UK), and UGC-style ads with AI people can come across as fake customer testimonials, which advertising rules frown on. The video closes with a detailed pitch for Topview's annual plan; the description's Topview link is an affiliate-style link, and it says some links on the channel are affiliate links.",
+    "url": "https://www.youtube.com/watch?v=t19V7pb9-3I",
+    "video_title": "I Asked Claude To Make Me $1000 in 7 Days",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "pallet-wood-planer-cutting-boards-shelves-fwmm",
     "name": "Planing free pallets and barn wood into cutting boards, shelves and furniture",
     "title": "Reclaimed Pallet Wood Goods",
@@ -213,6 +249,44 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "name": "Faith-based printable and tablet journals and planners (prayer, Bible study, gratitude, grief)",
+    "title": "Faith-Based Digital Journals",
+    "category": "Digital & subscription products",
+    "tags": [
+      "prayer journal",
+      "christian printables",
+      "bible study planner",
+      "digital planner",
+      "gratitude journal"
+    ],
+    "cost": "Near-zero cost (design software and marketplace listing fees)",
+    "found": "Nelly Mhangami",
+    "what": "You design printable or tablet-friendly journals that help people pray, reflect and plan their days around their faith: prayer journals, Bible study planners, gratitude journals, and journals for grief or for new believers. The creator's suggested first step is to design seven simple pages for one week of prayer (a morning verse, gratitude, and evening reflection) and use them yourself before selling. The finished files are sold as digital downloads, so there is nothing to print or ship.",
+    "pitch": "The creator says the product itself is a form of ministry, meeting people quietly when they most need it, and that it fits around family and church life. She frames it as one of ten digital businesses a Christian can start in 2027.",
+    "best": "People of faith who like page design and know what would genuinely help someone in prayer or study, and who are willing to build a catalog over time.",
+    "truth": "Faith-based journals and planners are a real and popular niche on marketplaces like Etsy, and the one-week test is a sensible, low-cost way to start. The video gives no sales figures, platforms or prices, and this idea gets well under a minute in a ten-item list, so you will need to learn listing and marketing elsewhere. The niche is crowded, so specific audiences (grief, new believers) will matter. The video uses AI narration with the creator's photo, which the description discloses. The description links to her own interactive journals and Bible apps, a free Skool community and a lead-magnet checklist, so she sells products in this space.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "id": "faith-prayer-journals-planners-nellymhangami",
+    "url": "https://www.youtube.com/watch?v=7kew1oC6QUw",
+    "video_title": "If You're a Christian, You Have to Start One of These 10 Digital Businesses in 2027",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
   },
   {
     "id": "tiktok-shop-affiliate-review-videos-follower-thresholds",
@@ -764,6 +838,41 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "high-ticket-gmv-max-ai-tiktok-shop-affiliate-moealamawi",
+    "name": "AI-generated TikTok Shop affiliate videos for high-priced products that brands are already pushing with ads",
+    "title": "High-Ticket AI TikTok Shop Affiliate",
+    "category": "E-commerce",
+    "tags": [
+      "tiktok shop",
+      "affiliate marketing",
+      "ai video",
+      "faceless",
+      "gmv max"
+    ],
+    "cost": "Low startup cost (an AI image and video tool subscription; the account needs 5,000 followers before affiliate approval)",
+    "found": "Moe Alamawi",
+    "what": "You earn TikTok Shop commissions by posting short, fully AI-generated product videos, so you never buy or hold the product. The creator picks products priced over $100 with few competing creators (under about 400) and heavy brand ad spending, because TikTok's GMV Max ad system pushes the brand's budget behind affiliate videos that convert. Videos follow what he calls a 'trust to buy' style: a simple product-in-hand or try-on clip with small, natural captions instead of hard-sell discount text. He shows doing the product research, image and video generation in one tool (1take), where one example product paid $17.26 per sale.",
+    "pitch": "The creator says one account did about $280,000 in sales and roughly $56,000 in commissions in a month with all-AI videos. He argues high-ticket products are open because on-camera affiliates avoid buying expensive samples, and that the brand's own ad spend does the heavy lifting once a video converts.",
+    "best": "People who like product research and short-form video and want an online affiliate business with no camera, inventory or shipping.",
+    "truth": "The headline $277K is sales, not earnings; the stated commission is about $56,000, he doesn't say whose account it was, and the student results he cites are his own unverified claims. Fully AI try-on and product videos of items you've never handled risk misleading buyers; TikTok requires AI-generated content to be labeled and has its own Shop content rules, and buying a ready-made account, which he says his students no longer do, breaks TikTok's terms. TikTok Shop's affiliate program is only open in some countries. The creator sells one-on-one coaching (Momentum Academy Inner Circle), and the free live training he promotes leads toward it; he also promotes 1take throughout as the 'best AI software' with a tracking link and doesn't say whether he is paid for it, though it looks like he may earn from sign-ups.",
+    "url": "https://www.youtube.com/watch?v=K8X6cEScWV4",
+    "video_title": "$277k in 30 days with 1 AI Faceless TikTok Shop using Claude AI",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$100\u2013$500"
+  },
+  {
     "id": "faceless-youtube-channel-screen-recordings",
     "name": "Faceless YouTube channel using screen recordings and voice-over",
     "title": "Screen-Recording YouTube Channel",
@@ -1015,6 +1124,42 @@
       "novisits",
       "noai"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "youtube-comment-reply-manager-saas-automateai",
+    "name": "AI YouTube comment reply manager sold to creators as a monthly subscription (built with Claude Code)",
+    "title": "YouTube Comment Reply Tool",
+    "category": "AI & automation",
+    "tags": [
+      "youtube comments",
+      "saas",
+      "claude code",
+      "creator tools",
+      "subscription software"
+    ],
+    "cost": "Low startup cost (AI coding tool, hosting and API usage)",
+    "found": "Automate AI Consulting",
+    "what": "A small web app that pulls in a creator's unanswered YouTube comments, has AI draft a first reply to each, and lets the creator approve or edit before posting. The creator built hers for her own channel with Claude Code and made it multi-tenant so other accounts can sign up. Her example offer is $49 a month to other YouTube creators; 20 subscribers would bring in about $1,000 a month.",
+    "pitch": "The creator says the best products come from your own pain points: replying to comments takes her hours a week and gets worse as a channel grows, while the comments are valuable market research. She says something that only saves five minutes a day won't sell; this saves hours.",
+    "best": "Builders comfortable shipping and maintaining a small software tool, ideally with their own YouTube channel to test it on.",
+    "truth": "Scratching your own itch is a good way to find a product, and comment management is a real chore for growing creators. She has not sold it yet; the $49 price and 20 customers are her example. Competing tools already exist, and anything posting to YouTube must follow YouTube's API rules and quota limits, which takes more upkeep than a weekend build. The video promotes her paid AI Money Hub community.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=bFcEsfJtruc",
+    "video_title": "How I\u2019d Make $1,000 With AI in 48 Hours",
+    "published": "2026-12-22",
     "cost_level": "Under $100"
   },
   {
@@ -1461,6 +1606,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "life-event-pdf-guides-scribd-podcast-frankgarrett",
+    "name": "Evergreen PDF guides for hard life moments, marketed with free Scribd chapters, a faceless podcast and answer pages",
+    "title": "Evergreen Life-Event PDF Guides",
+    "category": "Digital & subscription products",
+    "tags": [
+      "pdf guides",
+      "digital products",
+      "faceless marketing",
+      "podcast",
+      "scribd"
+    ],
+    "cost": "Very low startup cost (AI subscription, a sales platform and a simple website)",
+    "found": "Frank Garrett",
+    "what": "You write practical PDF guides for problems that never go away, such as planning a funeral in a week, selling a house without an agent, the first 90 days after a type 2 diabetes diagnosis, or losing a pet. Research comes from the 2- and 3-star reviews of popular Amazon books on the topic; ChatGPT or Claude drafts the outline, templates, checklists and scripts, and you add the real-life experience. Marketing is done once and left running: a free sample chapter uploaded to document sites like Scribd, the guide read as a faceless podcast on Spotify and Apple Podcasts, and simple answer pages for each big question in the niche, all linking to the guide. After a sale, an automatic email sequence offers a related guide or bundle.",
+    "pitch": "The creator says he made $6,990 last week, about 27 orders a day at a $37 average order spread across 10 or so guides and bundles, working one or two days a week. He says evergreen topics keep selling for years and every piece of marketing keeps working after he stops.",
+    "best": "Patient writers who can research sensitive topics carefully and are willing to build content that pays off slowly.",
+    "truth": "The product approach is sound, and his insistence on checking health, legal and money facts and labelling guides as not professional advice is important for topics like diabetes or selling a home. The $6,990-a-week figure is his own and unverified, and he admits the first months brought guides that didn't sell and pages nobody found. He says he doesn't run ads, yet the course pitch at the end includes 'the Facebook ad strategy I use to scale'. The video promotes his paid course, the Passive PDF Method (pdfpassive.io), which also offers ready-made PDFs to sell.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=jjmhwrbW5rI",
+    "video_title": "i'm lazy, but i make 6990 a week using pdfs",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-digital-products",
     "name": "AI-assisted digital products, ebooks, templates, and courses",
     "title": "AI Digital Products and Courses",
@@ -1897,6 +2079,43 @@
       "nocamera",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "podcast-guest-booking-agent-experts-shanehummus",
+    "name": "Podcast guest booking agent for authors, coaches and business owners, paid per interview landed",
+    "title": "Podcast Guest Booking Agent",
+    "category": "Marketing & content",
+    "tags": [
+      "podcast booking",
+      "podcast guest",
+      "pitching",
+      "coaches",
+      "authors"
+    ],
+    "cost": "Near-zero cost (AI subscription with web search; the creator says the tools are free)",
+    "found": "Shane Hummus",
+    "what": "You get experts booked as guests on podcasts. You find shows that fit a client, write each host a short personal pitch with topic ideas, and charge per interview landed; the creator's example math is $300 per booking. He suggests picking one kind of expert you understand (nurses, contractors, financial advisors), booking one of them on three shows for free to get a win, then using Claude with web search to build show lists and draft pitches that you check yourself before sending.",
+    "pitch": "The creator says authors, coaches and owners want podcast appearances because one good interview can bring customers for years, and hosts always need good guests. He cites a former stay-at-home mom whose booking company says it has placed over 50,000 interviews and brought in $13 million.",
+    "best": "Good writers who enjoy research and relationship-building, and who can handle a lot of unanswered emails.",
+    "truth": "Podcast booking is a real service with established agencies. The $13 million figure is the founder's own claim about a company built over more than a decade with a team, not what a solo beginner should expect. The creator's warning is the key one: generic mass pitches get ignored, so the work is careful, personalized outreach. Pay-per-booking means you only earn when hosts say yes, and you need clients who are genuinely interesting guests. The video promotes his free live YouTube training and his paid one-on-one YouTube coaching program (both linked in the description), which have nothing to do with this gig.",
+    "url": "https://www.youtube.com/watch?v=E2opB33B5sI",
+    "video_title": "13 Claude AI Side Hustles You've NEVER Heard Of (Full-Time Income)",
+    "situation_tags": [
+      "Strictly in-home",
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -2598,6 +2817,41 @@
       "nocamera",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "permit-expediter-contractors-flippers-shanehummus",
+    "name": "Building permit expediting for small contractors and house flippers, with Claude turning city checklists into step lists and letters",
+    "title": "Building Permit Expediter",
+    "category": "Local & professional services",
+    "tags": [
+      "permit expediter",
+      "building permits",
+      "contractors",
+      "house flippers",
+      "paperwork service"
+    ],
+    "cost": "Near-zero cost (phone, computer and an AI subscription; some cities require registration)",
+    "found": "Shane Hummus",
+    "what": "You handle the permit paperwork for contractors and house flippers who would rather not deal with the city. You fill out and submit the forms, answer the city's list of required fixes, and keep following up until the permit is approved; you don't draw plans. The creator suggests learning one city's rules well, offering a small contractor or flipper a flat fee for their next permit, and pasting the city's permit checklist into Claude to get a step-by-step list and draft letters.",
+    "pitch": "The creator points to a retired firefighter who learned the process flipping houses and now charges $250 to $300 an hour, adding about $40,000 to his income last year with no ads, cold calls or special license. He says almost nobody does it and a few hours a week can reach a full-time paycheck.",
+    "best": "Organized, persistent people who know construction or real estate in one city and don't mind lots of phone calls and follow-up.",
+    "truth": "Permit expediting is a real, established service, and the creator is upfront that every city has its own rules and some require you to register before acting for others. The $250 to $300 hourly rate belongs to one person with decades of local experience and is not checked; newcomers should expect to charge far less until they have a track record. Many cities now take submissions online, but you may still need the occasional trip to the permit office. Finding the first contractors takes outreach. The video promotes his free live YouTube training and his paid one-on-one YouTube coaching program (both linked in the description), which have nothing to do with this gig.",
+    "url": "https://www.youtube.com/watch?v=E2opB33B5sI",
+    "video_title": "13 Claude AI Side Hustles You've NEVER Heard Of (Full-Time Income)",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Local travel required"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "health",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -4380,6 +4634,39 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "shared-9x12-postcard-7-day-sellout-dynamic-pricing-hrm",
+    "name": "Selling out a shared 9x12 local-business postcard in one week with seasonal targeting and 'dynamic space pricing'",
+    "title": "Shared Postcard One-Week Sellout",
+    "category": "Marketing & content",
+    "tags": [
+      "9x12 postcard",
+      "direct mail",
+      "local advertising",
+      "shared mailer",
+      "eddm"
+    ],
+    "cost": "Low to moderate startup cost (sample piece; printing and postage are paid from advertisers' upfront payments)",
+    "found": "High Response Marketing",
+    "what": "You sell 16 ad spaces on a 9x12 postcard mailed to about 5,000 homes in chosen local neighborhoods, charging $350-399 per space and collecting payment upfront. Prep takes an afternoon: pick the best neighborhoods, set a mail date 4-6 weeks out tied to a season or holiday, and pre-fill each space with a category that is busy then (jewelers before Valentine's Day, gyms after New Year's), listing 5-10 businesses per category. You then talk to at least 10 owners a day, mostly in person plus calls and a few social messages, and ask each for referrals. Owners who say no get a text a few days later offering a half space at $175, and late in the week small 'column' ads at $20-50 fill leftover room.",
+    "pitch": "The creator says he can sell a whole card in seven days with no connections and keep about $4,000 profit, expecting two to three sales from every 10 owners he talks to. He says pitching where and when the card lands sells better than the number of homes reached, and that the half-space follow-up closes 20-30% of earlier no's without hard selling.",
+    "best": "Outgoing people comfortable talking to local business owners face to face and on the phone, who live in a town without an established shared-postcard operator.",
+    "truth": "Shared postcards are a real, long-running local advertising model, and his advice on timing and neighborhood targeting is practical. The one-week sellout, close rate and $4,000 profit are his own claims; he says it would be hard where a competitor already runs a card, and printing, design and postage costs aren't broken down. This is a sales business: most of the work is prospecting, much of it in person around town, and it relies on US Postal Service mail programs. The description links his paid 9x12 training system and a paid 'elite membership' private Facebook group, plus a printing contact offering postcard pricing, which he appears to be connected to. The description also says his results are not typical.",
+    "url": "https://www.youtube.com/watch?v=23tlqKDsg4o",
+    "video_title": "I could sell a 9x12 Postcard in a Week (in Your Town). Here\u2019s Exactly How.",
+    "situation_tags": [
+      "Local travel required",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "nocamera",
+      "noinventory",
+      "noai"
+    ],
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "logo-embroidery-local-trades-uniforms",
@@ -6810,6 +7097,42 @@
     "cost_level": "Under $100"
   },
   {
+    "name": "Content repurposing service for podcasters and coaches, built on AI transcripts",
+    "title": "Podcast Repurposing Service",
+    "category": "Marketing & content",
+    "tags": [
+      "content repurposing",
+      "podcast show notes",
+      "short video scripts",
+      "freelance writing",
+      "ai transcription"
+    ],
+    "cost": "Near-zero cost (a transcription app and an AI chat subscription)",
+    "found": "Flow Ai",
+    "what": "Podcasters, coaches and small business owners send you a long recording, such as a 45-minute interview. You transcribe it, pull out the key points, and use an AI chat tool working from the full transcript to draft show notes, five quotable lines with context, a newsletter draft and short video scripts. You then review and polish everything before sending it back. The creator uses Clipto for transcription and connects it to ChatGPT or Claude, but says pasting a transcript into any AI chat works too.",
+    "pitch": "The creator says these clients record a lot and have no time to repurpose it, so it is a service that can bring in income sooner than growing your own channel. Because everything is drawn from the transcript, quotes stay accurate, and he says one person can handle several clients without burning out.",
+    "best": "Organized writers and editors who can judge what makes a good clip or quote and are comfortable finding a few clients.",
+    "truth": "Repurposing long recordings into show notes, newsletters and clips is a real, established freelance service, and the workflow shown is sensible. No prices, client numbers or earnings are given, so you would have to set your own rates and find clients yourself. The title says \"for Free,\" but the method is built around Clipto, a paid app; the description offers a one-month free trial only to new Mac users. The whole video is a Clipto walkthrough with a custom link in the description; it doesn't say whether the creator is paid or earns from sign-ups, but it reads like a promotion. Free or cheaper transcription tools can do the same first step.",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "id": "podcast-repurposing-ai-transcripts-flowai",
+    "url": "https://www.youtube.com/watch?v=7WWM7_yNWyU",
+    "video_title": "Make Money with AI by Turning Long Videos into Short Videos for Free \ud83d\ude4c",
+    "published": "2026-12-25",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "lv-faith-based-coloring-books-kids-and-adults",
     "name": "Faith-based printable coloring books for children and adults",
     "title": "Faith-Based Coloring Books",
@@ -9010,6 +9333,44 @@
     "cost_level": "Under $100"
   },
   {
+    "name": "Self-published audiobooks on Audible through ACX, focused on self-improvement, thrillers, fantasy and romance series and children's collections",
+    "title": "ACX Audiobook Publishing",
+    "category": "Digital & subscription products",
+    "tags": [
+      "audiobooks",
+      "acx",
+      "audible",
+      "self publishing",
+      "amazon kdp"
+    ],
+    "cost": "Low startup cost (narration can be royalty share with nothing upfront, or paid)",
+    "found": "Bullion Academy",
+    "what": "You publish books as audiobooks on Audible through ACX, Amazon's audiobook platform. The creator ranks five types: narrow self-improvement titles that solve one problem (his top pick), thrillers that end every chapter on a question, fantasy and romance series planned three books at a time with the same narrator, and themed children's story collections for one age. You narrate yourself, hire a narrator, or use ACX royalty share so the narrator takes a cut instead of an upfront fee. His start-from-zero plan is to pick a searched-for problem, read bad reviews of bestsellers, and make the audiobook that fixes what they miss.",
+    "pitch": "The creator says audiobooks sell to people who are driving, cooking or at the gym, citing 157 million American listeners and over $2.4 billion in yearly U.S. sales. He says ACX pays 50% for exclusive titles, and shows an ACX dashboard he says recorded 3,791 audiobooks sold in March 2026.",
+    "best": "Writers who already publish ebooks, or can write a series or a focused self-help book, and who care about audio quality.",
+    "truth": "Audiobooks through ACX are a real route, and the genre advice (series, narrow problems) is sensible. The dashboard figure is shown but not explained (prices, number of titles, royalties), so treat it as unverified. ACX is only open to residents of a few countries (U.S., UK, Canada, Ireland), and his offer to help people elsewhere \"get onboard\" is not explained; check ACX's terms before relying on it. Check current royalty rates and narration rules yourself, as he also advises. He sells one-on-one mentorship and links it in the description.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "id": "acx-audiobooks-five-genres-bullionacademy",
+    "url": "https://www.youtube.com/watch?v=B9tXZ2lsAv4",
+    "video_title": "STOP Publishing Ebooks! Sell These 5 Audiobooks in 2027",
+    "published": "2026-12-23",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "paid-skool-community-membership-live-qa",
     "name": "Paid monthly community membership with weekly live Q&As (Skool)",
     "title": "Paid Community on Skool",
@@ -10328,6 +10689,41 @@
       "nocamera",
       "novisits",
       "noai"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "free-result-lead-magnets-local-agency-gohighlevel-seanstandberry",
+    "name": "AI marketing agency for local businesses that wins clients with free-result lead magnets (instant website redesigns, ad mockups, AI receptionist demos) built in GoHighLevel",
+    "title": "AI Lead Magnet Agency",
+    "category": "Marketing & content",
+    "tags": [
+      "marketing agency",
+      "lead magnets",
+      "website redesign",
+      "gohighlevel",
+      "ai receptionist"
+    ],
+    "cost": "Moderate startup cost (GoHighLevel subscription after a free trial, plus small AI costs per lead)",
+    "found": "Sean Standberry",
+    "what": "You run a small marketing agency that gives local business owners a finished result before asking for anything. Tools set up in GoHighLevel rebuild an owner's old website from their URL in about a minute, turn their website into three Facebook ads and a short video ad, make an Instagram carousel from a headshot, let them call a demo AI receptionist, or make a talking AI clone from a photo and voice clip. Owners leave their name, email and phone to keep the result, automated emails and texts follow up, and they book a call or pay directly. The creator's sample prices are $1,500 plus $97 a month for a website, $500 a month for social posts, $1,000 a month to run ads, $297 a month for the AI receptionist and $497 a month for six AI clone reels.",
+    "pitch": "The creator says the hardest part of an agency is getting someone on a call, and showing the result first means you don't have to convince anyone. He says the tools come as free ready-made 'snapshots', each carousel costs about 35 cents and each clone about 50 cents to make, and his own agency took in $300,000 in one month on Stripe.",
+    "best": "People comfortable selling to local business owners on the phone who want a concrete way to open conversations, and who will learn GoHighLevel.",
+    "truth": "Showing a free sample first is a sound way to open sales conversations, and the creator's cautions are sensible: send a redesigned site only to its owner and never publish it, and always get permission before cloning anyone. The prices are examples, not results, and the $300,000 month is his long-running agency's revenue, not a beginner's. The free tools only work inside a paid GoHighLevel account; the creator is a GoHighLevel affiliate who earns referral commissions through the trial link that unlocks his community and the snapshots, and existing GoHighLevel users pay $500 a year to join his community directly. Expect monthly platform fees and steady sales work before any client signs.",
+    "url": "https://www.youtube.com/watch?v=VxsxuscSX84",
+    "video_title": "I Built 7 Lead Magnets to Get Agency Clients and You Can Have it for Free | Sean Standberry",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "$500\u2013$2,000"
   },
@@ -12800,6 +13196,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ex-engineer-small-business-software-retainers-whylearn",
+    "name": "Freelance custom software for small businesses, billed as setup fees and monthly retainers, by an ex-corporate engineer",
+    "title": "Small Business Software Freelancing",
+    "category": "Local & professional services",
+    "tags": [
+      "freelance software",
+      "small business software",
+      "retainers",
+      "developer freelancing",
+      "custom tools"
+    ],
+    "cost": "Low startup cost (hosting, domains and development tools)",
+    "found": "WhyLearn",
+    "what": "A former corporate software engineer talks with business owners about their problems and builds software to solve them, charging project setup fees and monthly retainers. He says most projects are four figures and that this brought in about $19,100 in 2026, with another $5,300 from small subscription apps he built and sells to his own audience. His work mostly comes from his professional network and people he meets through his YouTube channel.",
+    "pitch": "The creator calls this his most underused income stream and says that in the AI era companies are hungry for people who can solve business problems with technology. He believes a repeatable sales system could triple or quadruple it.",
+    "best": "Experienced software developers who are willing to spend much of their time networking and selling.",
+    "truth": "This is a credible, plainly described income report: he gives modest numbers, lists his expenses (about $8,900 for the year), and admits he needed nearly a decade of professional experience and still struggles with sales. The figures are his own and unaudited. The gig is not for beginners; his own advice is that skill comes first and most of your time goes to finding clients. He sells YouTube and software mentorship and paid one-hour calls (linked in the description) and promotes his own subscription app.",
+    "url": "https://www.youtube.com/watch?v=r7EikuTInyo",
+    "video_title": "I Created My Own Job and Made $76,000 in 2026. Here's How",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "kdp-yearly-vision-board-clip-art-book-jeffsetlife",
     "name": "Year-dated vision board clip art books on Amazon KDP",
     "title": "Vision Board Clip Art Books",
@@ -13292,6 +13724,41 @@
       "noinventory"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "niche-ai-video-editor-app-tiktok-shop-creators-starterstory",
+    "name": "Subscription AI video-editing app built for one niche you already belong to (TikTok Shop affiliates and UGC creators), launched through tiered creator posts and community groups",
+    "title": "Niche AI Video Editing App",
+    "category": "AI & automation",
+    "tags": [
+      "ai app",
+      "subscription app",
+      "tiktok shop",
+      "ugc creators",
+      "video editing"
+    ],
+    "cost": "Moderate startup cost (AI coding subscription about $200/month, hosting and AI processing, paid creator posts and ads)",
+    "found": "Starter Story",
+    "what": "You build a narrow app that fixes a chore you know first-hand; in this case an app that cuts dead space, retakes and filler words out of talking-head videos for TikTok Shop affiliates and UGC creators, charged at about $50 a month or about $700 a year. The founder planned with one AI tool, built with Claude, and runs it on services such as Modal and Deepgram for video processing, RevenueCat and Stripe for billing. To launch, he lined up well-known affiliates he knew to post on set days, paid smaller creators a few hundred dollars each, then offered TikTok Shop groups and courses a two-week free trial plus commission, and later boosted the best creator videos with TikTok ads.",
+    "pitch": "The 19-year-old founder says he hit nearly $10,000 on day one, a $30,000 day by day 11, over $500,000 in the first month and around $600,000 a month after three months, with about 11,000 subscribers on one billing platform and 60 to 65% margins after ads. His lesson is to take one small, profitable slice of a giant market that big competitors won't fight for, and build for people you already know.",
+    "best": "People already active in an online creator or seller niche who can build or co-build software with AI tools and have contacts willing to talk about it.",
+    "truth": "The revenue is shown on dashboards in the video but the numbers he reads aloud are muddled and growth has been flat since the first month; treat them as his own unaudited figures. Much of the speed came from advantages most people lack: years of TikTok Shop selling, a network of top affiliates who posted as friends, a co-founder CTO, engineers on Claude plans costing thousands, and an audience-heavy launch. He warns that some backend services became very expensive. The video's mid-roll offers a free AI app ideas database through a HubSpot link in the description.",
+    "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8",
+    "video_title": "I Built an App That Makes $20K PER DAY | Starter Story",
+    "situation_tags": [
+      "Strictly in-home",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "instagram-content-agency-for-businesses",
@@ -14467,6 +14934,44 @@
       "noai"
     ],
     "cost_level": "Over $2,000"
+  },
+  {
+    "id": "tiny-topic-puzzle-log-books-kdp-shanehummus",
+    "name": "Puzzle books, journals and log books for one tiny hobby or job, printed on demand by Amazon KDP",
+    "title": "Tiny-Topic Amazon KDP Books",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "low content books",
+      "puzzle books",
+      "log books",
+      "print on demand"
+    ],
+    "cost": "Near-zero cost (Amazon prints and ships each order)",
+    "found": "Shane Hummus",
+    "what": "You publish simple books on Amazon KDP, such as puzzle books, journals, log books or short how-to guides, each aimed at one narrow topic, like a puzzle book for one hobby or a log book for one kind of job. Amazon prints a copy when someone orders and ships it, so you never handle stock. The idea is to find small topics where buyers search and only a few weak books exist.",
+    "pitch": "The creator admits Amazon as a whole is crowded, but says demand beats competition in tiny topics where a searcher finds only three bad books. He says a member of his community was making about $30,000 a month from publishing before starting a YouTube channel about it.",
+    "best": "Patient people who like research and design and can produce many small, well-made books over time.",
+    "truth": "Print-on-demand through KDP is a real, low-cost way to sell books, and the narrow-topic advice is sensible. The $30,000-a-month figure is about a community member of the creator's and is unverified; most low-content publishers earn far less, and Amazon is crowded with near-identical books. The creator's point that the books plus a YouTube channel earned more is also his own pitch: the video funnels to his free YouTube training and paid one-on-one YouTube coaching.",
+    "url": "https://www.youtube.com/watch?v=GQkqac0PTzI",
+    "video_title": "13 One-Person Businesses That Have More Demand Than Competition",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "offline-marketing-qr-tracking-coreyganim",
@@ -16816,6 +17321,43 @@
       "novisits",
       "noai"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "name": "AI prompt packs for a specific tool (Suno music prompts) sold on Gumroad",
+    "title": "AI Prompt Packs",
+    "category": "Digital & subscription products",
+    "tags": [
+      "prompt packs",
+      "suno ai",
+      "gumroad",
+      "digital products",
+      "ai music"
+    ],
+    "cost": "Near-zero cost (Canva, an AI subscription and Gumroad fees)",
+    "found": "Travis Nicholson",
+    "what": "You build a downloadable pack of tested prompts for one AI tool and sell it on Gumroad. The creator's packs are for Suno, an AI music maker: organized sections of prompts for getting particular sounds or styles, laid out in Canva, plus bonus tips on using the tool. He sells several bundles and says one bundle alone has 587 sales.",
+    "pitch": "The creator says many people don't know how to prompt AI tools, so a well-organized, tested pack sells; he says he has made over $40,000 from his prompt packs and started at about $800 in his first month two years ago. He stresses it shouldn't be copy-and-paste ChatGPT output.",
+    "best": "Heavy users of one AI tool who have built up prompts that reliably work and can explain them clearly.",
+    "truth": "The creator shows his own Gumroad product and sales counts, which is more evidence than most, but the income totals are his own and unaudited. Prompt packs can date quickly when a tool changes, and many free prompt lists compete with them. Packs that imitate named artists' styles may also raise rights questions with some tools. He sells his own Gumroad growth guide, linked in the description, and the video promotes it.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "id": "suno-ai-prompt-packs-gumroad-travisnicholson",
+    "url": "https://www.youtube.com/watch?v=EwHA3rDpoD4",
+    "video_title": "5 Digital Products to SELL that can PAY your bills (I made $45k)",
+    "published": "2026-12-23",
     "cost_level": "Under $100"
   },
   {
@@ -20288,6 +20830,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "sample-edit-pitch-video-editing-edmondremington",
+    "name": "Freelance video editing for creators, pitched with a short free sample edit",
+    "title": "Video Editing for Creators",
+    "category": "Marketing & content",
+    "tags": [
+      "video editing",
+      "freelance editor",
+      "youtube editor",
+      "student side hustle"
+    ],
+    "cost": "Near-zero cost (a computer and editing software; free editors exist)",
+    "found": "Edmond Remington",
+    "what": "You turn a creator's raw footage into a finished video: cutting mistakes and adding captions, music and graphics. Most editors are paid per video. Instead of a DM asking 'do you need an editor?', the creator suggests taking the first 20 seconds of one of a creator's videos, improving one thing (such as a long intro), and sending that sample privately.",
+    "pitch": "He says editing came up in 23 of the 103 side hustle videos he reviewed, and that as a creator himself a short sample tells him quickly whether an editor understands his style. He almost ranked it in his top three.",
+    "best": "People who already edit or are willing to learn, and who can make unpaid samples while they build a client list.",
+    "truth": "The sample-edit approach is a sound way to stand out, and he is frank that the downside is time: those first 20 seconds can take hours while you're learning, before you've landed any work. No rates are given for editing. The video carries YouTube's paid-promotion label; the spoken sponsor segment is for ManyChat, while the description names Omnisend as sponsor (code EDMOND), and he also offers a free 'Creator Ecosystem Blueprint'.",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=s62RwEB6DrA",
+    "video_title": "I Watched 103 Side Hustle Videos. Here's What Will Make You Rich",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "buyer-trigger-keyword-review-content-niche-affiliate-amc-b5",
     "name": "Buyer-intent review and comparison content for affiliate offers in one niche",
     "title": "Buyer-Intent Affiliate Reviews",
@@ -21409,6 +21987,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "seasonal-classroom-bulletin-board-kits-etsy-jts",
+    "name": "AI-designed seasonal classroom bulletin board kits sold as printable downloads on Etsy",
+    "title": "Classroom Bulletin Board Kits",
+    "category": "Digital & subscription products",
+    "tags": [
+      "etsy printables",
+      "wall art",
+      "teacher products",
+      "bulletin board",
+      "digital downloads"
+    ],
+    "cost": "Very low startup cost (Etsy listing fees and an AI design/research tool subscription)",
+    "found": "Just Teachin Stuff",
+    "what": "You use Etsy sales data (the creator uses Ferza and EverBee) to test wall-art sub-niches before making anything; in the video, general classroom posters score poorly but seasonal classroom bulletin board and door kits show steady sales. You plan a themed kit (here seven St. Patrick's Day prints with one colour palette and style), generate the designs with AI using a best-selling listing as a style reference, upscale them to print size, and make mockup images. You write the title, 13 tags and description, list the kit as an instant download a few months ahead of the holiday, and aim to add one new set a week following the school calendar.",
+    "pitch": "The creator, a former teacher, says the making is now easy and the skill is picking a specific buyer and checking demand first. The tool's estimates show the top kit listing earning about $1,400-$1,500 a month and newer shops selling 100-200 kits a month, and he works out that about eight sales a day of a $20 bundle would make $5,000 a month.",
+    "best": "Teachers, former teachers and designers who know what classrooms need and can keep producing seasonal sets.",
+    "truth": "Seasonal teacher kits are a real Etsy category, and the creator's advice to check demand, avoid generic bundles and read every AI-written word is sound. The revenue numbers are a research tool's estimates of other shops' sales, not his own results, and he says most listings sell little and the first ones may get few views. Etsy has rules on describing AI-made items, which he tells viewers to check. Using a competitor's listing as a 'style reference' needs care so the result is not a copy. The Ferza, EverBee and Kittl links are affiliate links, and he promotes his own wall art course and paid Skool academy; Ferza is demonstrated through most of the video.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=OH2SVwcjtGo",
+    "video_title": "How to Start Digital Products Business in 2027 (Full Masterclass)",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "everyday-product-tiktok-shop-richard-yu",
     "name": "TikTok Shop affiliate videos showing products you already use",
     "title": "TikTok Shop Demo Videos",
@@ -21737,6 +22352,42 @@
     "url": "https://www.youtube.com/watch?v=O3g_m2i2IGU",
     "video_title": "Every AI Business Ranked from Worst to Best",
     "published": "2026-11-05",
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "luxury-business-content-agency-guarantee-mriliquid",
+    "name": "Content agency for luxury businesses with a views-and-revenue guarantee, grown through audits, cold calls and partnerships",
+    "title": "Luxury Business Content Agency",
+    "category": "Marketing & content",
+    "tags": [
+      "content agency",
+      "social media marketing",
+      "luxury brands",
+      "instagram",
+      "retainer"
+    ],
+    "cost": "Near-zero cost to start (later: commission-only callers and setters, lead scraping tools)",
+    "found": "Mr Iliquid",
+    "what": "You run short-form content (Instagram, TikTok, YouTube Shorts, Facebook) for high-end businesses and track the leads it brings in, for example with ManyChat, so you can show revenue from each post. The creator's offer promises at least 1 million views a month and $100,000 in revenue within six months, with a refund if you miss, and he talks about $10,000 monthly retainers. Clients come from a free 30-day trial pitched to your personal contacts, three-minute Instagram audit videos sent to 50 prospects a day, cold calls, referral swaps with paid-ads agencies (20% fees each way) and your own content. He also scrapes followers and commenters of competing agencies' posts with parser.im and has commission-only setters message them.",
+    "pitch": "The creator says it costs nothing to start, builds real sales and marketing skills, and every client can pay you month after month, unlike dropshipping or trading. He claims his own agency has made multiple seven figures and that a coaching program or software can be built on top later.",
+    "best": "Confident salespeople who already understand short-form content and can handle demanding, high-paying clients.",
+    "truth": "Running content for businesses is a real, common agency model, and his advice on knowing your show-up and close rates is sound. Almost everything else is the creator's own unverified claim, delivered with heavy certainty: 'guaranteed' 40% reply rates, a client 'every two days' and $10,000 a month 'in a matter of weeks.' Guaranteeing $100,000 in client revenue with a refund is a big risk for a beginner. Scraping competitors' commenters and mass-messaging them may break Instagram's terms, and asking relatives for their whole contact lists to send a pitch raises privacy and spam concerns. He mentions a free community and a coaching program he runs; no link is given in the description.",
+    "url": "https://www.youtube.com/watch?v=Nr4DZifpbx4",
+    "video_title": "How I\u2019d Build a $1M Content Agency From Scratch",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based",
+      "Requires hiring or managing others"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "noai"
+    ],
     "cost_level": "Under $100"
   },
   {
@@ -25476,6 +26127,44 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "faceless-gameplay-money-talk-channel-whylearn",
+    "name": "Faceless YouTube channel talking about money, work and life over video game footage, earning from AdSense",
+    "title": "Gameplay Commentary YouTube Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "youtube channel",
+      "faceless youtube",
+      "gaming commentary",
+      "adsense",
+      "personal finance"
+    ],
+    "cost": "Low startup cost (gaming setup, editing help optional)",
+    "found": "WhyLearn",
+    "what": "The creator plays older Call of Duty games on screen while talking through topics such as money, careers, quitting a 9-to-5 and society, without showing his face. Income comes mostly from YouTube ad revenue plus viewer donations. He says the channel paid about $32,600 in 2026, ranging from about $1,800 in his worst month to over $4,000 in his best, after roughly 300 uploads over a little more than two years.",
+    "pitch": "The creator says his ad income jumped when he uploaded more often, improved topic choice, used list and tier-list formats, and YouTube began treating his videos as finance content rather than gaming, which pays more. He calls it his favorite income stream.",
+    "best": "People who enjoy talking on a microphone about a topic advertisers value and can upload consistently for a year or more before it pays.",
+    "truth": "The numbers are specific and modest, which makes them more believable, though they are his own and unaudited. He is frank about the downsides: ad income swings month to month, the algorithm weighs on him, and his first 20 videos were 'terrible.' Higher pay depends on YouTube classing the channel as finance content, which isn't guaranteed. He paid about $2,700 for editing in 2026. He sells YouTube mentorship and paid one-hour calls through links in the description.",
+    "url": "https://www.youtube.com/watch?v=r7EikuTInyo",
+    "video_title": "I Created My Own Job and Made $76,000 in 2026. Here's How",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-ugc-ads-for-brands-kimberly",
     "name": "AI-generated UGC-style video ads made for product brands, using an AI persona and product photos",
     "title": "AI UGC Ads for Brands",
@@ -25543,6 +26232,43 @@
       "noinventory",
       "novisits",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "digistore-affiliate-short-video-remix-rossminchev",
+    "name": "Affiliate marketing for Digistore24 digital products with daily short videos that remix proven viral formats",
+    "title": "Digital Product Affiliate Videos",
+    "category": "Marketing & content",
+    "tags": [
+      "affiliate marketing",
+      "digistore24",
+      "short videos",
+      "faceless",
+      "manychat"
+    ],
+    "cost": "Very low startup cost (phone, optional AI avatar tool and ManyChat)",
+    "found": "Ross Minchev",
+    "what": "You pick one narrow problem in health, wealth or relationships (for example getting out of credit card debt), then find a digital product on Digistore24 that already sells well, ideally around $200 with a 50% commission. You post 7 to 15 second videos every day on TikTok, Instagram, YouTube Shorts and Facebook, filmed with your face, faceless, or with an AI avatar such as HeyGen. Scripts come from a 'content puzzle': take a video that got at least twice as many views as its account has followers and change the audience and pain point. Helpful videos end with 'comment a word'; ManyChat sends a free checklist on an email page that also recommends the affiliate product, and direct sales videos follow once an account grows.",
+    "pitch": "The creator says digital products pay affiliates 50% or more versus about 5% on physical goods, and you skip the hardest part of business, making something people want. His example math is $100 per sale, so about three sales a day reaches $10,000 a month, and he says a new TikTok account of his got four videos past 100,000 views in three days.",
+    "best": "People willing to post short videos every day for months in a niche with real pain points, and to read product reviews before recommending anything.",
+    "truth": "The method is a common, workable affiliate setup, and the creator is unusually frank about its risks: buyers become the vendor's customers, products can vanish (he says one paying him $5,000 to $10,000 a day disappeared overnight), refunds claw back commissions, and early videos get few views. The $10,000 math is an example, not a result; the video announces a new 30-day challenge but shows no earnings from it yet, and student results are, in his words, not typical. Health and money products on affiliate marketplaces vary widely in quality, so check what you promote, and follow FTC-style disclosure rules for affiliate links. He sells paid communities (Profit Avengers), courses and his own niche-research software (Promo Topics), and the description points to his free Skool community, Content Lab.",
+    "url": "https://www.youtube.com/watch?v=VBHInnzqAgk",
+    "video_title": "Income Expert Explains: The Simplest Way To Start With Digital Products | Ross Minchev",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
@@ -27991,6 +28717,42 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "google-business-profile-posts-service-pauljames",
+    "name": "Monthly Google Business Profile posts service for well-reviewed local businesses that never post",
+    "title": "Google Maps Posts Service",
+    "category": "Local & professional services",
+    "tags": [
+      "google business profile",
+      "google maps",
+      "local seo",
+      "small business marketing",
+      "social posts"
+    ],
+    "cost": "Near-zero cost (optional post-writing and map-tracking software)",
+    "found": "Plugged In With Paul James",
+    "what": "You search one trade in one city on Google Maps (plumbers, roofers, HVAC, landscapers), open the top 10 profiles, and list businesses with good ratings but no owner posts or none in months. You send each a short message pointing out the gap next to a competitor who posts, with a free sample post and a map of where they rank around town. The paid service is four posts a month: a finished job, a seasonal tip, an offer and a review spotlight, written from the owner's own photos, plus a simple monthly report. The creator drafts posts with the Lensly GBP posts tool and uses its 5x5 rank grid for the map.",
+    "pitch": "The creator says posting is a job most owners mean to do and never get to, the gap is easy to see on their own profile, and a free sample makes it an easy yes. He notes local SEO providers charge around $1,500 a month on average, with posts as an easy way in.",
+    "best": "Organized writers who like local businesses and can send steady, polite outreach.",
+    "truth": "The idea is simple and believable: you can check a profile's posts in seconds, and Google does say updates help customers decide. The description is unusually careful: the $1,500 figure is an industry average of what providers charge, not what a beginner earns, and no ranking change is promised. Expect to charge far less for posts alone, and you'll need the owner to add you as a manager or post for you. The description sends viewers to Lensly's site and to a 'Lensly certified' training on his own website, so it looks like he is connected to the tool he uses throughout. You can do the work without it.",
+    "url": "https://www.youtube.com/watch?v=LWInMHzR84I",
+    "video_title": "How To Make Money With Google Maps Posts in 2027 (Beginner Friendly)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-25",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "sneaker-cleaning-restoration-resellers",
     "name": "Sneaker cleaning and restoration service selling to resellers",
     "title": "Sneaker Cleaning and Restoration",
@@ -28859,6 +29621,44 @@
     "video_title": "Building POD Stores Live in Real Time",
     "published": "2026-08-23",
     "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "digital-planner-to-printed-alibaba-presale-frankgarrett",
+    "name": "Turning a proven digital planner into a printed version sourced on Alibaba and pre-sold to existing buyers",
+    "title": "Printed Version of a Digital Planner",
+    "category": "Physical & print products",
+    "tags": [
+      "printed planner",
+      "alibaba",
+      "digital to physical",
+      "private label",
+      "pre-orders"
+    ],
+    "cost": "Moderate startup cost (about $58 for samples and $610 for a first run of 100)",
+    "found": "Frank Garrett",
+    "what": "The creator had sold about 1,200 copies of a $17 digital holiday budget planner and buyers kept asking for a printed one. Using Alibaba.com's AI mode, he checked demand, changed the design to undated (a dated planner sells for only about eight weeks), added cash-envelope pockets that buyers said were missing, and found suppliers that take orders under 100 units. He ordered samples from two ($58 total), picked the one with lay-flat binding and no marker bleed, and placed a 100-unit order at a landed cost of about $6.10 each with duties prepaid. He sells it for $34 and pre-sold it to his existing digital buyers by email.",
+    "pitch": "He says a digital product that already sells is a validated idea, and a printed version earns more per sale and reaches people who would never buy a PDF. He says 61 people pre-ordered in 48 hours ($2,074, more than three times the $610 batch cost), the rest sold within two weeks, and he has reordered 300 units.",
+    "best": "Sellers who already have a digital product with steady buyers and an email list, and who can handle packing and shipping orders.",
+    "truth": "The sourcing steps (low minimum orders, samples before committing, comparing suppliers on the specs customers care about, paying through the platform) are sound advice for a first physical product. The results rest on having 1,200 previous buyers and an email list; without that, pre-orders are much harder. The title's '$8k/Mo' isn't shown in the video, which shows $2,074 in pre-orders and a 100-unit run. The video is sponsored by Alibaba.com, which he says near the start, and the AI tool is presented throughout as doing most of the work. You also take on stock, shipping to customers and selling fees that the digital version doesn't have.",
+    "situation_tags": [
+      "E-commerce / fulfillment",
+      "Needs inventory storage"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai",
+      "lowcost"
+    ],
+    "url": "https://www.youtube.com/watch?v=losxgE7TvwU",
+    "video_title": "How Alibaba.com's AI Mode Turned my $17 PDF into $8k/Mo",
+    "published": "2026-12-25",
+    "cost_level": "Under $100"
   },
   {
     "id": "ai-operating-system-setup-company-herk",
@@ -30208,6 +31008,42 @@
     "cost_level": "$500\u2013$2,000"
   },
   {
+    "id": "ai-workflow-kit-sales-warm-network-automateai",
+    "name": "Selling ready-made AI workflow kits (template, sample inputs and walkthrough) to people who saw your demo",
+    "title": "AI Workflow Kits",
+    "category": "AI & automation",
+    "tags": [
+      "ai workflows",
+      "automation templates",
+      "make.com",
+      "workflow kit",
+      "sell templates"
+    ],
+    "cost": "Near-zero cost (AI and automation tool subscriptions)",
+    "found": "Automate AI Consulting",
+    "what": "You build an AI or automation workflow you would use anyway, show it off in a short demo video in a community you already belong to, and sell copies to people who want it. The buyer gets the template, sample inputs, written instructions and a handoff document or Loom walkthrough, then runs it themselves. The creator's first sale was $60 for a set of lead follow-up workflows built in Make.com and posted in a Skool group. Her example target is 10 buyers at $100 each.",
+    "pitch": "The creator says you should find a buyer before building anything, starting with people who can already see your work, and ask for payment up front because \"everybody's interested until you put a price tag on it.\" She says AI can turn a messy personal build into a usable kit in minutes.",
+    "best": "People already tinkering with automation tools who hang out in communities where others want the same result but don't want to build it.",
+    "truth": "Selling templates of something you built for yourself is a sensible, low-risk first step, and the advice to ask for money before building is sound. The only real sale described is her own $60; the $1,000 in 48 hours is a thought experiment, and the description says the prices are examples, not guaranteed earnings. Kits break when the tools they rely on change, so expect support questions. The video closes with a pitch for her paid AI Money Hub community on Skool, and she also offers consulting calls in the description.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=bFcEsfJtruc",
+    "video_title": "How I\u2019d Make $1,000 With AI in 48 Hours",
+    "published": "2026-12-22",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-landing-pages-websites",
     "name": "AI landing pages and websites for local businesses",
     "title": "AI Landing Pages for Local Businesses",
@@ -31187,6 +32023,44 @@
     "cost_level": "Under $100"
   },
   {
+    "name": "PDF strategy guides for popular video games sold online",
+    "title": "Video Game Guide PDFs",
+    "category": "Digital & subscription products",
+    "tags": [
+      "game guides",
+      "gaming",
+      "pdf guide",
+      "gumroad",
+      "digital products"
+    ],
+    "cost": "Near-zero cost (writing tools and Gumroad fees)",
+    "found": "Travis Nicholson",
+    "what": "If you know a game well, you write a PDF guide of tips, strategies and walkthroughs and sell it online. The creator shows a World of Warcraft guide selling for $40 with over 1,000 sales, and suggests games like Fortnite or Grand Theft Auto. The product is a simple download, so there is no fulfillment.",
+    "pitch": "The creator says the example isn't even well designed, yet it has made at least $40,000, which shows that real game knowledge sells.",
+    "best": "Experienced players with deep knowledge of one game and a community where they can reach other players.",
+    "truth": "Paid game guides are real, and the sales count shown is for someone else's product, not the creator's. Free guides, wikis and YouTube walkthroughs compete heavily, so paid guides tend to work for complex games with dedicated players. Game updates can make a guide go stale, and you should avoid using the publisher's artwork or trademarks in ways that break their rules. The creator sells his own Gumroad guide, linked in the description.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "id": "video-game-guide-pdfs-travisnicholson",
+    "url": "https://www.youtube.com/watch?v=EwHA3rDpoD4",
+    "video_title": "5 Digital Products to SELL that can PAY your bills (I made $45k)",
+    "published": "2026-12-23",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "one-hour-paid-walkthrough-call-warm-network",
     "name": "One-hour paid walkthrough or audit call sold to your warm network",
     "title": "Paid Audit Call",
@@ -31543,6 +32417,42 @@
       "noai"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "insider-job-search-package-resume-interview-automateai",
+    "name": "Done-for-you job search package (master resume, tailored versions and interview stories) built on your own industry experience, with AI organizing the client's notes",
+    "title": "Job Search Package Service",
+    "category": "Local & professional services",
+    "tags": [
+      "resume writing",
+      "interview prep",
+      "job search help",
+      "career services",
+      "linkedin"
+    ],
+    "cost": "Near-zero cost (an AI subscription)",
+    "found": "Automate AI Consulting",
+    "what": "You help someone who is already applying for jobs: turn their experience into a master resume, tailor it to a few real roles, and pull together interview stories they can practise. The client answers five to ten questions by voice note and sends documents, and AI turns that into an organized draft that you check for accuracy and tone. The creator's example is selling insider prep for interviewing at a former employer (she spent almost seven years at BlackRock) to four buyers at $250 each, found through LinkedIn.",
+    "pitch": "The creator says this might be \"really hot right now because of how the job market is,\" and that people with experience at a well-known company already get asked how to get in. She says AI does the organizing so your time goes on accuracy and making it sound like the client.",
+    "best": "People with real hiring or insider experience at a sought-after employer or industry, and a network of people trying to get in.",
+    "truth": "This is an established service (resume writing and interview coaching), and her angle of selling knowledge of one specific employer's process is a believable reason people would pay. It is a hypothetical in the video; no sales of it are shown. Outcomes depend on the client and the job market, so avoid promising interviews or offers, and be careful not to share an employer's confidential information. The video promotes her paid AI Money Hub community.",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=bFcEsfJtruc",
+    "video_title": "How I\u2019d Make $1,000 With AI in 48 Hours",
+    "published": "2026-12-22",
+    "cost_level": "Under $100"
   },
   {
     "id": "monthly-business-resource-library-membership-rggp",
@@ -33095,6 +34005,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "agentic-dropshipping-arcads-claude-ad-cloning-eclipse",
+    "name": "Dropshipping store run with AI agents that clone competitor ads, build the store and answer customer emails",
+    "title": "AI Agent-Run Dropshipping Store",
+    "category": "E-commerce",
+    "tags": [
+      "dropshipping",
+      "shopify",
+      "ai video ads",
+      "claude",
+      "customer support automation"
+    ],
+    "cost": "Needs ongoing ad budget (plus ArcAds and AI subscriptions)",
+    "found": "Anthony Eclipse",
+    "what": "You run a Shopify dropshipping store (his examples are a beard growth kit and a men's devotional) and hand most of the routine work to AI agents. Claude, connected to ArcAds through an MCP connector, scrapes top ads from the Facebook ad library, rewrites the scripts for your product, generates clips and voiceovers, and edits finished video ads; it can also batch 10 or more image ads at once. A one-shot prompt has Claude build and brand the store from a product screenshot, your Shopify URL and an AliExpress link. A scheduled Claude task reads support emails, checks orders in Shopify and drafts or sends replies, with a VA handling odd cases.",
+    "pitch": "The creator says tasks that once needed an editor, designer and overseas VAs can now be done by one operator in minutes, for a fraction of a salary in AI usage credits. He says his main brand has done a little over $2.6 million in revenue this year. He stresses learning what a winning ad looks like first and reviewing every AI output rather than running on autopilot.",
+    "best": "People who already understand paid ads and dropshipping basics and want to cut team costs, and who have money set aside for ad testing.",
+    "truth": "The workflow is real and reflects how many e-commerce sellers now use AI, and his advice to review AI output is sensible. The $2.6 million is revenue, not profit, and is unverified; the title's '$10K/day' is not broken down in the video, and ad spend, product costs and refunds are never shown. Dropshipping still lives or dies on paid ads, so expect real ad spend before any profit. The video carries YouTube's paid-promotion label: ArcAds is a channel partner and he shares a 40%-off promo link, so he likely earns from sign-ups. The description also links his free course and an application for paid 1-on-1 coaching. Cloning competitors' ads closely can raise copyright and platform-policy issues.",
+    "url": "https://www.youtube.com/watch?v=1RBa43eAdwE",
+    "video_title": "How I make $10K/day with agentic dropshipping (copy me)",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "stick-figure-faceless-history-channel",
     "name": "Faceless YouTube channel of simple AI stick-figure history stories",
     "title": "Stick-Figure Faceless Channel",
@@ -33416,6 +34363,42 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "ai-assisted-genre-fiction-kdp-outline-expand-roxanneoriley",
+    "name": "Self-publishing genre fiction on Amazon KDP by outlining each chapter yourself and using AI to expand and speed up drafting",
+    "title": "AI-Assisted Fiction Self-Publishing",
+    "category": "Digital & subscription products",
+    "tags": [
+      "self-publishing",
+      "amazon kdp",
+      "fiction writing",
+      "romance novels",
+      "ai writing"
+    ],
+    "cost": "Low startup cost (AI writing subscriptions such as ChatGPT or Sudowrite, roughly $100-$200 a month at most)",
+    "found": "Roxanne O'Riley",
+    "what": "You write a detailed outline of a book in a trending genre, with a 500 to 1,000 word plan per chapter and character notes, then use an AI writing tool such as ChatGPT or Sudowrite, fed samples of your own writing, to expand each chapter. You then read and edit the whole book yourself for plot holes and style, checking with tools like ProWritingAid and Grammarly, and make your own cover instead of paying $1,000-plus for a cover artist and $1,200 to $2,000 for an editor. Books are published on Amazon KDP, ideally as a series, and promoted through social media posting, reader groups and newsletter swaps to build an author brand.",
+    "pitch": "The creator says a coaching client with no backlist made about $300,000 in 2026 from a trilogy and a second series written this way, plus an audio deal of about $6,000 per book, and that another client made around $200,000 under a new pen name. Her reasoning is that AI cuts the $3,000 to $4,000 upfront cost of a first book and lets a busy parent turn one hour into several chapters, so you can catch genre trends while they last.",
+    "best": "Storytellers who can plot a book, will edit every chapter by hand, and are ready to put steady time into social media and building a reader base.",
+    "truth": "Her own warnings are the useful part: AI does not write a sellable book on its own, publishing more books does not mean more money, and books without an author brand sit unsold among thousands of AI titles. The income figures belong to anonymous clients shown in screenshots and cannot be checked; both clients were coached by her, and one had years in the industry before switching pen names. She says you don't need to tell anyone you use AI, but Amazon KDP asks publishers to declare AI-generated content when they upload, many reader groups ban AI-assisted books, and leftover AI prompt text in a manuscript can cause a backlash. The video ends with a pitch for her paid one-on-one coaching (waitlist form, invoice and NDA); the description says she isn't selling a course.",
+    "url": "https://www.youtube.com/watch?v=wJc6l0BDtFg",
+    "video_title": "SHE MADE $300,000 in 2026 USING AI to WRITE HER BOOKS| The Unapologetic Art of Publishing: EPISODE 5 | Roxanne O'Riley",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-21",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "ai-built-digital-products-paid-traffic-testing-mcintosh",
@@ -34304,6 +35287,40 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "build-and-sell-niche-ai-resume-app-erikcupsa",
+    "name": "Solo-built niche AI app run for a year, then sold on a startup marketplace",
+    "title": "Build and Sell an AI App",
+    "category": "AI & automation",
+    "tags": [
+      "micro saas",
+      "sell an app",
+      "ai app",
+      "acquire.com",
+      "subscription app"
+    ],
+    "cost": "Low startup cost (AI API, hosting, database and some ad spend; costs grow with users)",
+    "found": "Erik Cupsa",
+    "what": "The creator spent 23 days building an AI resume builder aimed at tech job seekers, modelled on a general resume app he saw making millions, and sold it by subscription. Over a year it took $32,363 in sales; after refunds, Stripe fees, AI API costs (about $2,100), hosting, database, Meta and TikTok ads and wasted email tools, he says about $20,900 was profit. He then listed it on Acquire.com and TrustMRR, negotiated for about three months, and sold it for $30,000 (down from a $55,000 asking price), with a purchase agreement, a 30-day handover and payment through escrow.",
+    "pitch": "He says a small app can be both an income stream and a sellable asset, priced as a multiple of annual recurring revenue (he got about 1.2x). He says TikTok ads gave the best return (about $50 spent returning about $120 over two months) and that refreshing the site and spending $500 on ads before the sale lifted monthly revenue from $1,700 back to $3,000 and justified a higher price.",
+    "best": "People who can build or AI-code a web app, understand a specific niche, and want to treat the app as a business they might later sell.",
+    "truth": "The revenue and cost breakdown is unusually detailed, though still his own and unaudited; the figures in the video also shift ($32,000 in sales, 'made $50,000', the description's $60,000 CAD including the sale). He says his YouTube audience helped get early users, and the buyer lowered the price partly because the app relied on his public name, so results without an audience may be weaker. Pushing revenue up just before a sale also means the buyer may see it fade, which is worth weighing honestly. The description promotes Prosby, a job-search product he says he built, and he says he is a contracted brand ambassador for OpenAI's Codex.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=kY71JVCbLIQ",
+    "video_title": "I SOLD my AI App (I made it in 23 days)",
+    "published": "2026-12-23",
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "interactive-training-scenarios-for-companies-shanehummus",
@@ -38374,6 +39391,77 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "drone-microstock-footage-adobe-stock-microstockdrone",
+    "name": "Licensing drone photos and video of industry, infrastructure and landscapes on Adobe Stock and other microstock agencies",
+    "title": "Drone Stock Footage Licensing",
+    "category": "Digital & subscription products",
+    "tags": [
+      "stock footage",
+      "drone",
+      "adobe stock",
+      "microstock",
+      "shutterstock"
+    ],
+    "cost": "Moderate startup cost (a drone, about the price of a DJI Mavic-class model, plus travel)",
+    "found": "Microstock Drone Channel",
+    "what": "You fly a drone to shoot photos and video of subjects buyers need but few contributors cover, like data centers, factories, energy sites, bridges, logistics and farms, then edit, keyword and upload them to agencies such as Adobe Stock, Shutterstock, Pond5 and Getty. Each download earns a royalty. The creator, contributing since 2012 and full-time since August 2025, has about 25,000 files on Adobe Stock and sends his photos to Adobe Stock Premium through a partner agency. He reports close to $70,000 lifetime on Adobe Stock and about $86,000 across all agencies in 2026.",
+    "pitch": "The creator says tourist landmarks are oversupplied while industrial and technology subjects have clear demand and little competition, and that Adobe Stock has grown to about two and a half times his Shutterstock earnings. He also earned extra from Firefly training-data bonuses and free-collection payments.",
+    "best": "Skilled drone pilots who enjoy travel and can keep up a large, steady upload habit for years.",
+    "truth": "The dashboards and year-by-year tracking make his numbers more believable than most, but they come from a 13-year portfolio of tens of thousands of files; early years were about $200 a month. Income depends on volume, agency royalty rates and AI-generated competition. Shooting happens away from home and drone rules, registration and no-fly zones apply wherever you fly. He sells a Udemy drone microstock course, keeps his best-seller list for paying channel members, and the description has referral links to Shutterstock, Dreamstime and Wirestock plus a discount link for a keywording tool.",
+    "situation_tags": [
+      "Requires equipment/vehicle investment",
+      "Local travel required"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=c4C6YdrSyyI",
+    "video_title": "I Earned $66,871.01 on Adobe Stock \u2013 Here's My Dashboard!",
+    "published": "2026-12-23",
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "cold-email-ai-agency-home-services-lukepierce",
+    "name": "AI automation agency selling custom systems to home-service companies through high-volume cold email",
+    "title": "Cold-Email AI Agency for Contractors",
+    "category": "AI & automation",
+    "tags": [
+      "ai agency",
+      "cold email",
+      "home services",
+      "automation",
+      "roofing",
+      "hvac"
+    ],
+    "cost": "Low startup cost (about $100-150 a month for spare domains, inboxes and a sending tool at the test stage; the full setup runs $850+ a month)",
+    "found": "Luke Pierce",
+    "what": "You build AI and automation systems for home-service businesses such as roofers, HVAC, remodeling and pool companies, and find them with cold email. The video walks through the email setup: separate domains, two or three inboxes each, a three-week warm-up, lead lists from Google Maps, Apollo or Clay, verified addresses, and a small first offer such as a free breakdown of one workflow. Interested replies get an answer within five minutes, then a discovery call and a demo call. Example deals were a custom scheduling system for a cleaning company at $10,000 upfront plus $1,500 a month, and a document-processing build for a title company at $5,000 plus $750 a month maintenance.",
+    "pitch": "The creator says home-service owners already know their admin and scheduling problems, so they buy quickly, and sticking to one industry makes every sales call sound the same. He argues the key is one channel and one industry worked at full volume for 90 days, and that cold email needs no audience or network.",
+    "best": "People who can build working automations and are comfortable running cold outreach and sales calls with business owners.",
+    "truth": "The $82,500 is cash collected over 90 days by a member of the creator's paid AI Agency Inner Circle, told in an interview, and it is unaudited; the video itself says the results are not typical and shows a month that fell to $11,000. The cold-email mechanics described are standard, but sending 10,000 to 25,000 emails a day is an advanced, costly operation with real deliverability and anti-spam rules to follow, and you still have to deliver custom software that works. The video is a pitch for the creator's Inner Circle program (apply through the description; he says it's free if the systems don't work) and a free playbook that collects your email, and the guest's cold-email guide is offered only inside that program. You can learn and run this outreach without buying it.",
+    "url": "https://www.youtube.com/watch?v=khgg2r5uSFg",
+    "video_title": "Exactly How He Made $82.5K in 90 Days With an AI Operating Agency",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "$100\u2013$500"
+  },
+  {
     "id": "thermal-label-printer-custom-labels-service",
     "name": "Custom labels and stickers made with a thermal label printer for local shops and small sellers",
     "title": "Thermal Label Printing",
@@ -39728,6 +40816,41 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "foundation-repair-lead-broker-small-towns-shanehummus",
+    "name": "Foundation repair lead broker: answering homeowner calls and passing jobs to a licensed crew for a cut",
+    "title": "Foundation Repair Lead Broker",
+    "category": "Local & professional services",
+    "tags": [
+      "lead generation",
+      "foundation repair",
+      "google business profile",
+      "referral fees",
+      "home services"
+    ],
+    "cost": "Very low startup cost (simple website and free Google Business Profile)",
+    "found": "Shane Hummus",
+    "what": "You find homeowners worried about wall cracks or basement water, answer their calls quickly, set up an inspection, and hand the job to a licensed foundation crew that owns the equipment. You keep a share of each job. The creator's setup is a simple website, a free Google Business Profile and before-and-after photos from the crew. He uses an average job of about $5,179, so a 10% share is roughly $500 a job.",
+    "pitch": "The creator says homeowners panic and pay fast, while repair crews are good at fixing houses and bad at answering the phone. He says being the person who calls back within five minutes is the whole job, and his example is 12 jobs a month for about $6,000.",
+    "best": "People who are quick and reliable on the phone and can build a trusting deal with one good local contractor.",
+    "truth": "Lead generation for home-service contractors is a real business model, and speed to answer calls does win jobs. The numbers are the creator's own example math, not reported results. He notes the contract usually has to go through the licensed crew, big national firms run ads in cities so smaller towns work better, and each house is a one-time job. Get your cut in writing, and check your state's rules on referral fees and advertising for contractor work. The video funnels to the creator's free YouTube training and paid one-on-one YouTube coaching.",
+    "url": "https://www.youtube.com/watch?v=GQkqac0PTzI",
+    "video_title": "13 One-Person Businesses That Have More Demand Than Competition",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "free-ai-ugc-product-ads-claude-firefly-capcut",
     "name": "Free AI UGC-style product videos for a dropshipping store (Claude, Firefly, CapCut)",
     "title": "Free AI UGC Product Videos",
@@ -40006,6 +41129,40 @@
       "noai"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "one-printer-3d-printing-sell-local-first-ashleylee",
+    "name": "Home 3D printing business started with one printer, selling locally first (markets, Facebook Marketplace, store shelves, custom orders)",
+    "title": "Local-First 3D Printing Business",
+    "category": "Physical & print products",
+    "tags": [
+      "3d printing business",
+      "bambu lab",
+      "craft markets",
+      "facebook marketplace",
+      "custom orders"
+    ],
+    "cost": "Moderate startup cost (one reliable printer, filament, market booth fees)",
+    "found": "Ashley Lee",
+    "what": "You print products at home on a single reliable printer (she started with a Bambu A1 and AMS Lite) and sell them locally before opening an online shop. Her sales come from craft markets and school bazaars, Facebook Marketplace listings for seasonal items, and consignment shelves in local stores. Personalized items sell best for her, such as a 'clicker bar' where kids build name clickers, and she takes custom orders like team key chains, always with a deposit before printing. Prices cover filament, electricity, machine wear, failed prints and your time, and she only buys another printer when the existing ones run about 90% of the time.",
+    "pitch": "The creator says selling locally avoids shipping and marketplace fees and builds word of mouth. She reports $2,573 in 10 hours at a school bazaar and about $2,000 in Marketplace sales of holiday elf accessories in roughly six weeks, and aims for at least $100 an hour at every market.",
+    "best": "Hands-on makers with weekend time for markets who want to test products cheaply before investing in more printers or an online store.",
+    "truth": "This is grounded, cautious advice: one printer, a pricing formula, tracking hours and booth fees per market, and deposits on custom work. Her sales figures are her own and unverified, and a school bazaar with an existing local following (she also runs a home bakery) may not be typical. She stresses checking design licenses before selling items you didn't design, which is often skipped. Market selling means standing at a table on weekends, and she is closing a rented studio space because it didn't pay off. The video is sponsored by PCBWay, an outsourced manufacturing service she suggests for orders your printer can't make; the description also has an Amazon storefront link.",
+    "situation_tags": [
+      "Weekend/event-based schedule",
+      "Local travel required",
+      "Needs inventory storage"
+    ],
+    "filters": [
+      "older",
+      "outside",
+      "nocamera",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=HEdVCX5w-6E",
+    "video_title": "Starting a 3D Printing Business in 2027: Do These 7 Things First",
+    "published": "2026-12-24",
+    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "diy-tool-youtube-channel-audience-avatar-content-buckets",
@@ -42078,6 +43235,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "local-business-agency-copy-competitor-offer-cold-call-charliemorgan",
+    "name": "Service agency for one type of local business (e.g. gyms), built by copying proven competitor offers and cold calling owners",
+    "title": "Local Business Marketing Agency",
+    "category": "Marketing & content",
+    "tags": [
+      "marketing agency",
+      "cold calling",
+      "gyms",
+      "local businesses",
+      "client retainers"
+    ],
+    "cost": "Near-zero cost (phone, laptop, AI subscription)",
+    "found": "Charlie Morgan",
+    "what": "You pick one local business niche where you can already see a dozen agencies earning six figures, such as gyms, roofers, salons or restaurants, and sell the result those agencies already sell (for gyms, more members). The creator says to paste 10 to 15 top competitors' offers into ChatGPT or Claude to draft your own offer in an afternoon, then learn delivery from free content as you go. Clients come from cold calling: he suggests about 200 dials a day, using AI to research each business and prepare for objections. His first \u00a310,000 month came from nine or ten clients paying roughly \u00a31,000 to \u00a31,200 a month.",
+    "pitch": "The creator says a service business pays faster than any other model and needs only five to ten clients on monthly retainers to reach $10,000 a month. He argues sales is the skill AI won't replace, while copywriting and design alone are becoming commodities.",
+    "best": "Resilient people who don't mind phone rejection and can make many calls each day, including around a job.",
+    "truth": "The core advice (a proven niche, a proven offer, heavy outreach) is common and reasonable, and he is honest that it takes long hours and many rejected calls. His income figures are his own and unaudited, and his first agency dates back to the late 2010s. Promising results you haven't yet learned to deliver is a real risk for beginners and for their clients, and cold calling rules vary by country. He runs a business selling agency training, and the video and description push his free AI marketing agency course and a live session, which feed his paid offers.",
+    "situation_tags": [
+      "Phone/sales-based",
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=Ztb9zyFdoK0",
+    "video_title": "step by step how i'd make $10k per month asap in 2027",
+    "published": "2026-12-21",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-researched-ebook-proven-demand-topic-whop",
     "name": "AI-researched ebook on a topic people already pay for, sold on Whop",
     "title": "AI-Researched Niche Ebooks",
@@ -43866,6 +45060,43 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "reddit-answers-validated-freemium-web-tool-draydiamonds",
+    "name": "Niche web tool built from Reddit Answers research, given away free in subreddits, then upsold to a paid premium version",
+    "title": "Reddit-Validated Freemium Tools",
+    "category": "Digital & subscription products",
+    "tags": [
+      "reddit",
+      "digital products",
+      "web app",
+      "gemini",
+      "freemium"
+    ],
+    "cost": "Near-zero cost (free AI tools)",
+    "found": "Dray Diamonds",
+    "what": "You ask Reddit's built-in AI (Reddit Answers) about gaps in a niche, for example digital products vegans would pay at least $27 for, and it suggests ideas plus the subreddits where those people talk. You paste one idea, such as a budget vegan meal planning kit, into Gemini and ask it to build a single-file HTML app. You share the free tool in those subreddits for honest feedback, then build a premium version behind a paywall once people use it. The creator suggests charging $27 to $100 a month depending on how big the tool gets.",
+    "pitch": "The creator says Reddit is a major source for AI models and that its anonymous users speak frankly, so its AI surfaces real problems rather than guesses. He says the free version costs little time to build and the premium version 'can be built at least in a weekend.'",
+    "best": "Tinkerers who like building small tools and can take blunt feedback from online communities.",
+    "truth": "Using Reddit to find real problems is a common, sensible research method, and a free tool is a reasonable way to test demand. No sales or users are shown, and the $27-$100 a month range is his estimate. Many subreddits ban or restrict self-promotion, so read each one's rules first. A single HTML file has no payments or accounts, so building a paid version that people will subscribe to is much more work than the video suggests. No own product or sponsor is promoted.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=auHoD9kJon0",
+    "video_title": "How to Turn Reddit's New AI Into a Digital Product Goldmine",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "tiktok-shop-sell-everything-buyer-psychology",
     "name": "TikTok Shop affiliate selling across every product category using buyer psychology and a product-spy tool",
     "title": "TikTok Shop Affiliate Selling",
@@ -44628,6 +45859,41 @@
       "nocamera",
       "noai",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "premium-hobby-coaching-busy-adults-shanehummus",
+    "name": "Premium one-on-one hobby coaching for busy professionals, such as chess at $1,000 a month",
+    "title": "Premium Hobby Coaching",
+    "category": "Local & professional services",
+    "tags": [
+      "hobby coaching",
+      "chess coaching",
+      "online coaching",
+      "golf",
+      "guitar lessons"
+    ],
+    "cost": "Near-zero cost (video-call software)",
+    "found": "Shane Hummus",
+    "what": "You coach adults in a hobby you are good at, such as chess, golf, guitar or fishing, aiming at busy, well-paid people who want to improve quickly. The creator's example is a retired community member who coaches executives and finance workers toward a 2000 online chess rating, charging $1,000 a month for six months. Six students at that price would be $6,000 a month.",
+    "pitch": "The creator says adults with good jobs will spend real money on the thing they love, and that many people are good at hobbies but few offer coaching. He says you don't need to be world class, just solve a practical problem for a specific type of learner.",
+    "best": "Skilled, patient hobbyists who can teach adults and are comfortable selling a high-priced package.",
+    "truth": "Paid hobby coaching is a real, common service, and targeting busy professionals is a reasonable way to charge more. The $1,000-a-month price and the 'zero to over $4,000 a month in a couple of months' result are the creator's account of one community member and are unverified; finding students who pay that much usually takes a visible track record or audience. Coaching means scheduled live sessions. The video funnels to the creator's free YouTube training and paid one-on-one YouTube coaching.",
+    "url": "https://www.youtube.com/watch?v=GQkqac0PTzI",
+    "video_title": "13 One-Person Businesses That Have More Demand Than Competition",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "novisits",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -45762,6 +47028,43 @@
     "video_title": "I Found a Best Seller That Solved My Own Problem",
     "published": "2026-08-20",
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "roblox-style-ai-animated-shorts-google-flow-markaiguy",
+    "name": "Faceless channel of Roblox-style animated story shorts made with a ChatGPT master prompt and Google Flow",
+    "title": "AI Roblox-Style Animated Shorts",
+    "category": "Content & personal brand",
+    "tags": [
+      "faceless channel",
+      "ai animation",
+      "youtube shorts",
+      "tiktok",
+      "roblox style"
+    ],
+    "cost": "Near-zero cost (free tiers of ChatGPT, Google Flow, ElevenLabs and CapCut; paid credits for longer or more frequent videos)",
+    "found": "Mark Ai Guy",
+    "what": "You run a faceless TikTok, YouTube Shorts or Reels channel posting short animated stories in a blocky, Roblox-like 3D city style. A long master prompt in ChatGPT suggests 10 story ideas, then writes image prompts for 10 scenes, which Google Flow's agent mode turns into consistent character images and animates into 10 short clips. ElevenLabs reads the narration, and CapCut joins the clips, music and auto captions into a 30-second vertical video. The creator says one video took him under 10 minutes and about 30 of his 50 free Google Flow credits.",
+    "pitch": "The creator points to a page in this style that he says gained over 700,000 followers and clips with 14 to 27 million views in about a month by repeating one format. He says the whole thing can be done with free tools and no coding, Blender or animation skills, and he gives his prompt away free.",
+    "best": "People who enjoy storytelling and short-form video and are willing to post often and test formats without showing their face.",
+    "truth": "The workflow is shown step by step, but the view counts belong to someone else's page; the creator shows no views or earnings from his own videos and does not explain how the channel makes money. Short clips earn little on their own (TikTok's payout program has generally required videos over a minute, and Shorts revenue is low), so income would depend on reaching large audiences or adding sponsorships later. Free credits run out fast if you post daily, and copying another page's look closely or leaning on the Roblox name carries copyright and trademark risk. The prompt is free for a comment and he promotes a free Telegram community; no paid product is pitched in this video.",
+    "url": "https://www.youtube.com/watch?v=pRcx9ws3b2g",
+    "video_title": "How to Make Viral Roblox Animated Shorts Using FREE AI TOOLS (NO CLAUDE CODE)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
   },
   {
     "id": "amazon-influencer-program-product-videos",
@@ -47382,6 +48685,44 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "name": "Notion productivity templates packaged from your own system and sold on Gumroad",
+    "title": "Notion Productivity Templates",
+    "category": "Digital & subscription products",
+    "tags": [
+      "notion templates",
+      "productivity",
+      "gumroad",
+      "digital products",
+      "templates"
+    ],
+    "cost": "Near-zero cost (Notion and Gumroad fees)",
+    "found": "Travis Nicholson",
+    "what": "If you run your work or life in Notion with a setup you have customized, you package it as a template that buyers duplicate into their own account. The creator shows an example on Gumroad priced at $51 that he reads as having over 5,000 sales. You sell it as a digital download, so each sale costs nothing to fulfill.",
+    "pitch": "The creator says Notion templates have always sold well and that one template like his example could be worth around a quarter of a million dollars. His point is that a system you already built and use can become a product.",
+    "best": "Organized Notion users who have built a system others would pay to copy and can write clear setup instructions.",
+    "truth": "Notion templates are a real and long-running digital product, and the example's sales count is shown on screen, though the creator first says about 1,000 and then about 5,000 sales, so the revenue estimate is loose. That example is someone else's product, not his. The market is now very crowded and Notion also offers free templates, so a specific audience matters more than a general planner. He sells his own Gumroad guide, linked in the description.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "id": "notion-productivity-templates-gumroad-travisnicholson",
+    "url": "https://www.youtube.com/watch?v=EwHA3rDpoD4",
+    "video_title": "5 Digital Products to SELL that can PAY your bills (I made $45k)",
+    "published": "2026-12-23",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "multi-network-affiliate-funnel-business",
     "name": "Multi-network affiliate marketing with a nurture funnel",
     "title": "Multi-Network Affiliate Funnel",
@@ -48161,6 +49502,43 @@
       "novisits",
       "noai"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "over-50-life-phase-youtube-skool-community-loriballen",
+    "name": "Over-50 life-story YouTube channel paid through ads, a paid Skool community, merch and affiliate links",
+    "title": "Over-50 Life-Story YouTube Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "youtube over 50",
+      "midlife creator",
+      "paid community",
+      "skool",
+      "retirement content"
+    ],
+    "cost": "Near-zero cost (a phone or camera; optional Skool community fee)",
+    "found": "Lori Ballen",
+    "what": "You start a YouTube channel about whatever stage of later life you are in, such as nearing retirement, empty nesting, caring for parents, downsizing or travel, and post as often as you can without fixing a niche at first. Alongside the videos you open a free community on Skool and invite every viewer, then later turn it into a paid community ($5 to $100 a month) or sell a guide to it. Once the channel qualifies for the YouTube Partner Program you add ad revenue, viewer tips and YouTube Shopping product tags, plus print-on-demand merch through Fourthwall and affiliate links for items viewers ask about.",
+    "pitch": "The creator, who is 55, says YouTube favours mature creators' life stories, there is less competition in that age group, and some small over-50 channels get monetized within days. She says she earns about $20,000 a month from her paid communities and a couple of thousand a month from ads, and that brands want older creators because the 45-65 group has more money to spend.",
+    "best": "People over 50 who are comfortable on camera, like telling their own story and can publish steadily for months before it pays.",
+    "truth": "Building a community and list from a channel is a sound way to earn beyond ad revenue, and she is honest that she asks whether quick monetization is sustainable. Her income figures are her own and unverified, and they come from years of building an audience, starting with a real estate business. Most new channels take a long time to qualify for the Partner Program, and sharing family, health and money details publicly has privacy costs. She promotes her own Ballen Academy Skool group throughout and sells guides on this topic; the description says some links (including Skool and Fourthwall) may be affiliate links.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=QCVs1qgvvm8",
+    "video_title": "How to Get Paid For Having an Over 50 Youtube Channel",
+    "published": "2026-12-23",
     "cost_level": "Under $100"
   },
   {
@@ -49570,6 +50948,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "student-va-sponsorship-inbox-edmondremington",
+    "name": "Virtual assistant work for creators, built around a class schedule (e.g. sorting sponsorship inquiries)",
+    "title": "Virtual Assistant for Creators",
+    "category": "Local & professional services",
+    "tags": [
+      "virtual assistant",
+      "va",
+      "student side hustle",
+      "remote admin",
+      "creator assistant"
+    ],
+    "cost": "Near-zero cost (a laptop)",
+    "found": "Edmond Remington",
+    "what": "You handle tasks a busy person has no time for, such as answering emails, booking meetings and posting content, all from your laptop. The creator suggests clients pay around $500 a month each, so six clients would be $3,000 a month. If you can't be available in the mornings, offer a specific task that can wait, like going through a YouTuber's sponsorship inquiries each afternoon, pulling the ones that fit and logging deadlines and rates in one place.",
+    "pitch": "He ranks it fifth of 15 because it can fit around classes, and suggests asking clients up front when they need you available rather than promising round-the-clock cover.",
+    "best": "Organized people who are reliable with email and want flexible, ongoing remote work.",
+    "truth": "Virtual assistant work is a real and common remote gig, and his tip to define a task that fits your schedule is practical. The $500-per-client figure is his example, not a reported result, and finding six steady clients takes time and outreach. Rates vary widely by country and skill. The video carries YouTube's paid-promotion label; the spoken sponsor segment is for ManyChat, while the description names Omnisend as sponsor (code EDMOND).",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=s62RwEB6DrA",
+    "video_title": "I Watched 103 Side Hustle Videos. Here's What Will Make You Rich",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-local-websites-facebook-partner-posts-whitneybonds",
     "name": "AI-built websites for local service businesses, found through \"looking to partner\" Facebook posts",
     "title": "AI Websites for Local Businesses",
@@ -49671,6 +51085,43 @@
       "noinventory",
       "novisits",
       "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "animated-story-youtube-channel-claude-higgsfield-dannywhy",
+    "name": "Faceless YouTube story channel with consistent 2D animation made by Claude Code and Higgsfield",
+    "title": "Animated Story YouTube Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "faceless youtube",
+      "animated stories",
+      "claude code",
+      "higgsfield",
+      "youtube ad revenue"
+    ],
+    "cost": "Low startup cost (Claude and Higgsfield subscriptions)",
+    "found": "Danny Why",
+    "what": "You run a faceless YouTube channel telling 15 to 20 minute stories in one narrow theme, earning from YouTube ads once monetized. The creator's model channel uses the same cartoon main character in every thumbnail, the same title format (every title starts with 'POV') and one type of story (men going through divorce and betrayal). For the animation, he connects Higgsfield to Claude Code through MCP so Claude writes detailed prompts, generates each character and object separately, and then codes the animation to your script or voiceover.",
+    "pitch": "The creator shows a channel started three months earlier with almost 4 million views and says such channels earn about $3 to $8 per 1,000 views. He argues consistency in thumbnails, titles, editing style and upload schedule is what builds a returning audience.",
+    "best": "Patient storytellers who can write or source scripts and keep a regular upload schedule without appearing on camera.",
+    "truth": "The advice on consistent branding and longer videos is standard and sensible, but the example channel isn't his and its earnings are not shown; the $3 to $8 rate is his estimate, and income only starts after YouTube's monetization thresholds. YouTube restricts monetization of mass-produced or repetitive AI content, so channels need real originality in their stories. The description has a Higgsfield link that looks like a referral link (he doesn't say whether he is paid), a link to a paid YouTube community, and the video ends with a pitch for his one-on-one coaching.",
+    "url": "https://www.youtube.com/watch?v=7k8SCwaEUo8",
+    "video_title": "this is boring, but it will BLOW UP your channel",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-25",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
     ],
     "cost_level": "Under $100"
   },
@@ -51789,6 +53240,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "faceless-youtube-car-explainer-reference-scripts-razvan",
+    "name": "Faceless YouTube explainer channel built by modeling proven videos (AI script, AI voice, hired editor)",
+    "title": "Faceless Car Explainer Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "faceless youtube",
+      "youtube automation",
+      "ai voiceover",
+      "adsense",
+      "youtube channel"
+    ],
+    "cost": "Low startup cost (AI tools, ElevenLabs, and $20-50 per video for a freelance editor)",
+    "found": "Razvan Paraschiv",
+    "what": "You pick a niche by checking that other faceless channels in it already earn what you want and have done so for a while (the creator uses the NexLev niche finder), then copy proven video ideas into your own versions. For each video, Claude breaks down a successful reference script and writes a new 2,500-3,000-word script on a related topic, ElevenLabs turns it into a voiceover, and a freelance editor from Upwork or Fiverr assembles it for $20-50. Thumbnails are modeled on ones that already worked, using free ChatGPT. Income comes from YouTube ad revenue; the example car channel reports about a $13 RPM.",
+    "pitch": "The creator says a channel like this needs no face on camera and that AI now does 80-90% of the work. He shows a car channel started in April 2026 that reached $2,800 in its first monetized month, about $3,900 the next, over $10,000 in August, and roughly $33,000 lifetime. He warns that compilation and reused-footage channels get demonetized, and says original scripts and narration keep a channel paid.",
+    "best": "Patient people who can research, fact-check scripts and manage a freelancer, and who are fine with a few months of work before ad revenue starts.",
+    "truth": "The steps are standard faceless-YouTube practice, and his warning about YouTube's reused-content policy is accurate and useful; his own two early channels were demonetized. The earnings are his own figures and unaudited, and the headline $10,754 was the channel's best month, about four months after launch, not its first 30 days. Near the end he says one of his students ran the channel day to day, not him. The video ends with a pitch for his paid 1:1 faceless-YouTube coaching (application link in the description), and he says he runs a large faceless-channels community. Copying successful videos closely can still get a channel flagged, so the 'make your own version' step needs real original work.",
+    "url": "https://www.youtube.com/watch?v=0WJmLMN5eO0",
+    "video_title": "$0-$10,754 in 30 Days with a Faceless YouTube Channel (Showing Everything)",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "youtube-automation-faceless-slow-burn-mcintosh",
     "name": "AI faceless video channel (YouTube automation) as a long-haul play",
     "title": "Faceless YouTube Automation Channel",
@@ -52191,6 +53679,41 @@
       "nocamera",
       "noinventory",
       "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "real-estate-transaction-coordinator-flat-fee-shanehummus",
+    "name": "Remote real estate transaction coordinator paid a flat fee per sale to track deadlines and chase signatures",
+    "title": "Transaction Coordinator",
+    "category": "Local & professional services",
+    "tags": [
+      "transaction coordinator",
+      "real estate",
+      "paperwork",
+      "virtual assistant",
+      "agents"
+    ],
+    "cost": "Near-zero cost (computer and an AI subscription; some states require a real estate license for parts of the job)",
+    "found": "Shane Hummus",
+    "what": "After a home's buyer and seller sign, there is about a month of deadlines: inspections, the loan, title work and many signatures. Real estate agents pay a transaction coordinator a flat fee per sale, which the creator puts at $350 to $650, to track every date and chase every document. He suggests offering one busy agent half price on their next sale, then pasting the signed contract (names removed) into Claude to pull out every deadline into a table and draft weekly update emails, checking each date against the contract yourself.",
+    "pitch": "The creator shows a clip of a coordinator who said her business brought in $21,000 in one month and about $50,000 over two, four months in. He says three sales a week at $450 beats a typical full-time paycheck, and agents bring repeat work.",
+    "best": "Very organized people comfortable with checklists and calendars, ideally with some real estate or administrative background.",
+    "truth": "Transaction coordination is a real, mostly remote role, and the creator notes the catch himself: the example coordinator got almost all her clients from an investor group she already belonged to, so newcomers must find their own agents. The $21,000 month was likely a team business and is her own figure. Some states require a real estate license for parts of the work, so check your state's rules. Missed deadlines can cost clients a sale, and agents expect quick replies. The video promotes his free live YouTube training and his paid one-on-one YouTube coaching program (both linked in the description), which have nothing to do with this gig.",
+    "url": "https://www.youtube.com/watch?v=E2opB33B5sI",
+    "video_title": "13 Claude AI Side Hustles You've NEVER Heard Of (Full-Time Income)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "health",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
     ],
     "cost_level": "Under $100"
   },
@@ -56054,6 +57577,40 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "storage-unit-buys-ebay-dollar-blowout-storagefinds15",
+    "name": "Buying abandoned storage units and reselling the contents on eBay and Marketplace, clearing low-value items in cheap sales",
+    "title": "Storage Unit Reselling",
+    "category": "E-commerce",
+    "tags": [
+      "storage unit auctions",
+      "ebay reselling",
+      "reselling",
+      "vintage",
+      "facebook marketplace"
+    ],
+    "cost": "Moderate startup cost (buying units, storage space, shipping supplies)",
+    "found": "StorageFinds15",
+    "what": "You buy the contents of abandoned storage units, sort through everything, and list the better items (vintage decorations, perfume, collectibles, electronics) on eBay and Facebook Marketplace. Low-value items that aren't worth shipping get cleared in cheap sales; this creator runs a dollar-a-piece storefront in a rented warehouse a few times a month, then a 50%-off round, then donates the rest. He shows packing and shipping each day's eBay orders.",
+    "pitch": "The creator says he has bought over 40 units, that one 10x20 unit cost $100 and nearly paid for itself from a single brand-name item plus gift cards and cash, and that small vintage items people would throw away sell for $10-$50 on eBay. He says each storefront opening brings in $400 to $1,500, enough to cover his warehouse rent.",
+    "best": "Physically able people who enjoy hunting for value, have space for stock, and are patient with sorting, researching and shipping.",
+    "truth": "Reselling storage-unit contents is a real, long-running hustle, and the video is a candid look at it, including the mess: he admits he 'definitely overbought,' has dozens of full carts and extra rented units, throws much away, and lost money on items that broke in shipping. No overall profit figure is given. His warehouse-and-storefront setup is not a work-at-home arrangement; the at-home version is smaller (garage storage, eBay and Marketplace sales), and buying units means traveling to inspect and clear them. Heavy lifting and sorting are part of the job.",
+    "url": "https://www.youtube.com/watch?v=ZgcZpJnmPyM",
+    "video_title": "Day in the life of a Storage Unit Buyer/Reseller - Vintage Christmas + Ebay Sales and Shipping.",
+    "situation_tags": [
+      "Requires travel to source or inspect goods",
+      "Needs inventory storage",
+      "E-commerce / fulfillment"
+    ],
+    "published": "2026-12-22",
+    "filters": [
+      "parent",
+      "nosales",
+      "nocamera",
+      "noai"
+    ],
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "presold-expertise-cohort-program-lenarduzzi",
     "name": "Pre-sold expertise program: validate with interviews, sell a one-page outline, build it live with a founding cohort",
     "title": "Pre-Sold Expertise Cohort Program",
@@ -56624,6 +58181,43 @@
       "novisits"
     ],
     "cost_level": "$100\u2013$500"
+  },
+  {
+    "id": "niche-history-documentary-channel-ad-revenue-tomgregory",
+    "name": "Niche local-history documentary YouTube channel earning ad revenue (with real hours and earnings)",
+    "title": "Niche History Documentary Channel",
+    "category": "Content & personal brand",
+    "tags": [
+      "youtube documentaries",
+      "adsense",
+      "niche channel",
+      "history videos",
+      "youtube income"
+    ],
+    "cost": "Near-zero cost (editing software and your time)",
+    "found": "Tom Gregory",
+    "what": "You make long-form documentary videos on a narrow topic you care about and earn from YouTube ads and Premium views once the channel qualifies (500 subscribers, 3 recent uploads and 3,000 watch hours, or 1,000 subscribers and 4,000 hours). The creator's second channel posted 15 documentaries on the history of the British seaside in 2026, each taking about 40 hours. That channel earned about \u00a33,200 for the year, which he works out at \u00a35.85 an hour. He also tried a \u00a32.90 membership with bonus videos; one person joined.",
+    "pitch": "The creator says ad revenue is a worthwhile stream even though many YouTube coaches dismiss it, and that a single documentary can lift a channel: one about an unusual Brighton sea train earned \u00a3177 in one day.",
+    "best": "People who would make documentaries on their topic anyway and see the income as a bonus rather than a wage.",
+    "truth": "This is one of the more honest income reports around: he gives hours, revenue and an hourly rate well below the UK minimum wage for the documentary channel. Most revenue came from a few videos, and he says you can't predict which ones will take off. His talking-head channel earned the same \u00a33,200 in far fewer hours, helped by a viral video about the documentary project. No sponsors, courses or affiliate links are promoted.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=f6rRweiRm1Y",
+    "video_title": "How Much Did YouTube Pay Me in 2026?",
+    "published": "2026-12-23",
+    "cost_level": "Under $100"
   },
   {
     "id": "corporate-prospecting-gift-boxes-linkedin-koerner",
@@ -63159,6 +64753,44 @@
     "cost_level": "Under $100"
   },
   {
+    "name": "Procreate brush packs and add-ons for digital artists",
+    "title": "Procreate Brush Packs",
+    "category": "Digital & subscription products",
+    "tags": [
+      "procreate brushes",
+      "digital art",
+      "graphic design",
+      "gumroad",
+      "digital products"
+    ],
+    "cost": "Near-zero cost (an iPad with Procreate and Gumroad fees)",
+    "found": "Travis Nicholson",
+    "what": "You create custom brush packs for Procreate, the iPad drawing app, and sell them as downloads. The creator shows a seller whose packs, priced at $20 to $25, have over 5,000 sales. He suggests this for people with graphic design skills or the ability to build add-ons for software.",
+    "pitch": "The creator says it is a technical tool that designers actively look for, and that the example has earned over $50,000.",
+    "best": "Digital artists and designers who already use Procreate and can make brushes other artists find useful.",
+    "truth": "Brush packs are an established product among digital artists, and the example's sales are shown on screen, but they belong to another seller. The video spends only a few seconds on this idea, so you would need to learn brush-making and marketing elsewhere. Competition is heavy, and samples of the art you make with the brushes do much of the selling. The creator sells his own Gumroad guide, linked in the description.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "id": "procreate-brush-packs-travisnicholson",
+    "url": "https://www.youtube.com/watch?v=EwHA3rDpoD4",
+    "video_title": "5 Digital Products to SELL that can PAY your bills (I made $45k)",
+    "published": "2026-12-23",
+    "cost_level": "Under $100"
+  },
+  {
     "id": "ai-ops-automation-hours-saved-pricing-ghlwizard",
     "name": "AI operations automation for small businesses, priced by the hours it saves the owner (built in HighLevel)",
     "title": "Small-Business AI Automation Service",
@@ -64832,6 +66464,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "tshirt-brand-dtf-test-then-bulk-transfers-bigbrandoh",
+    "name": "Home T-shirt brand that tests each design with a DTF printer, then switches to bulk pre-printed transfers once it sells",
+    "title": "Home T-Shirt Brand",
+    "category": "Physical & print products",
+    "tags": [
+      "t-shirt business",
+      "dtf transfers",
+      "heat press",
+      "clothing brand",
+      "shopify"
+    ],
+    "cost": "Moderate startup cost (heat press, DTF printer or ordered transfers, blank shirts, packaging)",
+    "found": "Big Brandoh",
+    "what": "You design shirts, press them at home and sell them through your own Shopify store. The creator sketches a design by hand, redraws it in Photoshop, prints one DTF transfer and wears the shirt in busy places to see if strangers react. If they do, he lists it at $25 in sizes small to 3XL with only six of each, fulfilling the first slow orders one at a time on his DTF printer. Once the design sells daily, he orders hundreds of pre-printed transfers from Supacolor, stocks AS Colour blanks, and presses front, back and neck label (320\u00b0F, 15 seconds) as orders arrive before packing them with stickers and a handwritten note.",
+    "pitch": "The creator says testing with one-off DTF prints keeps you from buying hundreds of transfers and blanks for a design that might sell only 10 or 15 shirts. Moving winners to bulk transfers makes fulfillment faster and, he says, more durable.",
+    "best": "Designers who enjoy hands-on production and packing, have space for a heat press and stock, and can drive traffic to their own store.",
+    "truth": "The test-small-then-scale method is sensible, and the step-by-step pressing and packing detail is useful. He doesn't share sales numbers or say how he brings buyers to his Shopify store, which is the hard part of any clothing brand. You don't need his gear (he says so himself): ordering DTF transfers instead of owning a printer cuts the startup cost a lot. The description has affiliate links and a discount code for the xTool apparel printer (from $4,799 on sale), the xTool press, Supacolor, a cap press and Amazon supplies, plus his Patreon and a paid e-book.",
+    "situation_tags": [
+      "E-commerce / fulfillment",
+      "Needs a dedicated workspace",
+      "Needs inventory storage"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "outside",
+      "nosales",
+      "nocamera",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=t-zgb1KITmM",
+    "video_title": "How I Make & Sell T-Shirts From Start To Finish (My Entire Process)",
+    "published": "2026-12-21",
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "ai-model-training-data-labeling-platforms",
     "name": "Getting paid to train AI models (data labeling, prompt writing, response evaluation) through platforms open to workers worldwide",
     "title": "Getting Paid to Train AI",
@@ -65912,6 +67581,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-video-ads-kdp-books-higgsfield-dannyondemand",
+    "name": "AI-made 30-second video ads for Amazon KDP books (Claude plus Higgsfield), run on Amazon ads or offered as a service to other publishers",
+    "title": "AI Video Ads for KDP Books",
+    "category": "Physical & print products",
+    "tags": [
+      "amazon kdp",
+      "video ads",
+      "book marketing",
+      "higgsfield",
+      "self-publishing"
+    ],
+    "cost": "Needs ongoing ad budget (plus Higgsfield credits)",
+    "found": "DannyOnDemand",
+    "what": "You upload a book's cover and interior pages to Claude, which (connected to Higgsfield) writes four outlines for a 30-second ad with hook, captions and voiceover. Higgsfield's image model then makes realistic paperback mockups, which you check for errors such as the wrong trim size or a coloring page on the wrong side, and its video model turns them into the finished ad. The creator says one ad cost 66 credits to make. He runs these as Amazon video ads for his own coloring and cookbook titles, and the description suggests selling the same ads to other publishers.",
+    "pitch": "The creator, who says he has self-published for six years, argues most publishers run ads on static covers while video lets a shopper see inside the book. He says one ad brought in \u00a3500.75 in sales over 12 days at a 19.74% ad cost of sales, with 44 purchases.",
+    "best": "Existing KDP publishers who already run Amazon ads and want to test a different ad format.",
+    "truth": "Video ads are a real Amazon ad format and the process is clearly shown, including fixing the AI's mistakes. The sales figures are his own, cover one ad over 12 days in the busy fourth quarter, and are not independently checked; ad results vary a lot by book and season. Selling ads to other publishers is only mentioned in the description, with no pricing or proof. The video is sponsored by Higgsfield (disclosed), carries YouTube's paid-promotion label, and the description link is a Higgsfield sign-up link; he also offers paid one-to-one training.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=DddoFqFCBHM",
+    "video_title": "Claude Opus 5.6 Creates INSANE Video Ads for Amazon KDP!",
+    "published": "2026-12-24",
+    "cost_level": "$500\u2013$2,000"
+  },
+  {
     "id": "ai-animated-stream-background-packs-etsy-kamil-b5",
     "name": "Looping animated stream backgrounds sold as Etsy digital packs",
     "title": "Animated Stream Background Packs",
@@ -66057,6 +67762,42 @@
       "noai"
     ],
     "cost_level": "$500\u2013$2,000"
+  },
+  {
+    "id": "local-business-promo-email-copywriting-edmondremington",
+    "name": "Per-project email copywriting for local small businesses, built around a trackable offer",
+    "title": "Local Business Email Copywriting",
+    "category": "Marketing & content",
+    "tags": [
+      "copywriting",
+      "email marketing",
+      "small business",
+      "freelance writing"
+    ],
+    "cost": "Near-zero cost",
+    "found": "Edmond Remington",
+    "what": "You write words that get people to buy, such as a promotional email or sales page, for small local businesses, usually paid per project. The creator's example is a coffee shop whose email just says 'check out our new winter menu'; you'd rewrite it around a specific offer (a free pastry before a 9am class) so the owner can count how many customers used it.",
+    "pitch": "He says self-reported figures on the site Keeper put copywriting at almost $70 an hour, the highest rate he found, and that a local business needing one good email is easier to win than bidding on online writing jobs, which he says have dropped as AI takes over.",
+    "best": "Good writers who can talk to local business owners and like seeing measurable results from their work.",
+    "truth": "Writing a trackable offer is a smart way to show value to a small business. He himself says the $70-an-hour figure comes from a small sample and shouldn't be used to price your first job, and that the hard part is finding the first person willing to pay. Many small businesses have small budgets for one-off emails. The video carries YouTube's paid-promotion label; the spoken sponsor segment is for ManyChat, while the description names Omnisend as sponsor (code EDMOND).",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=s62RwEB6DrA",
+    "video_title": "I Watched 103 Side Hustle Videos. Here's What Will Make You Rich",
+    "published": "2026-12-24",
+    "cost_level": "Under $100"
   },
   {
     "id": "ai-applicant-screening-service-coreyganim",
@@ -66606,6 +68347,42 @@
       "noinventory",
       "novisits"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "tech-ugc-app-retainer-cpm-creatorerasid",
+    "name": "Tech UGC for app and software companies on monthly retainer plus view bonuses",
+    "title": "Tech UGC Retainer Creator",
+    "category": "Marketing & content",
+    "tags": [
+      "ugc",
+      "tech ugc",
+      "app marketing",
+      "brand deals",
+      "retainer",
+      "tiktok"
+    ],
+    "cost": "Near-zero cost (a phone and a cheap tripod)",
+    "found": "Creator Era by Sid",
+    "what": "You make casual short videos for apps, AI tools and other software, posted organically on a new TikTok or Instagram account that the brand owns, usually one or two videos a day. Instead of one-off fees, you get a monthly retainer plus performance pay: view bonuses or a CPM (for example $1 per thousand views). To start, the creator says to recreate five existing tech UGC videos from different apps and put them in a public Google Drive folder as your portfolio. You find brands by searching TikTok and Instagram for '<niche> app', spotting 'ambassador' accounts that post about one app, checking who they follow, then sending a short pitch and following up every three days.",
+    "pitch": "The creator says software companies need large volumes of content because nobody stumbles on an app in a store, so they keep the same creators on month after month. She says beginner retainers run about $400-$600 a month for one video a day and $600-$700 for two, with CPM bonuses on top, and that she has done this for two and a half years across 25 tech companies. She says her first full-time month brought $12,000 from 12 brands, all from cold pitching.",
+    "best": "People comfortable filming casual talking-to-camera videos who can post daily and handle steady cold pitching.",
+    "truth": "The model is real: many apps run organic creator programs and pay retainers plus view bonuses, and her advice to judge offers by real hourly rate and to check a program's ambassadors before signing is sensible. The income figures (a $12,000 first month, a 12-second video paying over $1,000, one video earning over $40,000) are her own and unverified, and she says they aren't typical. Bonuses depend on views you can't control, and getting the first deal takes a lot of pitching (25-60 pitches in week one). The video repeatedly pitches her paid 90-day Creator Era mentorship (application link in the description), and the description also has a link for a tool called Repurpose.",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=V2tYERG-fs0",
+    "video_title": "If UGC Isn\u2019t Making You Money, Do These 7 Things ASAP",
+    "published": "2026-12-24",
     "cost_level": "Under $100"
   },
   {
@@ -70412,6 +72189,42 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "ai-micro-drama-facebook-younger-self-openart-anjimartin",
+    "name": "Faceless Facebook page of AI micro-drama series (OpenArt characters, Facebook payouts plus digital products)",
+    "title": "AI Micro-Drama Facebook Page",
+    "category": "Content & personal brand",
+    "tags": [
+      "ai micro dramas",
+      "facebook monetization",
+      "faceless page",
+      "openart",
+      "ai video series"
+    ],
+    "cost": "Low startup cost (OpenArt and ChatGPT subscriptions)",
+    "found": "Anji Martin",
+    "what": "You build a Facebook page around short, emotional AI-made mini-movie episodes that end on a cliffhanger, in a niche such as marriage, faith or healing. The creator's example is a series where an adult talks with her younger self: ChatGPT turns a few photos into consistent character images and writes the script, and OpenArt's director mode renders the scenes with voices and an editing timeline. She suggests making several series before launching, posting one episode a day with quotes and images in between, and taking storyline ideas from the comments. Money comes from Facebook's content monetization program, which she puts at close to $1 per 1,000 views for this kind of content, plus digital products such as guided journals or workbooks for the audience.",
+    "pitch": "The creator says unfinished stories keep people watching, commenting and following, the same pull that makes people binge Netflix. She says she has grown a faceless theme page to over 370,000 followers and that original series aimed at one interest beat mass-producing random AI videos.",
+    "best": "Storytellers comfortable with AI video tools who can write emotional scripts and post daily for months before income builds.",
+    "truth": "The workflow is shown on screen and is easy to follow, and her advice to build an audience around one theme instead of posting random AI clips is sensible. The roughly $1 per 1,000 views figure is her estimate; Facebook payouts vary and change, and no earnings from micro-dramas are shown. One test video used about 4,500 OpenArt credits, so video costs add up quickly at a daily schedule. The video carries YouTube's paid-promotion label and pitches OpenArt's business plan through an affiliate link in the description, so she earns from sign-ups.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=owX3zJwShdM",
+    "video_title": "Facebook Pays You To Post AI Micro Dramas (Step by Step Tutorial)",
+    "published": "2026-12-23",
+    "cost_level": "$100\u2013$500"
+  },
+  {
     "id": "large-print-pdf-plans-for-older-buyers-payhip-pinterest-kowalski",
     "name": "AI-built large-print printable plans for older buyers who don't use AI, sold on Payhip or Gumroad with Pinterest",
     "title": "Large-Print PDFs for Older Buyers",
@@ -71634,6 +73447,41 @@
     "cost_level": "$100\u2013$500"
   },
   {
+    "id": "ai-business-data-platform-whatsapp-agent-nexumai",
+    "name": "Custom AI data platform and WhatsApp agent for mid-size companies, built with Claude Code and Supabase",
+    "title": "AI Data Platform for Companies",
+    "category": "AI & automation",
+    "tags": [
+      "ai agent",
+      "claude code",
+      "supabase",
+      "whatsapp bot",
+      "ai agency"
+    ],
+    "cost": "Very low startup cost (Claude Code plan; Supabase, Twilio trial and Telegram are free or nearly free to start)",
+    "found": "Nexum AI",
+    "what": "You take a company's spreadsheets or CRM exports (sales, customers, suppliers, receivables) and have Claude Code move them into a Supabase database, then build a branded web dashboard where staff can ask an AI agent questions about the business. The same agent is connected to WhatsApp through Twilio, and a Telegram bot sends the owner a daily report. The creator packages the whole build as a reusable Claude Code skill so each new client mostly means importing their data. He says to target companies with at least 10 employees and $20,000+ monthly revenue, start with a paid diagnostic (about $1,000), and charge $6,000-$8,000 for a supermarket chain and $20,000+ for something like a large vehicle fleet, plus monthly maintenance.",
+    "pitch": "The creator says simple chatbots are cheap because anyone can copy them, while owners pay well to stop wasting hours hunting through spreadsheets. He says you should sell hours and errors saved, backed by a return-on-investment estimate from the diagnostic, not the tools.",
+    "best": "Technically curious people with some business sense who can talk to owners about their operations and take responsibility for sensitive company data.",
+    "truth": "The build shown is real and the advice to price from a proper diagnosis instead of invented ROI numbers is sensible. The $23,000 fee he opens with is his own claim; no client is named and the demo uses sample distributor data. The title's weekly income figure never comes up in the video. Handling a company's sales and customer data brings security, privacy and support duties (logins and permissions, hosting, ongoing fixes) that he mentions only briefly. The description's main call to action is booking a call about the creator's academy for building and selling these systems. The video is in Spanish.",
+    "url": "https://www.youtube.com/watch?v=xAyKiIgfyvY",
+    "video_title": "El \u00daNICO agente de IA que vendo para ganar +$12,395 por semana",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "remote-high-ticket-closer-coaching-offers-brad-lea",
     "name": "Remote high-ticket closer on commission for coaching and education offers",
     "title": "Remote High-Ticket Closer",
@@ -71922,6 +73770,41 @@
       "noinventory",
       "novisits"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "coffee-shop-short-video-package-edmondremington",
+    "name": "Social media management for local businesses: monthly short-video package plus comment-to-DM offers",
+    "title": "Local Business Social Media",
+    "category": "Marketing & content",
+    "tags": [
+      "social media management",
+      "local business",
+      "short form video",
+      "instagram",
+      "manychat"
+    ],
+    "cost": "Near-zero cost (a phone; ManyChat's paid plan for the DM feature)",
+    "found": "Edmond Remington",
+    "what": "You run a local business's social accounts for a set monthly price, from filming posts to answering comments. The creator's example: find a busy coffee shop whose Instagram hasn't posted in months, film the owner making the most popular drink, edit it on your phone with a hook, show them the finished video and offer to film four a month. He suggests about $250 for four short videos with one round of edits, plus a separately priced comment-to-DM offer (comment 'coffee', get a coupon code) set up in ManyChat so the owner can track results.",
+    "pitch": "He ranks it first of 15 because you get paid to practise skills you'd keep using, you can agree a price before filming the next video, and the paying audience is local customers rather than a large following.",
+    "best": "People who are comfortable approaching local owners and can shoot and edit decent phone video.",
+    "truth": "Showing an owner a finished sample before asking for money is a realistic way to land a first client. The $250 price is his example, not a reported result, and he advises timing your first video before committing to four. The filming happens at the business, so expect regular short visits; editing, posting and replies are done from home. ManyChat is the video's spoken sponsor (with a discount code) and the description names Omnisend as sponsor, so the tool recommendation is paid.",
+    "situation_tags": [
+      "Local travel required",
+      "Home office, client-facing"
+    ],
+    "filters": [
+      "older",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=s62RwEB6DrA",
+    "video_title": "I Watched 103 Side Hustle Videos. Here's What Will Make You Rich",
+    "published": "2026-12-24",
     "cost_level": "Under $100"
   },
   {
@@ -72925,6 +74808,41 @@
       "novisits"
     ],
     "cost_level": "Under $100"
+  },
+  {
+    "id": "trucking-driver-recruiting-laptop-shanehummus",
+    "name": "Recruiting truck drivers for trucking companies from a laptop, paid a fee per hired driver",
+    "title": "Truck Driver Recruiting Service",
+    "category": "Local & professional services",
+    "tags": [
+      "truck driver recruiting",
+      "staffing",
+      "placement fees",
+      "recruiting from home",
+      "trucking"
+    ],
+    "cost": "Low startup cost (job ads)",
+    "found": "Shane Hummus",
+    "what": "You run simple job ads aimed at truck drivers, check each applicant's license, driving record and experience, and pass the qualified ones to trucking companies. The company pays you for every driver who is hired and stays. The creator says a normal staffing agency charges about 20% of a driver's pay, which can be $10,000 or more, and suggests charging a smaller flat fee, such as $2,000 a driver. Everything is done by phone and computer.",
+    "pitch": "The creator says trucking companies replace about nine out of ten drivers every year and cites a report that the cost to hire one driver rose 41% in a single year. His example math is three placements a month at $2,000 each, or $6,000 a month.",
+    "best": "Organized people comfortable on the phone who can sell a service to trucking companies, especially anyone who knows the trucking world.",
+    "truth": "The demand side is real: driver turnover is a well-known problem in trucking, and recruiting firms do charge placement fees. The $2,000-per-driver figure is the creator's own example, not someone's actual results, and he admits it doesn't repeat: every month starts from zero. You'll need signed fee agreements with carriers (including what happens if a driver quits early), and checking driver records may have legal rules depending on where you are. The video funnels to the creator's free YouTube training and paid one-on-one YouTube coaching (both linked in the description).",
+    "url": "https://www.youtube.com/watch?v=GQkqac0PTzI",
+    "video_title": "13 One-Person Businesses That Have More Demand Than Competition",
+    "situation_tags": [
+      "Home office, client-facing",
+      "Phone/sales-based"
+    ],
+    "published": "2026-12-24",
+    "filters": [
+      "older",
+      "health",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "$100\u2013$500"
   },
   {
     "id": "one-country-europe-dropshipping-translated-ads-henrikwold",
@@ -75502,6 +77420,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "personal-finance-advertorial-cpa-pages-affiliatemarketingmc",
+    "name": "Simple advertorial pages on money-saving topics that send readers to finance apps and accounts paying per lead",
+    "title": "Personal Finance Advertorial Pages",
+    "category": "Marketing & content",
+    "tags": [
+      "affiliate marketing",
+      "cpa offers",
+      "advertorial",
+      "personal finance",
+      "landing pages"
+    ],
+    "cost": "Very low startup cost (domain, hosting and an AI subscription)",
+    "found": "affiliatemarketingmc",
+    "what": "You write a short, helpful article around a money worry, such as 'holiday bills piling up' or help with rent, and place affiliate links to products that pay per sign-up or download, such as checking accounts, cash-back apps, budgeting apps or balance-transfer cards. The creator drafts the headline and article with ChatGPT, finds offers on networks like MaxBounty and FlexOffers, and sends free traffic from Facebook pages, Pinterest, short videos or Quora. He shows network payouts such as $125 a Chime lead, $95 for SoFi and about $9-$11 per Capital One Shopping download.",
+    "pitch": "The creator says big publishers like The Penny Hoarder run this model, that a download or account sign-up pays without the reader buying anything, and that ten readers interested in a credit card are worth more than a thousand watching cat videos. He says he was once a top credit-card affiliate with a page on saving money on gas.",
+    "best": "Writers comfortable with copywriting and compliance who can build steady traffic from social media or search.",
+    "truth": "Lead-based (CPA) affiliate marketing for finance products is a real, large industry, and the payouts shown are network rates, not proof of anyone's earnings; the video shows no figures for a page built this way. Finance advertisers often reject new affiliates and have strict rules on claims, and pages that look like news articles must clearly say they are ads and disclose affiliate links. Getting free traffic is the hard part. The creator promotes his notes and templates site and his paid AI Profit Scoop Elite group, and his description says most people make nothing.",
+    "url": "https://www.youtube.com/watch?v=zOVEInUR2NI",
+    "video_title": "I\u2019m Begging You - Make These Simple Pages to Make Money Online!",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "published": "2026-12-22",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "back-office-ai-agents-for-businesses-doby-lanete",
     "name": "Building \"boring\" back-office AI agents for businesses (video editing, invoice chasing, lead reactivation, CRM cleanup) for a build fee plus retainer",
     "title": "Back-Office AI Agent Builds",
@@ -75609,6 +77564,43 @@
       "novisits",
       "noai"
     ],
+    "cost_level": "Under $100"
+  },
+  {
+    "id": "christmas-gadget-beginner-kit-gumroad-thinkverse",
+    "name": "Seasonal 'first week with your new gadget' printable kit on Gumroad (e.g. a First Flight Kit for Christmas drone owners), fed by a faceless explainer video",
+    "title": "New-Gadget Beginner Kits",
+    "category": "Digital & subscription products",
+    "tags": [
+      "gumroad",
+      "printable guide",
+      "drone beginners",
+      "seasonal products",
+      "faceless youtube"
+    ],
+    "cost": "Near-zero cost (AI tool subscriptions; Gumroad takes a fee per sale)",
+    "found": "Thinkverse AI",
+    "what": "Every Christmas creates millions of people with a gadget they don't know how to use, such as drones, 3D printers or espresso machines. You use Claude with web search to rank which gifts confuse new owners most, then have it write a short printable kit; for drones that means FAA basics with official links, a pre-flight checklist, a seven-day practice plan, shot recipes and fixes. Higgsfield makes the illustrations, and Claude's desktop Cowork mode with the Gumroad connector builds the PDF and a $9 product draft that you approve before publishing. A faceless stickman video made in VidSaga answers 'how to fly a drone' and links the kit on the first line of the description.",
+    "pitch": "The creator says new owners are beginners for only a few months, the first helpful videos and products get remembered, and few people yet know Claude can list a product on Gumroad from a chat. He says to reuse the same process for the next wave, like graduation gifts.",
+    "best": "Organized people who can check facts carefully and are happy to publish ahead of a seasonal deadline.",
+    "truth": "Timing products to a seasonal surge of beginners is a real, sensible idea, and his warnings to verify FAA rules yourself and add something real from your own experience are the right ones. He says himself he can't promise sales and shows none for the kit; the only results shown are a different channel's views and monetization. Getting a new YouTube video to rank in time for the rush is the hard part. The video heavily promotes VidSaga and the description opens with a VidSaga link; it looks like a tracked partner link, though the video doesn't say whether he is paid.",
+    "situation_tags": [
+      "Strictly in-home"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits"
+    ],
+    "url": "https://www.youtube.com/watch?v=f17-ARCXZfA",
+    "video_title": "The Claude + Higgsfield Opportunity That Won't Exist in 6 Months",
+    "published": "2026-12-24",
     "cost_level": "Under $100"
   },
   {
@@ -77920,6 +79912,43 @@
     "cost_level": "Under $100"
   },
   {
+    "id": "rfp-government-bid-writer-small-business-shanehummus",
+    "name": "Freelance bid (RFP) writer helping small companies answer government, school and hospital contract requests",
+    "title": "Government Bid Writer",
+    "category": "Local & professional services",
+    "tags": [
+      "bid writing",
+      "rfp",
+      "government contracts",
+      "proposal writing",
+      "sam.gov"
+    ],
+    "cost": "Near-zero cost (computer and an AI subscription)",
+    "found": "Shane Hummus",
+    "what": "When government offices, schools or hospitals buy something big, they publish a request for proposal (RFP) and companies must answer in writing, often dozens of pages. You write those answers for small companies, such as cleaners, builders and IT shops, that lack the time. The creator suggests finding a bid on sam.gov or your state or city site that a local company could win, offering to write it for a flat fee, and having Claude list every requirement with page numbers and draft each section, flagging anything the owner must prove.",
+    "pitch": "The creator cites a San Diego freelance writer who quoted $12,000 for one government cybersecurity bid (done with a team of three) and a bid-writing firm's price guide of about $3,000 to $6,000 for a normal small-business bid. He says two bids a month can reach full-time pay.",
+    "best": "Careful writers who are good with detail and deadlines, especially anyone with past experience in procurement or the industry they write for.",
+    "truth": "Proposal writing is a real and well-paid freelance field, and the creator's caveats are fair: one missed form or a late submission gets a bid thrown out, and good bids still lose, so he suggests a flat fee plus a win bonus. The $12,000 example was a team job, and the price ranges come from one firm; beginners will likely charge less until they have wins. AI drafts need thorough checking because every claim in a bid must be accurate. Clients have to be found through outreach. The video promotes his free live YouTube training and his paid one-on-one YouTube coaching program (both linked in the description), which have nothing to do with this gig.",
+    "url": "https://www.youtube.com/watch?v=E2opB33B5sI",
+    "video_title": "13 Claude AI Side Hustles You've NEVER Heard Of (Full-Time Income)",
+    "situation_tags": [
+      "Home office, client-facing"
+    ],
+    "published": "2026-12-23",
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "lowcost",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "cost_level": "Under $100"
+  },
+  {
     "id": "clickbank-review-video-affiliate-funnel",
     "name": "Promoting ClickBank affiliate products via faceless screen-recorded review videos, sent through an email capture funnel",
     "title": "ClickBank Review Videos",
@@ -79762,6 +81791,44 @@
     "video_title": "can you make \u00a31,000 in 24hrs selling digital products?",
     "published": "2026-12-11",
     "cost_level": "Under $100"
+  },
+  {
+    "id": "dropship-comfort-shoes-7-day-store-jordanblackie",
+    "name": "Brand-new Shopify dropshipping store for comfort shoes, tested with Facebook ads over seven days",
+    "title": "Seven-Day Dropshipping Store Test",
+    "category": "E-commerce",
+    "tags": [
+      "dropshipping",
+      "shopify",
+      "facebook ads",
+      "product research",
+      "winning products"
+    ],
+    "cost": "Needs ongoing ad budget (about $1,100 in Meta ads over the week, plus Shopify, a theme and a product-research tool)",
+    "found": "Jordan Blackie",
+    "what": "You use a product-research tool (the creator uses Trendtrack connected to ChatGPT) to find products with competitor ads that have run for at least a month and solve a problem, here wide-toe comfort shoes for women. You build a one-product Shopify page using competitor and reverse-searched images, with a buy-one-get-one offer. You re-edit competitors' video ads to start with a relatable hook, run five ad sets on Facebook at about $50 a day, and raise the budget each day as sales come in. A supplier ships each order straight to the customer.",
+    "pitch": "The creator says the store took $3,937 from 44 orders in seven days and left $629 net after ad spend and product costs. He argues that selling the outcome (pain-free feet) rather than the shoes justifies a higher price, and that a non-salesy hook that speaks to a specific audience is what makes an ad work.",
+    "best": "People with a few thousand dollars they can afford to lose on ad testing who are comfortable with Facebook ads and customer service.",
+    "truth": "Showing ad spend and product cost is more open than most dropshipping videos, but $629 is not true profit: payment-processing fees, Shopify, apps, the theme, the research tool, refunds and chargebacks are not counted. The page he builds tells shoppers to 'join 10,000 other happy feet' and shows reviews on a store that is one day old, and the winning ad was cut from a competitor's video; fake social proof and reused ads can break FTC rules, Meta's policies and copyright. Delivery takes 5-9 days from the supplier. The video carries YouTube's paid-promotion label (Trendtrack sponsor), and the description has affiliate links for the supplier, the Shopify theme and Shopify itself, plus his own dropshipping course at a Christmas discount.",
+    "situation_tags": [
+      "Strictly in-home",
+      "E-commerce / fulfillment"
+    ],
+    "filters": [
+      "older",
+      "parent",
+      "health",
+      "outside",
+      "nosales",
+      "nocamera",
+      "noinventory",
+      "novisits",
+      "noai"
+    ],
+    "url": "https://www.youtube.com/watch?v=uUhmX_mYS_0",
+    "video_title": "How Much Money Can I Make In 7 Days Dropshipping?",
+    "published": "2026-12-24",
+    "cost_level": "$500\u2013$2,000"
   },
   {
     "id": "claude-cloned-channel-blueprint-bulk-ai-visuals",
