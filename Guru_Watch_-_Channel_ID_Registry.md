@@ -532,6 +532,33 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCxTuSRzCrESkv7R81GglJeQ | Patryk Marketer | Patryk Marketer (found name; added from video queue 2026-12-22) | pX8chkakW8Y |
 | UCKvg_pzwZLGvVbOCH5o4yXQ | Warren Pink | Warren Pink (found name; added from video queue 2026-12-22) | 7dl3eFAH4V0 |
 | UCZLFu8bHbwtnIgWLg5UtINw | vidIQ | vidIQ (found name; added from video queue 2026-12-22) | CbRPwiFHEQE |
+| UCw609cl9lm47TmxpLWqfJ4Q | Flow Ai | Flow Ai (found name; added from video queue 2026-12-25) | 7WWM7_yNWyU |
+| UCeTIXKd1aq_Mpdc-Rci6d6g | Nelly Mhangami || AI Income School | Nelly Mhangami (found name; added from video queue 2026-12-25) | 7kew1oC6QUw |
+| UCkfrNtz3CwpwXSH3VjFq2FQ | Travis Nicholson | Travis Nicholson (found name; added from video queue 2026-12-25) | EwHA3rDpoD4 |
+| UCRCWVIS-VyKAjg_c6hF9foA | BULLION ACADEMY | Bullion Academy (found name; added from video queue 2026-12-25) | B9tXZ2lsAv4 |
+| UCH7DG6XLOmhqZ5P0XUIU24g | Razvan Paraschiv | Razvan Paraschiv (found name; added from video queue 2026-12-25) | 0WJmLMN5eO0 |
+| UCKsn5HnYT8Ty9fY3DtqaStw | Anthony Eclipse Raw | Anthony Eclipse (found name; added from video queue 2026-12-25) | 1RBa43eAdwE |
+| UCjndXr9B6ycTG3QZmKn9pfg | High Response Marketing | High Response Marketing (found name; added from video queue 2026-12-25) | 23tlqKDsg4o |
+| UC_ILSBQyvg-TlqVt9DJGWPQ | Danny Why | Danny Why (found name; added from video queue 2026-12-25) | 7k8SCwaEUo8 |
+| UCChfX8h3of8q3rMc2vWCSMQ | Dray Diamonds | Dray Diamonds (found name; added from video queue 2026-12-25) | auHoD9kJon0 |
+| UCGN_wOnDlDZaIt-3Jtr_xhQ | Microstock Drone Channel | Microstock Drone Channel (found name; added from video queue 2026-12-25) | c4C6YdrSyyI |
+| UCxOVEOhPNXcJuyfVLhm_BfQ | Tom Gregory | Tom Gregory (found name; added from video queue 2026-12-25) | f6rRweiRm1Y |
+| UCYeZnNB3qbXqpalw4RmDU9g | Ashley Lee: Print to Profit | Ashley Lee (found name; added from video queue 2026-12-25) | HEdVCX5w-6E |
+| UCHsbniLaPpWYAF5b4hXtNRQ | Big Brandoh | Big Brandoh (found name; added from video queue 2026-12-25) | t-zgb1KITmM |
+| UCfy5nKT8TAT8UEBuddHveFg | Charlie Morgan | Charlie Morgan (found name; added from video queue 2026-12-25) | Ztb9zyFdoK0 |
+| UCzJU5Owp6009Cf9FKDyLfGQ | Creator Era by Sid | Creator Era by Sid (found name; added from video queue 2026-12-25) | V2tYERG-fs0 |
+| UC_-N6fh3RAh5szFEIJgDnyg | Edmond Remington | Edmond Remington (found name; added from video queue 2026-12-25) | s62RwEB6DrA |
+| UCIeUgXmYi-fcfeQ2T424wSw | Jordan Blackie | Jordan Blackie (found name; added from video queue 2026-12-25) | uUhmX_mYS_0 |
+| UCryTpBpr_hXLkdcLU9En04Q | Lori Ballen | Lori Ballen (found name; added from video queue 2026-12-25) | QCVs1qgvvm8 |
+| UCFM1cy1pkCbdp1hAZMb-HvA | Mark Ai Guy | Mark Ai Guy (found name; added from video queue 2026-12-25) | pRcx9ws3b2g |
+| UCQ6iSs2O-HPZzAQJbJSCuAw | Money Guy | Money Guy (found name; added from video queue 2026-12-25) | t19V7pb9-3I |
+| UCDMwF4ccUO0qP8fSbgzOisg | Mr Iliquid | Mr Iliquid (found name; added from video queue 2026-12-25) | Nr4DZifpbx4 |
+| UCFyCPx6tlCJCaqxXCg2uVNQ | Nexum AI | Nexum AI (found name; added from video queue 2026-12-25) | xAyKiIgfyvY |
+| UCme0kotUKVi2oomMHeITBdg | Plugged In With Paul James | Plugged In With Paul James (found name; added from video queue 2026-12-25) | LWInMHzR84I |
+| UCVrAUpxaJdAsaS8JfjIk2aA | Roxanne O'Riley | Roxanne O'Riley (found name; added from video queue 2026-12-25) | wJc6l0BDtFg |
+| UCCJBY2Yy6Pjo1Jcoalh6Szg | Sean Standberry | Sean Standberry (found name; added from video queue 2026-12-25) | VxsxuscSX84 |
+| UCbcmqlYVFBlQhelGWSwB6fQ | StorageFinds15 | StorageFinds15 (found name; added from video queue 2026-12-25) | ZgcZpJnmPyM |
+| UCGtgM1SbjOpPAkCQyEv6KyQ | WhyLearn | WhyLearn (found name; added from video queue 2026-12-25) | r7EikuTInyo |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
