@@ -1002,7 +1002,7 @@
     "best": "Someone comfortable directing AI coding tools through a multi-step build (describing the app, testing it, giving specific feedback to fix or adjust it) who wants to validate demand using existing sales data before building anything.",
     "truth": "The presenter is reasonably transparent about scale, citing a real but modest result (a client's first app made $800 in its first few weeks) rather than only a hypothetical projection, and explicitly cautions against building low-effort \"AI slop\" apps, framing genuine usefulness as the actual requirement, a fair caveat given how easy these tools make it to generate something superficial. The Etsy sales figures come from a paid third-party research tool's estimates rather than sellers' own confirmed revenue, so they should be treated as directionally useful rather than exact. The video ends promoting the presenter's own upcoming paid community, a financial incentive worth knowing, though the core research-then-build method doesn't require it.",
     "url": "https://www.youtube.com/watch?v=heYyhP_ZyII",
-    "video_title": "5 HIGHLY PROFITABLE UNSATURATED Digital Products to Sell in 2026 (No Competition)",
+    "video_title": "5 Highly Profitable AI Mini Apps to Sell in 2027 (No Competition)",
     "published": "2026-02-26",
     "filters": [
       "older",
@@ -1015,7 +1015,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "5 HIGHLY PROFITABLE UNSATURATED Digital Products to Sell in 2026 (No Competition)"
+    ]
   },
   {
     "id": "faceless-digital-publishing-kdp-pen-name",
@@ -1734,7 +1737,7 @@
     "best": "People with a sense of trends and simple typography who want a physical product without handling inventory.",
     "truth": "This is a short, basic setup tutorial; the million-dollar claim is not sourced and she shows no results of her own. A 15 to 20% margin is thin, and embroidered print-on-demand items cost more to produce than printed ones, so pricing and returns need care. Ordering a sample to check quality is sensible. No paid product of hers is promoted beyond a link to another of her videos.",
     "url": "https://www.youtube.com/watch?v=Z__EUD6jcAE",
-    "video_title": "This New Etsy Trend is Going VIRAL & Making Crazy Sales in 2025",
+    "video_title": "VIRAL Etsy Trend Making Sellers Crazy Rich",
     "situation_tags": [
       "Strictly in-home",
       "E-commerce / fulfillment"
@@ -1752,7 +1755,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "This New Etsy Trend is Going VIRAL & Making Crazy Sales in 2025"
+    ]
   },
   {
     "id": "ai-printable-wall-art-etsy",
@@ -10711,7 +10717,7 @@
     "best": "People comfortable selling to local business owners on the phone who want a concrete way to open conversations, and who will learn GoHighLevel.",
     "truth": "Showing a free sample first is a sound way to open sales conversations, and the creator's cautions are sensible: send a redesigned site only to its owner and never publish it, and always get permission before cloning anyone. The prices are examples, not results, and the $300,000 month is his long-running agency's revenue, not a beginner's. The free tools only work inside a paid GoHighLevel account; the creator is a GoHighLevel affiliate who earns referral commissions through the trial link that unlocks his community and the snapshots, and existing GoHighLevel users pay $500 a year to join his community directly. Expect monthly platform fees and steady sales work before any client signs.",
     "url": "https://www.youtube.com/watch?v=VxsxuscSX84",
-    "video_title": "I Built 7 Lead Magnets to Get Agency Clients and You Can Have it for Free | Sean Standberry",
+    "video_title": "I Built 7 Lead Magnets to Get Agency Clients and You Can Have it for Free",
     "situation_tags": [
       "Home office, client-facing",
       "Phone/sales-based"
@@ -10725,7 +10731,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "$500\u2013$2,000"
+    "cost_level": "$500\u2013$2,000",
+    "other_titles": [
+      "I Built 7 Lead Magnets to Get Agency Clients and You Can Have it for Free | Sean Standberry"
+    ]
   },
   {
     "id": "electric-sausage-stuffer-gourmet-batch",
@@ -12711,7 +12720,7 @@
     "best": "Beginners who want to see a realistic, numbers-included first week of dropshipping and are prepared for thin early profits.",
     "truth": "The published result is the useful part: a ten-year expert, a full week of work and $250 of ads produced only about $54 profit, which is a fair picture of how slim early dropshipping margins are. The claim that a longer run would scale is untested in the video. The supplier app and store builder used appear to be partners, and the expert promotes his own paid \"cheat sheet\"; treat tool recommendations accordingly. Expect customer service, refunds and slow shipping to be part of the job.",
     "url": "https://www.youtube.com/watch?v=mUz_tHYLhUs",
-    "video_title": "I Tried Shopify Dropshipping For 7 Days (Realistic Results)",
+    "video_title": "i tried A.I dropshipping for 7 days and filmed everything",
     "situation_tags": [
       "E-commerce / fulfillment"
     ],
@@ -12724,7 +12733,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "$100\u2013$500"
+    "cost_level": "$100\u2013$500",
+    "other_titles": [
+      "I Tried Shopify Dropshipping For 7 Days (Realistic Results)"
+    ]
   },
   {
     "id": "udemy-mini-course-low-price",
@@ -13744,7 +13756,7 @@
     "best": "People already active in an online creator or seller niche who can build or co-build software with AI tools and have contacts willing to talk about it.",
     "truth": "The revenue is shown on dashboards in the video but the numbers he reads aloud are muddled and growth has been flat since the first month; treat them as his own unaudited figures. Much of the speed came from advantages most people lack: years of TikTok Shop selling, a network of top affiliates who posted as friends, a co-founder CTO, engineers on Claude plans costing thousands, and an audience-heavy launch. He warns that some backend services became very expensive. The video's mid-roll offers a free AI app ideas database through a HubSpot link in the description.",
     "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8",
-    "video_title": "I Built an App That Makes $20K PER DAY | Starter Story",
+    "video_title": "I Built an App That Makes $20K PER DAY",
     "situation_tags": [
       "Strictly in-home",
       "Requires hiring or managing others"
@@ -13758,7 +13770,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "$100\u2013$500"
+    "cost_level": "$100\u2013$500",
+    "other_titles": [
+      "I Built an App That Makes $20K PER DAY | Starter Story"
+    ]
   },
   {
     "id": "instagram-content-agency-for-businesses",
@@ -15167,7 +15182,7 @@
     "best": "Someone with a genuine, demonstrated eye for what makes short-form content work (hooks, pacing, trends) who's more interested in strategy and analysis than being on camera themselves.",
     "truth": "The TikTok usage statistics (20 opens a day, 90 minutes average) are attributed to TikTok's own claims, a reasonable but self-reported source rather than independent audited data. The Noah Brilley case study is specific but, consistent with the other examples in this video, comes from the presenter's own paid course platform where Noah is a featured instructor. The core idea, that strategy and understanding of a platform's mechanics is a genuinely separable, sellable skill from content creation itself, is a real and increasingly common freelance service, independent of this particular case study.",
     "url": "https://www.youtube.com/watch?v=6zb99U-_43M&list=PLCYkcWYQhQnALvqWM1wfKUZH0Pa-4P-8o&index=5",
-    "video_title": "7 Side Hustles Students Can Start In 2026",
+    "video_title": "7 Side Hustles Students Can Start In 2027",
     "published": "2025-12-19",
     "filters": [
       "older",
@@ -15180,7 +15195,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "7 Side Hustles Students Can Start In 2026"
+    ]
   },
   {
     "id": "ai-prompt-pack-skill-file-info-products",
@@ -15920,7 +15938,7 @@
     "best": "Someone with genuine visual design skill and taste who's willing to develop a full-package offering rather than staying at the cheaper, more commoditized single-logo tier of the market.",
     "truth": "The market-size figures ($9.5 billion in 2024, projected $40 billion by 2032) and the government logo redesign cost are specific, checkable claims, though the market-size numbers' original source isn't named in the video. The Jack Watson case study, like the others in this video, is featured because he's an instructor on the presenter's own paid course platform, worth factoring in when weighing how the results are framed. The underlying market gap described (cheap single-logo work vs. a full cohesive identity package) is a genuine, recognizable distinction in the design industry, independent of any specific case study's numbers.",
     "url": "https://www.youtube.com/watch?v=6zb99U-_43M&list=PLCYkcWYQhQnALvqWM1wfKUZH0Pa-4P-8o&index=5",
-    "video_title": "7 Side Hustles Students Can Start In 2026",
+    "video_title": "7 Side Hustles Students Can Start In 2027",
     "published": "2025-12-19",
     "filters": [
       "older",
@@ -15934,7 +15952,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "7 Side Hustles Students Can Start In 2026"
+    ]
   },
   {
     "id": "done-for-you-ai-automation-agency-workflows",
@@ -16735,7 +16756,7 @@
     "best": "Someone willing to invest real time in store design, brand consistency, and a multi-month ramp-up (the video frames months one through three as testing, learning, and scaling, not immediate profit) rather than someone looking for overnight results.",
     "truth": "The Jimmy Barlow case study and the $40,000-a-month figure are presented as a real result but, as with the other case studies in this video, come from the presenter's own paid course platform where Jimmy is a featured instructor, a direct financial incentive worth factoring in. The underlying economic argument (branding supports higher prices and lower refund rates than a generic pass-through markup) is a reasonable and generally accepted e-commerce principle, independent of whether the specific $40,000 figure is representative.",
     "url": "https://www.youtube.com/watch?v=6zb99U-_43M&list=PLCYkcWYQhQnALvqWM1wfKUZH0Pa-4P-8o&index=5",
-    "video_title": "7 Side Hustles Students Can Start In 2026",
+    "video_title": "7 Side Hustles Students Can Start In 2027",
     "published": "2025-12-19",
     "filters": [
       "older",
@@ -16748,7 +16769,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "$500\u2013$2,000"
+    "cost_level": "$500\u2013$2,000",
+    "other_titles": [
+      "7 Side Hustles Students Can Start In 2026"
+    ]
   },
   {
     "id": "ai-adoption-consulting-audit-roadmap",
@@ -17665,7 +17689,7 @@
     "best": "Someone willing to start with smaller, lower-paying jobs (TikToks and Reels for small creators) to build a portfolio before pursuing higher-value brand work, rather than expecting to land major clients immediately.",
     "truth": "The 82.5%-of-internet-traffic figure is a commonly cited industry statistic, though its original source isn't named in the video, so it's worth treating as a general industry estimate rather than an audited number. The Tom La Trousse case study is specific (named brands, a dollar figure) but comes from the presenter's own paid course content, where Tom is a featured instructor, a real financial incentive behind how the result is framed. The advice to build a portfolio through smaller jobs before pursuing brand-level clients is sound, general freelancing guidance independent of any specific tool or course.",
     "url": "https://www.youtube.com/watch?v=6zb99U-_43M&list=PLCYkcWYQhQnALvqWM1wfKUZH0Pa-4P-8o&index=5",
-    "video_title": "7 Side Hustles Students Can Start In 2026",
+    "video_title": "7 Side Hustles Students Can Start In 2027",
     "published": "2025-12-19",
     "filters": [
       "older",
@@ -17679,7 +17703,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "7 Side Hustles Students Can Start In 2026"
+    ]
   },
   {
     "id": "ai-team-training-workshops-for-businesses",
@@ -18518,7 +18545,7 @@
     "best": "Someone comfortable with cold outreach and relationship management on both sides of a deal (younger creators and often-older brand marketing teams), since the core skill here is negotiation and trust-building, not content creation itself.",
     "truth": "The streaming-viewership statistic (Americans watching more streaming than cable/broadcast, YouTube as the top platform) is attributed to a real, named source (The New York Times, May 2025) and is independently checkable. The Suhail Amin case study, including the specific $30,000 profit in his first six months, is presented in detail but is a single individual's account, not an audited business record. The video is part of the same promotional series discussed above (each case study links to a paid course), worth knowing when weighing how polished the result sounds.",
     "url": "https://www.youtube.com/watch?v=6zb99U-_43M&list=PLCYkcWYQhQnALvqWM1wfKUZH0Pa-4P-8o&index=5",
-    "video_title": "7 Side Hustles Students Can Start In 2026",
+    "video_title": "7 Side Hustles Students Can Start In 2027",
     "published": "2025-12-19",
     "filters": [
       "older",
@@ -18530,7 +18557,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "7 Side Hustles Students Can Start In 2026"
+    ]
   },
   {
     "id": "on-camera-ai-content-creator-brand-sponsorships",
@@ -19555,7 +19585,7 @@
     "best": "Someone with a genuine interest in a specific collector or niche category, willing to build real product knowledge in it, since success here depends on knowing the niche well enough to source and price competitively, not just listing generic items.",
     "truth": "The eBay revenue figures ($2.7 billion in Q2 2025, up 6% year over year) are a real, checkable company-level statistic, a good sign. The Kai Towers case study ($400 to $317,000 in a year) is presented as a real individual's result but without account screenshots or independent verification, so it's a strong but unaudited claim. Worth knowing: this video is structured as a promotional funnel, each case study featured is a paid video series inside the presenter's own course platform, so there's a financial incentive to make each result sound as replicable as possible.",
     "url": "https://www.youtube.com/watch?v=6zb99U-_43M&list=PLCYkcWYQhQnALvqWM1wfKUZH0Pa-4P-8o&index=5",
-    "video_title": "7 Side Hustles Students Can Start In 2026",
+    "video_title": "7 Side Hustles Students Can Start In 2027",
     "published": "2025-12-19",
     "filters": [
       "older",
@@ -19568,7 +19598,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "7 Side Hustles Students Can Start In 2026"
+    ]
   },
   {
     "id": "faceless-ai-avatar-social-account-own-offer",
@@ -26039,7 +26072,7 @@
     "best": "Woodworkers ready to take bigger jobs who want to price them properly.",
     "truth": "The order in the video was fake: he cites that 62% of Facebook users run into fraud weekly. Take a deposit up front and verify buyers before buying lumber. Sales mostly come through Facebook Marketplace, local pickup and Etsy, so you'll need to photograph, list and hand over orders. His profit maths leaves out your time, tool wear and fees unless stated. He gives his plans away free on his website.",
     "url": "https://www.youtube.com/watch?v=Tyrb9pNre6w",
-    "video_title": "This Facebook order quickly got out of hand",
+    "video_title": "This Woodworking order quickly got out of hand",
     "situation_tags": [
       "Needs a dedicated workspace"
     ],
@@ -26052,7 +26085,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "This Facebook order quickly got out of hand"
+    ]
   },
   {
     "id": "claude-assisted-thrift-flipping-ebay-listings-opb",
@@ -26254,7 +26290,7 @@
     "best": "People willing to post short videos every day for months in a niche with real pain points, and to read product reviews before recommending anything.",
     "truth": "The method is a common, workable affiliate setup, and the creator is unusually frank about its risks: buyers become the vendor's customers, products can vanish (he says one paying him $5,000 to $10,000 a day disappeared overnight), refunds claw back commissions, and early videos get few views. The $10,000 math is an example, not a result; the video announces a new 30-day challenge but shows no earnings from it yet, and student results are, in his words, not typical. Health and money products on affiliate marketplaces vary widely in quality, so check what you promote, and follow FTC-style disclosure rules for affiliate links. He sells paid communities (Profit Avengers), courses and his own niche-research software (Promo Topics), and the description points to his free Skool community, Content Lab.",
     "url": "https://www.youtube.com/watch?v=VBHInnzqAgk",
-    "video_title": "Income Expert Explains: The Simplest Way To Start With Digital Products | Ross Minchev",
+    "video_title": "I Tested The Simplest Way To Start With Digital Products",
     "situation_tags": [
       "Strictly in-home"
     ],
@@ -26270,7 +26306,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "Income Expert Explains: The Simplest Way To Start With Digital Products | Ross Minchev"
+    ]
   },
   {
     "id": "ai-receptionist-support-agent-setup-herk",
@@ -26545,7 +26584,7 @@
     "best": "Someone willing to make cold calls or walk into local shops and handle rejection, who wants a first service income with little upfront cost.",
     "truth": "The service is real and low-cost to start, and the creator is candid that sales is the hard part and that income is capped by how many sites you can sell at a few hundred to a few thousand dollars each. The price figures are his estimates, not documented client results. Building a site on spec before you have a buyer can waste time, and clients usually expect ongoing hosting, edits and support that the video does not cover. This was one item on a 20-model tier list, and the video's description promotes his free course, which he says is funded by Shopify paying him per referral, plus a Shopify affiliate link.",
     "url": "https://www.youtube.com/watch?v=BYtYokupnrM",
-    "video_title": "best ways to make money with ai in 2027 (TIER LIST)",
+    "video_title": "Every AI Business Ranked from Worst to Best (2027)",
     "situation_tags": [
       "Phone/sales-based",
       "Home office, client-facing"
@@ -26559,7 +26598,10 @@
       "nocamera",
       "noinventory"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "best ways to make money with ai in 2027 (TIER LIST)"
+    ]
   },
   {
     "id": "ai-meta-ad-creative-testing-retainer-sanji",
@@ -32873,7 +32915,7 @@
       "Strictly in-home"
     ],
     "url": "https://www.youtube.com/watch?v=qoWEV_7VnCE",
-    "video_title": "Claude AI + Affiliate Marketing = $8500/Month (Lazy A$$ Version)",
+    "video_title": "The Lazy A$$ Way to Hit $8,500/Month With Claude AI (Affiliate Marketing)",
     "published": "2026-12-14",
     "filters": [
       "older",
@@ -32888,7 +32930,8 @@
     ],
     "cost_level": "Under $100",
     "other_titles": [
-      "Claude AI + Affiliate Marketing = $8500/Month (Anyone Can Do This)"
+      "Claude AI + Affiliate Marketing = $8500/Month (Anyone Can Do This)",
+      "Claude AI + Affiliate Marketing = $8500/Month (Lazy A$$ Version)"
     ]
   },
   {
@@ -34383,7 +34426,7 @@
     "best": "Storytellers who can plot a book, will edit every chapter by hand, and are ready to put steady time into social media and building a reader base.",
     "truth": "Her own warnings are the useful part: AI does not write a sellable book on its own, publishing more books does not mean more money, and books without an author brand sit unsold among thousands of AI titles. The income figures belong to anonymous clients shown in screenshots and cannot be checked; both clients were coached by her, and one had years in the industry before switching pen names. She says you don't need to tell anyone you use AI, but Amazon KDP asks publishers to declare AI-generated content when they upload, many reader groups ban AI-assisted books, and leftover AI prompt text in a manuscript can cause a backlash. The video ends with a pitch for her paid one-on-one coaching (waitlist form, invoice and NDA); the description says she isn't selling a course.",
     "url": "https://www.youtube.com/watch?v=wJc6l0BDtFg",
-    "video_title": "SHE MADE $300,000 in 2026 USING AI to WRITE HER BOOKS| The Unapologetic Art of Publishing: EPISODE 5 | Roxanne O'Riley",
+    "video_title": "SHE MADE $300,000 in 2026 USING AI to WRITE HER BOOKS| The Unapologetic Art of Publishing: EPISODE 5",
     "situation_tags": [
       "Strictly in-home"
     ],
@@ -34398,7 +34441,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "$100\u2013$500"
+    "cost_level": "$100\u2013$500",
+    "other_titles": [
+      "SHE MADE $300,000 in 2026 USING AI to WRITE HER BOOKS| The Unapologetic Art of Publishing: EPISODE 5 | Roxanne O'Riley"
+    ]
   },
   {
     "id": "ai-built-digital-products-paid-traffic-testing-mcintosh",
@@ -40684,7 +40730,7 @@
     "best": "Beginner woodworkers who want a cheap, quick product to make in batches and sell as gifts.",
     "truth": "Material costs are genuinely low and the build is simple, so the margins he describes are plausible per piece. The prices are his estimates; hardwood versions online sell for more partly because of the wood and included accessories. He sells mainly at local booths in a tourist area, which helps; selling online means competing with many similar items and paying listing and shipping costs. No sales totals are shown beyond the title's claim of 25 sold.",
     "url": "https://www.youtube.com/watch?v=-tH4Nuo_ia8",
-    "video_title": "These sold so fast I'm deleting this Video in 15 days",
+    "video_title": "These sold so fast I should have kept it to myself",
     "situation_tags": [
       "Needs a dedicated workspace",
       "E-commerce / fulfillment"
@@ -40702,7 +40748,8 @@
     ],
     "cost_level": "Under $100",
     "other_titles": [
-      "These sold so fast I'm deleting this Video in 10 days"
+      "These sold so fast I'm deleting this Video in 10 days",
+      "These sold so fast I'm deleting this Video in 15 days"
     ]
   },
   {
@@ -42854,7 +42901,7 @@
     "best": "Talkative people, including older adults, who are comfortable selling on camera for hours and can commit to regular streaming blocks.",
     "truth": "The '$8 million in sales' in the description mixes about $5 million from the family's own product business (which had 20 employees) with roughly $1 million a year in affiliate sales since; these are sales, not commission, and none of it is verified. The $86,000 stream was run mostly by her son and daughter-in-law, with family taking turns from 5pm to midnight. The guest is a paid coach in the host's Shop House University (under $100, advertised in the video), and the episode also promotes sponsors Goli and the Cruva Creators app. TikTok Shop is only available in some countries, and live selling means long stretches on camera with no guaranteed sales.",
     "url": "https://www.youtube.com/watch?v=cXzqfbqgoyU",
-    "video_title": "Stop Trying to Go Viral on TikTok Shop (Do This Instead)",
+    "video_title": "$8M on TikTok Shop at 53 Years Old (My Mom's Story)",
     "situation_tags": [
       "Strictly in-home"
     ],
@@ -42867,7 +42914,10 @@
       "novisits",
       "noai"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "Stop Trying to Go Viral on TikTok Shop (Do This Instead)"
+    ]
   },
   {
     "id": "ai-clipping-paid-per-view-creator-campaigns-welch",
@@ -42888,7 +42938,7 @@
     "best": "Someone who enjoys short-form video and can post a high volume of clips without being on camera.",
     "truth": "Paid clipping campaigns exist and are open to beginners, but at about $1 per 1,000 views you need hundreds of thousands of views to earn meaningful money, and many clips get very few. Campaign budgets run out and platforms can reject views they consider low quality. The clipping tool he shows belongs to a friend of his, and he gives no income results of his own for this model. The video's description promotes his free course, which he says Shopify funds through referral payments, plus a Shopify affiliate link.",
     "url": "https://www.youtube.com/watch?v=BYtYokupnrM",
-    "video_title": "best ways to make money with ai in 2027 (TIER LIST)",
+    "video_title": "Every AI Business Ranked from Worst to Best (2027)",
     "situation_tags": [
       "Strictly in-home"
     ],
@@ -42904,7 +42954,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "best ways to make money with ai in 2027 (TIER LIST)"
+    ]
   },
   {
     "id": "claude-code-client-websites-sanji",
@@ -46560,7 +46613,7 @@
     "best": "People who already know how to solve a common problem and can post daily for months. Carousels and pins suit those who do not want to be on camera.",
     "truth": "The structure is standard affiliate marketing and the advice to focus on content is sound. Her income claims, including $500,000 in commissions in her first year on TikTok, are her own and unaudited, and she says they are not guaranteed. Modeling posts on other people's hits with AI can slide into copying, and many others are using the same tools. AI product suggestions need checking, and every post needs a disclosure. The video is heavily promotional: it is built around Poppy, which she links to with a discount offer and which she appears to earn from, and it repeatedly pitches her 7-day affiliate challenge.",
     "url": "https://www.youtube.com/watch?v=xtdAm8lM56c",
-    "video_title": "Build an AI Affiliate Marketing Empire in 2027... Copy my AI Strategy",
+    "video_title": "The AI Affiliate Marketing Strategy NO ONE is talking about... (except ME)",
     "situation_tags": [
       "Strictly in-home"
     ],
@@ -46575,7 +46628,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "$100\u2013$500"
+    "cost_level": "$100\u2013$500",
+    "other_titles": [
+      "Build an AI Affiliate Marketing Empire in 2027... Copy my AI Strategy"
+    ]
   },
   {
     "id": "faceless-short-video-digital-affiliate-content-puzzle-richardyu",
@@ -59755,7 +59811,7 @@
     "best": "A beginner who can do sales conversations with local owners and is willing to learn a voice-agent platform and look after clients.",
     "truth": "The offer is easy to explain, but the setup fee and monthly figures are his rough estimates, not shown results, and he warns the model is capped and feels like having several bosses. Voice agents need testing, call-flow tuning and ongoing fixes when they mishandle callers, and the platform usage fees come out of your margin. The video gives no build steps; it was one entry on a 20-item tier list. The description promotes his free course, which he says Shopify funds through referral payments, and a Shopify affiliate link.",
     "url": "https://www.youtube.com/watch?v=BYtYokupnrM",
-    "video_title": "best ways to make money with ai in 2027 (TIER LIST)",
+    "video_title": "Every AI Business Ranked from Worst to Best (2027)",
     "situation_tags": [
       "Phone/sales-based",
       "Home office, client-facing"
@@ -59770,7 +59826,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "best ways to make money with ai in 2027 (TIER LIST)"
+    ]
   },
   {
     "id": "one-hour-ai-commercial-upwork-sanji",
@@ -77992,7 +78051,7 @@
     "best": "People comfortable with AI video tools and basic ad testing who are willing to approach product brands and wait to be paid on results.",
     "truth": "The workflow shown is concrete and the credit costs are specific, but the $9,000 example assumes 1,000 sales of an $89 product, which is a hypothetical, not a result he reports. Commission-only deals depend on the brand reporting sales honestly and on its ad budget, so you need a written agreement and a way to track sales from your ads. AI ads can misrepresent a product, which he partly addresses by checking the product against a reference sheet; platforms may also require AI disclosure. He promotes Higgsfield with a discount code and an affiliate link, and keeps his prompts in his own AI community, linked in the description.",
     "url": "https://www.youtube.com/watch?v=u4lV32cOfZI",
-    "video_title": "I Found the Easiest Way to Make Money With AI Ads (Just Copy Me)",
+    "video_title": "Make Money With AI Ads: The Simple Method Nobody Is Talking About",
     "situation_tags": [
       "Home office, client-facing",
       "Strictly in-home"
@@ -78007,7 +78066,10 @@
       "noinventory",
       "novisits"
     ],
-    "cost_level": "Under $100"
+    "cost_level": "Under $100",
+    "other_titles": [
+      "I Found the Easiest Way to Make Money With AI Ads (Just Copy Me)"
+    ]
   },
   {
     "id": "ai-digital-coach-app-trained-twin-premium-pricing-bellmann",
