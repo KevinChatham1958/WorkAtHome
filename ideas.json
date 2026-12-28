@@ -39013,22 +39013,22 @@
   },
   {
     "id": "ai-built-insole-store-london",
-    "name": "An AI-built online store for one simple product, set up for about $150",
-    "title": "AI-Built Product Store",
-    "category": "E-commerce",
+    "name": "Building websites for local businesses with AI, for a small setup fee plus a monthly charge",
+    "title": "AI Websites for Local Businesses",
+    "category": "Local & professional services",
     "tags": [
-      "ecommerce",
       "ai website",
-      "one product",
-      "shopify",
-      "dropshipping"
+      "local business",
+      "web design",
+      "monthly retainer",
+      "cold outreach"
     ],
-    "cost": "Low startup cost (about $150)",
+    "cost": "Low startup cost (free accounts to start, plus a web address)",
     "found": "London Leffler",
-    "what": "You use AI tools to pick a simple product, such as insoles, name the brand, and build the whole store for about $150 instead of paying a designer $1,000 to $2,000, then drive traffic to it.",
-    "pitch": "London promises this 'stupidly simple' business can make $10,000 a month, and builds the store live in about 25 minutes.",
-    "best": "Beginners curious about e-commerce who will do the marketing after the build.",
-    "truth": "The $10,000 is a promise, not a shown result; the video ends at the build. Selling physical products online still needs ads or content, supplier checks and customer service. London also runs a marketing company, Evolvant, which he mentions in his videos.",
+    "what": "You look on Google Maps for local businesses with outdated websites, use an AI site builder (he uses Lovable) to make them a better one, and offer it to the owner. You charge a small setup fee, then a couple of hundred dollars a month to look after the site.",
+    "pitch": "London promises this 'stupidly simple' business can make $10,000 a month. His plan is to land one new client a week and have each one keep paying monthly. He acts out a sales call and builds a sample site for a flooring company he picked off the map.",
+    "best": "People comfortable contacting business owners and selling, who will also handle updates and support after the site is built.",
+    "truth": "The title says 'I Built a $10,000/Month Online Business,' but near the end of the video he says, 'No, I've never done it, but I think it's a pretty good idea.' No client or payment is shown, he plays both parts in the sales call, and the sample company was only an example. He also admits most clients won't stay for the full 12 months his math depends on. Building the site is the easy part; finding owners who will pay every month is the real work. The video is sponsored by the .store web address company, which he says on camera, and his Lovable link is a referral link.",
     "url": "https://www.youtube.com/watch?v=GxMlWe5aGpg",
     "video_title": "I Built a $10,000/Month Online Business Using Only AI",
     "situation_tags": [
@@ -39037,13 +39037,14 @@
     "published": "2026-07-26",
     "filters": [
       "older",
-      "parent",
       "health",
       "outside",
+      "lowcost",
       "nocamera",
+      "noinventory",
       "novisits"
     ],
-    "cost_level": "$100\u2013$500"
+    "cost_level": "Under $100"
   },
   {
     "id": "ai-review-reply-voice-guide-approval-dashboard",
