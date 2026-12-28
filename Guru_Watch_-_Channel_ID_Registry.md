@@ -559,6 +559,15 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCCJBY2Yy6Pjo1Jcoalh6Szg | Sean Standberry | Sean Standberry (found name; added from video queue 2026-12-25) | VxsxuscSX84 |
 | UCbcmqlYVFBlQhelGWSwB6fQ | StorageFinds15 | StorageFinds15 (found name; added from video queue 2026-12-25) | ZgcZpJnmPyM |
 | UCGtgM1SbjOpPAkCQyEv6KyQ | WhyLearn | WhyLearn (found name; added from video queue 2026-12-25) | r7EikuTInyo |
+| UCuwdSRaGw7H8WiWgFfr2kSg | Hayden Larance Business | Hayden Larance (found name; added from video queue 2026-12-28) | i3Tmu5Pvum4 |
+| UCT7KqUlH8SS0BjdT7-9nc6w | Syed Kashif Tech | Syed Kashif Tech (found name; added from video queue 2026-12-28) | -wLytTvh6yo |
+| UCJu5ox1tpF2GTDpR_VKiOmg | Deniz Sancar | Deniz Sancar (found name; added from video queue 2026-12-28) | MB_CGANZR0o |
+| UCHsB1JtmPwUY1Tw96rbaO2Q | Buildercult | Buildercult (found name; added from video queue 2026-12-28) | Q6FXij0feXs |
+| UCXIcik6wK-WEZMinYiXRoVA | Reda JD | Reda JD (found name; added from video queue 2026-12-28) | deJNKQE1RzA |
+| UCPP-feIQ3HPGvngcSmtqE1A | Philip Anders | Philip Anders (found name; added from video queue 2026-12-28) | rZz3aIwZvsQ |
+| UCGZcT857I5gzR2QMsPLd59w | The Business Blueprint | The Business Blueprint (found name; added from video queue 2026-12-28) | igDK9rOyWgI |
+| UC1Mxw3Cv_KLo_PJ3EzCAIRg | Arnas St | Arnas St (found name; added from video queue 2026-12-28) | m922mRzrO2o |
+| UCQlcuKwP_l_BBXt1MwJMAMg | Rad Dad Rob GHL | Rad Dad Rob GHL (found name; added from video queue 2026-12-28) | DDyJals8XnA |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
