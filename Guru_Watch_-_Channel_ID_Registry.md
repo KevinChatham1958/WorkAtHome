@@ -568,6 +568,14 @@ This registry is now ready to seed the RSS-based weekly detection step described
 | UCGZcT857I5gzR2QMsPLd59w | The Business Blueprint | The Business Blueprint (found name; added from video queue 2026-12-28) | igDK9rOyWgI |
 | UC1Mxw3Cv_KLo_PJ3EzCAIRg | Arnas St | Arnas St (found name; added from video queue 2026-12-28) | m922mRzrO2o |
 | UCQlcuKwP_l_BBXt1MwJMAMg | Rad Dad Rob GHL | Rad Dad Rob GHL (found name; added from video queue 2026-12-28) | DDyJals8XnA |
+| UC4SgqYQmdTCKXUoer2U-lcg | Dubibubi | Dubibubi (found name; added from video queue 2026-12-31) | fqQ6kb_I2ks |
+| UCKI4_Uaf9IxU3Xnxn8x6xnw | Unpopular Dev | Unpopular Dev (found name; added from video queue 2026-12-31) | mWHhj-4-sP8 |
+| UCrLgKBGC06Ni_Ttld-GIKbw | Pedro & Zach | Pedro & Zach (found name; added from video queue 2026-12-31) | -3ufDKhOXWo |
+| UC6cbhzVK46sFpNNZfnrGOPA | HelloCustom | HelloCustom (found name; added from video queue 2026-12-31) | LryS8wWaS4o |
+| UC3vQUkhirs-Wd0L4A_Pr48A | GHL Marketer | GHL Marketer (found name; added from video queue 2026-12-31) | CxX1_mcGNMg |
+| UCQVdSmKbabfiFYgcLS2QtQQ | The Gift Box Biz | The Gift Box Biz (found name; added from video queue 2026-12-31) | dq4rXHsh7dc |
+| UCQkyTaQD9iAlIZReBm5wSHg | Freedom Influencer | Freedom Influencer (found name; added from video queue 2026-12-31) | l7Ay5erFvqg |
+| UCU6-GAKbP4fBvH7SkNBWraw | Kira Goldberg | Kira Goldberg (found name; added from video queue 2026-12-31) | 9VAxrBbbVh4 |
 
 ## Excluded from Guru Watch (non-YouTube sources)
 - Entrepreneur.com (David James, citing SideHustles.com data)
